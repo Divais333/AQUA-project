@@ -1,0 +1,17 @@
+{
+    "0": {
+        "buttons":[
+            {"name": "Я на счет информации о ограблении.", "questId": 1},
+            {"name": "Просто втыкаю."}
+        ],
+        "text":"Привет фраер, зачем приперся?",
+        "sound": "cloud/npc/robberygunshop/robberygunshop1.mp3"
+    },
+    "1": {
+        "buttons":[
+            {"name": "Я в деле", "style": "medium", "type": "perform"}
+        ],
+        "text":"Ну короче есть инфа о GunShop если готов то отправлю подробную инфу о ограблении на сотовый",
+        "sound": "cloud/npc/robberygunshop/robberygunshop2.mp3"
+    }
+}

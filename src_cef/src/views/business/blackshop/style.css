@@ -1,0 +1,550 @@
+:root {
+    --font-family: "Montserrat", sans-serif;
+    --second-family: "Ubuntu", sans-serif;
+}
+
+body {
+    width: 177.7778vh;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.magaz {
+    width: 177.7778vh;
+    height: 100vh;
+    position: relative;
+    background: url(./images/bgnorm.png) no-repeat center;
+    background-size: cover;
+    top: 0vh;
+    left: 0vh;
+}
+
+.magaz .header {
+    width: 55.463vh;
+    height: 10vh;
+    position: relative;
+    top: 5.463vh;
+    left: 5vh;
+}
+
+.magaz .header .title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 5.5556vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+}
+
+.magaz .header .title span {
+    font-weight: 500;
+}
+
+.magaz .header .subtitle {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 2.3148vh;
+    letter-spacing: 0.04em;
+    color: rgba(224, 224, 224, 0.5);
+    position: relative;
+    top: 1.222vh;
+    left: 0vh;
+}
+
+.magaz .main {
+    width: 169.3519vh;
+    height: 75.0926vh;
+    position: relative;
+    top: 7.778vh;
+    left: 5vh;
+}
+
+.magaz .main .leftbtns {
+    width: 13.8889vh;
+    height: 71.8519vh;
+    position: relative;
+    top: 3.2407vh;
+    left: 0vh;
+}
+
+.magaz .main .leftbtns .line {
+    border-radius: 0.9259vh;
+    width: 0.2778vh;
+    height: 71.8519vh;
+    position: relative;
+    background: linear-gradient(180deg, #444 0%, rgba(217, 217, 217, 0) 100%);
+    top: 0vh;
+    left: 0vh;
+}
+
+.magaz .main .leftbtns .secondline {
+    border-radius: 0.9259vh;
+    width: 0.2778vh;
+    height: 71.8519vh;
+    position: absolute;
+    background: linear-gradient(180deg, #444 0%, rgba(217, 217, 217, 0) 100%);
+    top: 0vh;
+    left: 13.6111vh;
+}
+
+.magaz .main .leftbtns button {
+    outline: none;
+    border: none;
+    border-radius: 0.9259vh;
+    width: 22.1296vh;
+    height: 8.7037vh;
+    background: rgba(71, 71, 71, 0.25);
+    transform: rotate(90deg);
+    margin-bottom: 16.2963vh;
+    position: relative;
+    top: -65.0926vh;
+    left: -4.0741vh;
+}
+
+.magaz .main .leftbtns button.selected,
+.magaz .main .leftbtns button:hover {
+    background: #05bae5;
+}
+
+.magaz .main .leftbtns button .text {
+    width: 2.5926vh;
+    height: 16.1111vh;
+    position: relative;
+    top: -0.3704vh;
+    left: 6.4815vh;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 1.8519vh;
+    color: #fff;
+}
+
+.magaz .main .leftbtns button .text .imgtext {
+    width: 2.5926vh;
+    height: 2.963vh;
+    position: relative;
+    top: 3.2407vh;
+    transform: rotate(-90deg);
+    left: -4.0741vh;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.burgerimg {
+    background: url(./images/burger.svg);
+}
+
+.lampochka {
+    background: url(./images/lampochka.svg);
+}
+
+.other {
+    background: url(./images/other.svg);
+}
+
+.magaz .main .leftbtns button .text .txt {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 1.8519vh;
+    color: #fff;
+    position: relative;
+    top: 4.4444vh;
+    left: 2.2222vh;
+}
+
+.magaz .main .mainbtns {
+    width: 92.037vh;
+    height: 55.3704vh;
+    position: absolute;
+    top: 0vh;
+    left: 18.0556vh;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.magaz .main .mainbtns::-webkit-scrollbar {
+    width: 12px;
+}
+
+.magaz .main .mainbtns::-webkit-scrollbar-thumb {
+    background-color: transparent;
+}
+
+.magaz .main .mainbtns::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+.magaz .main .mainbtns .box {
+    width: 21.4815vh;
+    height: 27.5vh;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+    margin-left: 1.1111vh;
+}
+
+.magaz .main .mainbtns .box .rectanagle {
+    border-radius: 1.1111vh 1.1111vh 0 0;
+    width: 19.7222vh;
+    height: 19.537vh;
+    position: relative;
+    top: 2.5926vh;
+    left: 0vh;
+    backdrop-filter: blur(0.2778vh);
+    /* overflow: hidden; */
+}
+
+.burger {
+    background: rgba(152, 113, 54, 0.2);
+    border: 0.1852vh solid #ff9839;
+}
+
+.magaz .main .mainbtns .box .rectanagle img {
+    width: 28.5185vh;
+    height: 20.6481vh;
+    position: absolute;
+    top: -0.463vh;
+    left: -4.2593vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    filter: blur(0.3704vh);
+    opacity: 0.2;
+}
+
+.magaz .main .mainbtns .box .rectanagle .title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 1.4815vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: relative;
+    top: 15.5556vh;
+    left: 1.3889vh;
+}
+
+.magaz .main .mainbtns .box .rectanagle .price {
+    width: 8.5185vh;
+    height: 2.963vh;
+    position: relative;
+    top: 13.0556vh;
+    left: 12.963vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 1.4815vh;
+    background: #fff;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 1.8519vh;
+    text-transform: uppercase;
+    color: #1d1d1d;
+}
+
+.magaz .main .mainbtns .box .rectanagle .pic {
+    width: 15.9259vh;
+    height: 10.1852vh;
+    position: absolute;
+    top: 4.0741vh;
+    left: 1.9444vh;
+}
+
+.magaz .main .mainbtns .box .rectanagle .pic img {
+    width: 15.9259vh;
+    height: 10.1852vh;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+    opacity: 1;
+    filter: blur(0vh);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.magaz .main .mainbtns .box .buy {
+    border-radius: 0 0 0.6481vh 0.6481vh;
+    width: 20vh;
+    height: 4.4444vh;
+    position: absolute;
+    top: 23.0556vh;
+    left: 0.0926vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 1.2963vh;
+    background: rgb(149, 149, 149);
+}
+
+.magaz .main .mainbtns .box .buy:hover {
+    background: #fff;
+    color: #000;
+}
+
+.magaz .main .buybtn {
+    position: absolute;
+    top: 60.7407vh;
+    left: 18.1481vh;
+    border: 0.1852vh solid #ff003d;
+    border-radius: 0.9259vh;
+    width: 46.9444vh;
+    height: 8.5185vh;
+    box-shadow: 0 0 4.3519vh 0 rgba(172, 0, 51, 0.16);
+    background: rgba(167, 7, 36, 0.39);
+}
+
+.magaz .main .buybtn .title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 2.7778vh;
+    color: #fff;
+    position: absolute;
+    top: 2.5926vh;
+    left: 3.2407vh;
+}
+
+.magaz .main .buybtn .price {
+    position: relative;
+    top: 1.8519vh;
+    left: 32.963vh;
+    border-radius: 0.9259vh;
+    width: 11.3889vh;
+    height: 4.8148vh;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 2.3148vh;
+    color: #171717;
+}
+
+.magaz .main .back {
+    border: 0.1852vh solid rgba(185, 185, 185, 0.45);
+    border-radius: 0.9259vh;
+    width: 40.7407vh;
+    height: 8.5185vh;
+    position: absolute;
+    top: 60.7407vh;
+    left: 67.5926vh;
+    background: rgba(52, 52, 52, 0.39);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 2.3148vh;
+    color: #fff;
+}
+
+.magaz .main .korzina {
+    backdrop-filter: blur(0.3704vh);
+    background: linear-gradient( 180deg, rgba(104, 104, 104, 0.16) 0%, rgba(55, 55, 55, 0.16) 100%);
+    position: absolute;
+    top: -0.2778vh;
+    left: 111.4815vh;
+    border-radius: 1.4815vh;
+    width: 57.8704vh;
+    height: 66.6667vh;
+}
+
+.magaz .main .korzina .title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 3.7037vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: relative;
+    top: 3.9815vh;
+    left: 3.5185vh;
+}
+
+.magaz .main .korzina .price {
+    width: 10.7407vh;
+    height: 5.6481vh;
+    position: relative;
+    top: -0.6481vh;
+    left: 44.4444vh;
+}
+
+.magaz .main .korzina .price .title {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 1.8519vh;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    position: relative;
+    top: 0vh;
+    left: 3.0556vh;
+}
+
+.magaz .main .korzina .price .subtitle {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 2.7778vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: absolute;
+    top: 2.2222vh;
+    left: 0vh;
+}
+
+.magaz .main .korzina .boxes {
+    width: 54.2593vh;
+    height: 33.3333vh;
+    position: relative;
+    top: 1.4815vh;
+    left: 2.5926vh;
+    overflow: hidden;
+}
+
+.magaz .main .korzina .boxes .box {
+    border: 0.1852vh solid #ff9839;
+    border-radius: 1.1111vh 1.1111vh 0 0;
+    width: 40.1852vh;
+    height: 6.6667vh;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+    margin-bottom: 1.4815vh;
+}
+
+.magaz .main .korzina .boxes .box .bx {
+    width: 40.1852vh;
+    height: 6.6667vh;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+    border-radius: 1.1111vh 1.1111vh 0 0;
+}
+
+.magaz .main .korzina .boxes .box .bx img {
+    width: 13.8889vh;
+    height: 10.1852vh;
+    position: relative;
+    top: -1.8519vh;
+    left: -2.7778vh;
+    filter: blur(0.2778vh);
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.4;
+}
+
+.magaz .main .korzina .boxes .box .bx .pic1 {
+    width: 6.6667vh;
+    height: 4.2593vh;
+    position: absolute;
+    top: 1.2037vh;
+    left: 0.9259vh;
+}
+
+.magaz .main .korzina .boxes .box .bx .pic1 .img {
+    width: 6.6667vh;
+    height: 4.2593vh;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+    background: url(./images/burger.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.magaz .main .korzina .boxes .box .bx .title1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 1.4815vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: absolute;
+    top: 2.4074vh;
+    left: 8.5185vh;
+}
+
+.magaz .main .korzina .boxes .box .bx .price1 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 1.8519vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: absolute;
+    top: 2.2222vh;
+    left: 31.1111vh;
+}
+
+.magaz .main .korzina .boxes .box .btns {
+    width: 10.9259vh;
+    height: 3.5185vh;
+    position: absolute;
+    top: 1.8519vh;
+    left: 38.6111vh;
+    display: flex;
+}
+
+.magaz .main .korzina .boxes .box .btns .left {
+    border-radius: 0 0.463vh 0.463vh 0;
+    width: 3.5185vh;
+    height: 3.5185vh;
+    background: rgba(132, 132, 132, 0.15);
+    transform: rotate(-180deg);
+    position: relative;
+    top: 0vh;
+    left: 3.5185vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 2.3148vh;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.magaz .main .korzina .boxes .box .btns .left:hover {
+    background: rgba(132, 132, 132, 0.15);
+    transform: rotate(-180deg);
+}
+
+.magaz .main .korzina .boxes .box .btns .count {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 2.7778vh;
+    text-transform: uppercase;
+    color: #fff;
+    position: relative;
+    top: 0.0926vh;
+    left: 4.6296vh;
+}
+
+.magaz .main .korzina .boxes .box .btns .right {
+    border-radius: 0.463vh 0 0 0.463vh;
+    width: 3.5185vh;
+    height: 3.5185vh;
+    background: rgba(132, 132, 132, 0.15);
+    transform: rotate(-180deg);
+    position: relative;
+    top: 0vh;
+    left: 5.2778vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 2.3148vh;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.magaz .main .korzina .boxes .box .btns .right:hover {
+    background: rgba(132, 132, 132, 0.15);
+    transform: rotate(-180deg);
+}

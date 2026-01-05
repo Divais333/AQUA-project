@@ -1,0 +1,18 @@
+{
+    "maxplayers": 1000,
+    "name": "🌊 AQUA PROJECT | #1 | 100.000.000$ | discord.gg/fednpEPehJ ",
+    "gamemode": "RolePlay",
+    "http-threads": 4,
+    "bind": "0.0.0.0",
+    "language": "ru",
+    "stream-distance": 500.0,
+    "announce": false,
+    "fdqn": "",
+    "csharp": "enabled",
+    "voice-chat": true,
+    "voice-chat-sample-rate": 48000,
+    "allow-cef-debugging": false,
+    "api-threading-debugging": false,
+    "port": 22005,
+    "net-queue-size-multiplier": 30
+}

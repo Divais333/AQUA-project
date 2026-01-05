@@ -1,0 +1,6 @@
+import { writable } from 'svelte/store';
+
+export const money = writable(1000);
+export const cash = writable(1000);
+export const donate = writable(0);
+export const loaderShow = writable(false);

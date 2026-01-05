@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqua Cef | @merumond</title>
+
+    <link rel="stylesheet" href="./assets/fonts/DINPro/stylesheet.css">
+
+    <link rel="stylesheet" href="./components/VueSlider/vue-slider.css">
+
+    <link rel="stylesheet" href="./views/main.css">
+    <link rel="stylesheet" href="./views/vehicle/audioplayer/style.css">
+</head>
+<body>
+    <div id="audioplayer" v-cloak>
+        <div v-if="Opened" class="audioplayer_container centrized">
+            <div class="audioplayer_container_header">
+                <div class="audioplayer_container_header_icon">
+                    <img src="./assets/pictures/audioPlayer/logo.png" alt="">
+                </div>
+                <div @click="SetPage('List')" :class="{ selected: Page == 'List' }" class="audioplayer_container_header_button"><p>Вся музыка</p></div>
+                <div @click="SetPage('Favorites')" :class="{ selected: Page == 'Favorites' }" class="audioplayer_container_header_button"><p>Избранное</p></div>
+                <div @click="Close()" class="audioplayer_container_header_button close"><p>Закрыть</p><span v-html="SVG['close']"></span></div>
+            </div>
+            
+            <div v-if="['List', 'Favorites'].includes(Page)" class="audioplayer_container_audios">
+                <div class="audioplayer_container_audios_names">
+                    <div class="audioplayer_container_audios_names_item">НАЗВАНИЕ</div>
+                    <div class="audioplayer_container_audios_names_item">ДЛИТЕЛЬНОСТЬ</div>
+                </div>
+
+                <div class="audioplayer_container_audios_items">
+                    <div v-for="(item, index) in GetList()" class="audioplayer_container_audios_item">
+                        <div @click="AudioPlayOrPause(item.Id)" class="audioplayer_container_audios_item_play">
+                            <img v-if="CurrentAudio.Id == item.Id && IsPlaying" src="./assets/pictures/audioPlayer/play-music.gif" class="playing" alt="">
+                            <img v-else src="./assets/pictures/audioPlayer/play.svg" alt="">
+                        </div>
+                        <div class="audioplayer_container_audios_item_name">
+                            <h1>{{ item.Name }}</h1>
+                            <p>{{ item.Description }}</p>
+                        </div>
+
+                        <div class="audioplayer_container_audios_item_duration">
+                            {{ item.Duration }}
+                        </div>
+
+                        <div class="audioplayer_container_audios_item_favorite" @click="FavoriteAction(item.Id)">
+                            <img v-if="!Favorites.includes(item.Id)" src="./assets/pictures/audioPlayer/non-favorite.svg" alt="">
+                            <img v-else src="./assets/pictures/audioPlayer/favorite.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div v-if="Page === 'MyMusic'" class="audioplayer_container_audios data">
+                <div class="audioplayer_container_data">
+                    <input v-model="CustomData.url" placeholder="Введите ссылку на аудио..." type="text" name="" id="">
+                    <button @click="CustomAudioPlay()">Проиграть трек</button>
+                </div>
+            </div>
+
+            <div class="audioplayer_container_player">
+                <div class="audioplayer_container_player_line"> <div :style="{ width: TimeData.Current / TimeData.Max * 100 + '%' }"></div> </div>
+                <div class="audioplayer_container_player_data">
+                    <div class="audioplayer_container_player_data_name">
+                        <h1>{{ CurrentAudio.SoundName }}</h1>
+                        <p>{{ CurrentAudio.SoundDescription }}</p>
+                    </div>
+
+                    <div class="audioplayer_container_player_data_icon reload">
+                        <img src="./assets/pictures/audioPlayer/previous_track.svg" alt="">
+                    </div>
+                    
+                    <div @click="AudioPlayOrPause(CurrentAudio.Id)" class="audioplayer_container_player_data_icon play">
+                        <img v-if="IsPlaying" src="./assets/pictures/audioPlayer/pause.svg" alt="">
+                        <img v-if="!IsPlaying" src="./assets/pictures/audioPlayer/play.svg" alt="">
+                    </div>
+                    
+                    <div class="audioplayer_container_player_data_icon loop">
+                        <img src="./assets/pictures/audioPlayer/cycle_arrows.svg" alt="">
+                    </div>
+
+                    <div class="audioplayer_container_player_data_icon volume">
+                        <transition-group name="audioPlayer_volumeBar">
+                            <div key="volumeBar" v-if="Volume.Opened" class="audioplayer_container_player_data_volumeBar centrized-gorizontal">
+                                <vue-range-slider step="1" min="0" max="100" tooltip="hover" value="1" v-model="Volume.Value"></vue-range-slider>
+                            </div>
+                        </transition-group>
+                        <img @click="StateVolume()" :class="{ active: Volume.Opened }" src="./assets/pictures/audioPlayer/sound.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pizzicato/0.6.4/Pizzicato.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+
+    <script src="./modules/rage.js"></script>
+    <script src="./modules/app.js"></script>
+    <script src="./modules/svg.js"></script>
+    <script src="./modules/SoundManager/index.js"></script>
+
+    <script src="./components/VueSlider/vue-slider.js"></script>
+
+    <script src="./views/vehicle/audioplayer/index.js"></script>
+</body>
+</html>

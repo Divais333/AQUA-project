@@ -1,0 +1,418 @@
+@import @styles/mixins.sass
+#Veh-Sell-Menu
+    position: absolute
+    width: 100%
+    height: 100%
+    display: flex
+    justify-content: center
+    align-items: center
+    background: linear-gradient(180deg, hsla(0, 0%, 39%, 0), hsla(0, 0%, 39%, .3))
+    .box_sell_menu
+        @include fluid("padding-left", 30)
+        @include fluid("padding-top", 26)
+        @include fluid("padding-bottom", 30)
+        @include fluid("padding-right", 30)
+        @include fluid("width", 500)
+        background-color: #1a1a1a
+        // @include fluid("border-radius", 6)
+        @include fluid("border-radius", 12)
+        overflow: hidden
+        position: relative
+        .seller-info
+            @include fluid("margin-bottom", 25)
+            width: 100%
+            display: flex
+            align-items: center
+            justify-content: flex-start
+            flex-direction: row
+            .seller-info__text-hint
+                @include fluid("margin-right", 6)
+                // font-family: var(--IntegratedFont), sans-serif
+                font-weight: 500
+                font-style: normal
+                @include fluid("font-size", 18)
+                color: #1074cd
+            .seller-info__text-nickname
+                @include fluid("margin-right", 6)
+                // font-family: var(--IntegratedFont), sans-serif
+                font-weight: 500
+                font-style: normal
+                @include fluid("font-size", 18)
+                color: #fbfbfb
+            .seller-info__text-id
+                // font-family: var(--IntegratedFont), sans-serif
+                font-weight: 500
+                font-style: normal
+                @include fluid("font-size", 18)
+                color: hsla(0, 0%, 98%, .5)
+        .close
+            display: flex
+            position: absolute
+            z-index: 9999
+            @include fluid("padding-left", 6)
+            @include fluid("padding-top", 6)
+            @include fluid("padding-bottom", 6)
+            @include fluid("padding-right", 6)
+            @include fluid("width", 24)
+            @include fluid("height", 24)
+            @include fluid("right", 25)
+            @include fluid("top", 25)
+            background: transparent
+            border: solid #2e2e2e
+            @include fluid("border-width", 1)
+            @include fluid("border-radius", 4)
+            cursor: pointer
+            transition: background-color .2s ease, border .2s ease
+            &:hover
+                background: #f8f8f8
+                border: solid #f8f8f8
+                @include fluid("border-width", 1)
+                svg path
+                    stroke: #060606
+            svg
+                @include fluid("width", 10)
+                @include fluid("height", 10)
+                path
+                    transition: stroke .2s ease
+        .picture-viewbox
+            @include fluid("margin-bottom", 25)
+            @include fluid("height", 280)
+            position: relative
+            background-color: #151515
+            border: solid #2e2e2e
+            @include fluid("border-width", 1)
+            @include fluid("border-radius", 8)
+            overflow: hidden
+            width: 100%
+            display: flex
+            justify-content: center
+            flex-direction: column
+            .vehicle-name
+                position: absolute
+                @include fluid("top", 18)
+                @include fluid("left", 20)
+                @include fluid("gap", 6)
+                display: flex
+                flex-direction: column
+                align-items: flex-start
+                flex-direction: row
+                .title-container
+                    display: flex
+                    flex-direction: row
+                    align-items: center
+                    @include fluid("gap", 8)
+                    position: relative
+                    z-index: 2
+                    .vehicle-name__text
+                        // font-family: var(--IntegratedFont), sans-serif;
+                        font-weight: 900
+                        font-style: normal
+                        @include fluid("font-size", 16)
+                        color: #f8f8f8
+            .vehicle-picture
+                object-fit: cover
+                transform: scale(.5357)
+                transform-origin: center
+                height: 100%
+                width: 100%
+                pointer-events: none
+                display: flex
+            .vehicle-number
+                @include fluid("padding-top", 3)
+                @include fluid("padding-bottom", 3)
+                @include fluid("padding-left", 6)
+                @include fluid("padding-right", 6)
+                background-color: #2e2e2e
+                @include fluid("border-radius", 3)
+                display: flex
+                align-items: center
+                flex-direction: row
+                .vehicle-number__text
+                    // font-family: var(--IntegratedFont), sans-serif
+                    font-weight: 500
+                    font-style: normal
+                    @include fluid("font-size", 12)
+                    color: #fff
+                    text-transform: uppercase
+            .vehicle-meta
+                display: flex
+                position: absolute
+                bottom: 0
+                left: 0
+                width: 100%
+                flex-direction: row
+                justify-content: space-between
+                @include fluid("padding-top", 20)
+                @include fluid("padding-bottom", 20)
+                @include fluid("padding-left", 20)
+                @include fluid("padding-right", 20)
+                .original-price
+                    @include fluid("width", 64)
+                    display: flex
+                    flex-direction: column
+                    display: flex
+                    align-content: flex-start
+                    justify-content: flex-start
+                    .original-price__text
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 400
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: hsla(0, 0%, 97%, .5)
+                        @include fluid("margin-bottom", 8)
+                    .original-price__value
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 900
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: #f8f8f8
+                        white-space: nowrap
+                .fuel-type
+                    @include fluid("width", 64)
+                    display: flex
+                    flex-direction: column
+                    align-items: center
+                    justify-content: flex-start
+                    .fuel-type__text
+                        white-space: nowrap
+                        // font-family: var(--IntegratedFont), sans-serif;
+                        font-weight: 400
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: hsla(0, 0%, 97%, .5)
+                        @include fluid("margin-bottom", 8)
+                    .fuel-type__value
+                        white-space: nowrap
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 900
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: #f8f8f8
+                .mileage
+                    @include fluid("width", 64)
+                    display: flex
+                    flex-direction: column
+                    align-items: flex-end
+                    justify-content: flex-start
+                    .mileage__text
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 400
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: hsla(0, 0%, 97%, .5)
+                        @include fluid("margin-bottom", 8)
+                    .mileage__value
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 900
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: #f8f8f8
+                        white-space: nowrap
+            .vehicle-data
+                position: absolute
+                @include fluid("top", 18)
+                @include fluid("right", 20)
+                @include fluid("gap", 4)
+                display: flex
+                flex-direction: column
+                align-items: flex-end
+                .capacity
+                    @include fluid("padding-top", 3)
+                    @include fluid("padding-bottom", 3.5)
+                    @include fluid("padding-left", 6)
+                    @include fluid("padding-right", 3)
+                    background-color: #2e2e2e
+                    @include fluid("border-radius", 3)
+                    display: flex
+                    align-items: center
+                    .capacity__text
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 12)
+                        color: #fff
+                        text-transform: uppercase
+                        align-items: center
+                    .capacity__icon
+                        @include fluid("width", 14)
+                        @include fluid("height", 14)
+                        @include fluid("margin-left", 4)
+        .container
+            background-color: transparent
+            flex: 1
+            width: 100%
+            display: flex
+            flex-direction: column
+            .content
+                padding: 0
+                display: flex
+                flex-direction: column
+                .tuning
+                    margin-top: 0
+                    display: flex
+                    flex-direction: column
+                    width: 100%
+                    .tuning__title
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 16)
+                        color: #f8f8f8
+                        @include fluid("line-height", 20)
+                        @include fluid("margin-bottom", 12)
+                    .tune-items
+                        @include fluid("margin-bottom", 32)
+                        display: flex
+                        flex-direction: row
+                        .tune
+                            @include fluid("margin-right", 20)
+                            display: flex
+                            flex-direction: row
+                            align-items: center
+                            .tune__picture
+                                @include fluid("width", 20)
+                                @include fluid("height", 20)
+                            .tune__level
+                                // font-family: var(--IntegratedFont), sans-serif
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 20)
+                                @include fluid("margin-left", 10)
+                                @include fluid("line-height", 1.5)
+                                color: #f8f8f8
+                    .vehicle-status
+                        @include fluid("margin-bottom", 30)
+                        width: 100%
+                        .vehicle-status__title
+                            @include fluid("margin-bottom", 16)
+                            // font-family: var(--IntegratedFont), sans-serif
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 16)
+                            color: #f8f8f8
+                        .list
+                            flex-wrap: wrap
+                            display: flex
+                            flex-direction: row
+                .vehicle-price
+                    @include fluid("padding-top", 13.25)
+                    @include fluid("padding-bottom", 13.25)
+                    @include fluid("padding-left", 16)
+                    @include fluid("padding-right", 16)
+                    @include fluid("margin-bottom", 25)
+                    background-color: #151515
+                    @include fluid("border-radius", 6)
+                    border: solid #2e2e2e
+                    @include fluid("border-width", 1)
+                    display: flex
+                    flex-direction: row
+                    align-items: center
+                    justify-content: space-between
+                    width: 100%
+                    .vehicle-price__text
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 16)
+                        color: hsla(0, 0%, 98%, .5)
+                    .vehicle-price__value
+                        color: #fbfbfb
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 16)
+                .confirm-action
+                    @include fluid("margin-bottom", 25)
+                    transition: opacity .2s ease
+                    display: flex
+                    align-items: center
+                    flex-direction: row
+                    .checkbox
+                        position: relative
+                        @include fluid("width", 24)
+                        @include fluid("height", 24)
+                        display: flex
+                        justify-content: center
+                        align-items: center
+                        &.confirmed
+                            z-index: 3
+                            svg
+                                opacity: 1
+                                @include fluid("width", 8)
+                                @include fluid("height", 12)
+                                position: absolute
+                                pointer-events: none
+                                stroke: #f8f8f8
+                                transition: opacity .2s ease
+                            .checkbox__input
+                                background: #1074cd
+                                border: solid #1074cd
+                                @include fluid("border-width", 1)
+                        .checkbox__input
+                            appearance: none
+                            -webkit-appearance: none
+                            width: inherit
+                            height: inherit
+                            background: #1c1c1c
+                            border: solid #2e2e2e
+                            @include fluid("border-width", 1)
+                            @include fluid("border-radius", 4)
+                            position: absolute
+                            cursor: pointer
+                            transition: background .2s ease, border .2s ease
+                        
+                    .confirm-action__text
+                        // font-family: var(--IntegratedFont), sans-serif
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: hsla(0, 0%, 100%, .5)
+                        @include fluid("margin-left", 10)
+                        cursor: pointer
+            .control-buttons
+                margin-top: auto
+                position: relative
+                bottom: 0
+                width: 100%
+                display: flex
+                flex-direction: row
+                align-items: center
+                justify-content: space-between
+                .control-button
+                    @include fluid("margin-right", 6)
+                    @include fluid("height", 48)
+                    @include fluid("border-radius", 6)
+                    cursor: pointer
+                    // transition-property: opacity cursor
+                    transition: .2s ease
+                    // font-family: var(--IntegratedFont), sans-serif
+                    font-weight: 500
+                    font-style: normal
+                    @include fluid("font-size", 16)
+                    background-color: hsla(0, 0%, 100%, .08)
+                    color: #fff
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    width: 100%
+                    &.opasitybutton
+                        
+                        &.disable
+                            opacity: .5
+                            pointer-events: none
+                        &.active
+                            cursor: pointer
+                            background-color: #1074cd
+                            color: #f8f8f8
+                    &:hover
+                        
+                        cursor: pointer
+                        background-color: #1074cd
+                        color: #f8f8f8
+
+
+
+
+
+
+

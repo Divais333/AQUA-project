@@ -1,0 +1,29 @@
+{
+  "service-cost": 1000,
+  "min-distance-for-service": 65,
+  "locations": [
+    {
+      "positions": [
+        {
+          "x": -357.22397,
+          "y": -759.96136,
+          "z": 34.032417,
+          "heading": -86.0
+        },
+        {
+          "x": -357.1538,
+          "y": -756.8168,
+          "z": 34.03295,
+          "heading": -86.0
+        }
+      ],
+      "npc-position": {
+        "x": -346.81076,
+        "y": -817.1189,
+        "z": 31.556623,
+        "heading": 147.0
+      },
+      "npc-model": "s_m_y_airworker"
+    }
+  ]
+}

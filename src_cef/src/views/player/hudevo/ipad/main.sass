@@ -1,0 +1,3959 @@
+@import '@styles/mixins.sass'
+@import './assets/fonts/Gilroy/stylesheet.css'
+
+#newphone
+    z-index: 10000
+    position: absolute
+    width: 100%
+    height: 100%
+    display: flex
+    flex-direction: column
+    align-items: flex-end
+    justify-content: flex-end
+    font-family: 'Gilroy'
+    color: #000000
+    font-weight: 500
+    font-size: 1.6667vh
+    line-height: 1.9444vh
+    padding-bottom: 7.4074vh
+    padding-right: 7.4074vh
+    &.notif
+        bottom: -45.5556vh
+    .newphone__loader
+        position: absolute
+        left: 0
+        top: 0
+        z-index: 30000
+        width: 27.2222vh
+        height: 58.7037vh
+        background: #1B1B1B
+        border-radius: 1.1111vh
+        margin-bottom: 1.2963vh
+        margin-right: 1.5741vh
+        margin-left: 1.5741vh
+        margin-top: 1.2963vh
+        display: flex
+        flex-direction: column
+        &.small
+            width: 100%
+            height: 100%
+            margin: 0
+    .newphone__loader_spinner
+        position: relative
+        width: 5.5556vh
+        height: 5.5556vh
+        background: #6e6e6e
+        padding: 0.9259vh
+        border-radius: 0.9259vh
+        align-self: center
+        position: absolute
+        top: 50%
+        left: 50%
+        transform: translate(-50%, -50%)
+
+        div
+            width: 6%
+            height: 16%
+            background: #FFF
+            position: absolute
+            left: 49%
+            top: 43%
+            opacity: 0
+            -webkit-border-radius: 4.6296vh
+            -webkit-box-shadow: 0 0 0.2778vh rgba(0, 0, 0, 0.2)
+            -webkit-animation: fade 1s linear infinite
+
+            &.bar1
+                -webkit-transform: rotate(0deg) translate(0, -130)
+                -webkit-animation-delay: 0s
+
+            &.bar2
+                -webkit-transform: rotate(30deg) translate(0, -130)
+                -webkit-animation-delay: -0.9167s
+
+            &.bar3
+                -webkit-transform: rotate(60deg) translate(0, -130)
+                -webkit-animation-delay: -0.833s
+
+            &.bar4
+                -webkit-transform: rotate(90deg) translate(0, -130)
+                -webkit-animation-delay: -0.7497s
+
+            &.bar5
+                -webkit-transform: rotate(120deg) translate(0, -130)
+                -webkit-animation-delay: -0.667s
+
+            &.bar6
+                -webkit-transform: rotate(150deg) translate(0, -130)
+                -webkit-animation-delay: -0.5837s
+
+            &.bar7
+                -webkit-transform: rotate(180deg) translate(0, -130)
+                -webkit-animation-delay: -0.5s
+
+            &.bar8
+                -webkit-transform: rotate(210deg) translate(0, -130)
+                -webkit-animation-delay: -0.4167s
+
+            &.bar9
+                -webkit-transform: rotate(240deg) translate(0, -130)
+                -webkit-animation-delay: -0.333s
+
+            &.bar10
+                -webkit-transform: rotate(270deg) translate(0, -130)
+                -webkit-animation-delay: -0.2497s
+
+            &.bar11
+                -webkit-transform: rotate(300deg) translate(0, -130)
+                -webkit-animation-delay: -0.167s
+
+            &.bar12
+                -webkit-transform: rotate(330deg) translate(0, -130)
+                -webkit-animation-delay: -0.0833s
+
+    @-webkit-keyframes fade
+        from
+            opacity: 1
+
+        to
+            opacity: 0.25
+
+    .no-loader
+        .newphone__loader
+            visibility: hidden !important
+            opacity: 0 !important
+            display: none !important
+
+    .box-between
+        display: flex
+        justify-content: space-between
+        align-items: center
+    .newphone__image
+        width: 30.3704vh
+        height: 61.2963vh
+        background-image: url(http://s2.heone.site/src/views/player/hudevo/phonenew/assets/images/phone.png)
+        background-repeat: no-repeat
+        background-size: contain
+        background-position: center
+        display: flex
+        align-items: center
+        justify-content: center
+        padding-bottom: 1.7963vh
+        padding-right: 1vh
+        padding-left: 0.6vh
+        padding-top: 1vh
+        position: relative
+    .newphone__background
+        height: 100%
+        width: 100%
+        background-image: url(./assets/images/background1.png)
+        background-repeat: no-repeat
+        background-size: cover
+        background-position: center
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        &.over-hiden
+            overflow: hidden
+
+
+    .newphone__notification
+        position: absolute
+        left: 50%
+        top: 5.5556vh
+        transform: translate(-50%, 0)
+        background: #FFFFFF
+        border-radius: 0.9259vh
+        width: 26.2963vh
+        padding: 1.1111vh
+        z-index: 200000
+        box-shadow: 0.1852vh 0.1852vh 0.2778vh #000
+        .box-between
+            line-height: normal
+            font-size: 1.2963vh
+            font-weight: 500
+            color: rgba(0, 0, 0, 0.5)
+        .fw-bold
+            font-weight: 600
+
+    .newphone__header
+        z-index: 20000
+        position: relative
+        min-height: 2.4074vh
+        max-height: 2.4074vh
+        display: flex
+        justify-content: space-between
+        align-items: flex-end
+        padding-right: 1.5741vh
+        padding-left: 1.5741vh
+        font-weight: 700
+        font-size: 1.2963vh
+        line-height: 1.0185vh
+        .newphone__header_image
+            height: 2.4074vh
+            width: 12.2222vh
+            background-image: url(./assets/images/header.png)
+            background-repeat: no-repeat
+            background-size: cover
+            background-position: center
+            border-radius: 0vh 0vh 1.6667vh 1.6667vh
+            margin-right: 0.463vh
+            margin-left: 0.463vh
+        .time
+            margin-right: 0.463vh
+            line-height: 0.0926vh
+            color: white
+            text-shadow: 0vh 0vh 0.2778vh #000
+            font-size: 1.4815vh
+        .phoneicons-location
+            color: white
+            text-shadow: 0vh 0vh 0.2778vh #000
+            font-size: 1.1111vh
+        .newphone__header_connection
+            display: flex
+            align-items: flex-end
+            .newphone__header_connect
+                width: 0.1852vh
+                background: #000000
+                margin-right: 0.0926vh
+            .newphone__header_connect1
+                height: 0.463vh
+            .newphone__header_connect2
+                height: 0.5556vh
+            .newphone__header_connect3
+                height: 0.6481vh
+            .newphone__header_connect4
+                height: 0.7407vh
+        .newphone__header_battery
+            color: white
+            text-shadow: 0vh 0vh 0.2778vh #000
+            font-size: 1.0185vh
+        .box-between
+            width: 6.2963vh
+            align-items: flex-end
+            font-size: 1.2963vh
+        .box-flex
+            width: 6.2963vh
+            align-items: center
+        .newphone__header_text
+            font-size: 0.9259vh
+            color: white
+            text-shadow: 0vh 0vh 0.2778vh #000
+            &.ml-auto
+                margin-left: auto
+                margin-right: 0.463vh
+    .newphone__mainmenu_grid
+        display: grid
+        grid-template-columns: repeat(4, 1fr)
+        grid-template-rows: repeat(4, 1fr)
+        grid-gap: 0.3704vh
+        -moz-column-gap: 0.3704vh
+        column-gap: 0.3704vh
+        width: 100%
+        margin-top: 3vh
+        padding-right: 1.1111vh
+        padding-left: 1.1111vh
+    .newphone__mainmenu_element
+        display: flex
+        flex-direction: column
+        align-items: center
+        cursor: pointer
+        width: 5.9259vh
+        transition: all 0.5s ease
+        &:hover
+            transition: all 0.5s ease
+            .newphone__mainmenu_icon
+                box-shadow: 0vh 0vh 2.2222vh rgba(255, 255, 255, 0.3)
+    .newphone__mainmenu_icon
+        width: 4.2593vh
+        height: 4.2593vh
+        background-size: contain
+        background-repeat: no-repeat
+        background-position: center
+        border-radius: 1.5111vh
+    .newphone__mainmenu_name
+        margin-top: 0.3704vh
+        text-align: center
+        font-weight: 500
+        color: white
+        text-shadow: 0.0926vh 0.0926vh 0.0926vh #000
+        font-size: 1.1111vh
+        line-height: 1.4815vh
+    .newphone__mainmenu_bottom
+        margin-top: auto
+        display: flex
+        align-items: center
+        justify-content: space-between
+        width: 25.7407vh
+        height: 6.8519vh
+        background: rgba(174, 173, 173, 0.1)
+        border-radius: 2.4074vh
+        margin-bottom: 0.7407vh
+        margin-left: 1.5407vh
+        margin-right: 0.7407vh
+        padding-right: 1.2963vh
+        padding-left: 1.2963vh
+    .newphone__mainmenu_weather
+        grid-column-start: 1
+        grid-column-end: 5
+        grid-row-start: 1
+        grid-row-end: 3
+        display: flex
+        flex-direction: column
+        align-items: center
+        font-size: 1.2963vh
+        line-height: 1.4815vh
+        width: 100%
+        height: 100%
+        font-weight: 500
+        color: #000000
+        transition: all 0.5s ease
+        padding-bottom: 2vh
+        &:hover
+            transition: all 0.5s ease
+        .phoneicons-location
+            margin-left: 0.463vh
+            font-size: 0.9259vh
+            color: white
+            text-shadow: 0.0926vh 0.0926vh 0.0926vh #000
+            font-weight: 500
+        .newphone__mainmenu_currentweather
+            border-radius: 1.1111vh
+            height: 11.8519vh
+            padding: 1.2963vh
+            display: flex
+            height: 10.6481vh
+            width: 16.6481vh
+            min-height: 10.6481vh
+            min-width: 10.6481vh
+            flex-direction: column
+            align-items: center
+            background-position: center
+            background-repeat: no-repeat
+            color: white
+            background-size: cover
+            &.newphone__weather_imagecloud
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/cloud.png)
+            &.newphone__weather_imagefog
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/fog.png)
+            &.newphone__weather_imagerain
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/rain.png)
+            &.newphone__weather_imagesnow
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/snow.png)
+            &.newphone__weather_imagesunny
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/sunny.png)
+            &.newphone__weather_imagethunder
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/thunder.png)
+            &.newphone__weather_imagenight
+                border-radius: 1.1111vh
+                background-image: url(./assets/images/mainmenu__weather/night.png)
+            &.newphone__weather_imagenightcloud
+                background-image: url(./assets/images/mainmenu__weather/nightcloud.png)
+            &.newphone__weather_imagenightfog
+                background-image: url(./assets/images/mainmenu__weather/nightfog.png)
+            &.newphone__weather_imagenightrain
+                background-image: url(./assets/images/mainmenu__weather/nightrain.png)
+            &.newphone__weather_imagenightthunder
+                background-image: url(./assets/images/mainmenu__weather/nightthunder.png)
+            &.newphone__weather_imagenightsnow
+                background-image: url(./assets/images/mainmenu__weather/nightsnow.png)
+            .box-flex
+                z-index: 10001
+                align-items: center
+            .newphone__weather_gradus
+                margin-top: 0.2778vh
+                margin-bottom: 1.1111vh
+                z-index: 10001
+                font-size: 2.963vh
+                line-height: 3.4259vh
+                font-style: normal
+                font-weight: normal
+    .newphone__weather_icon
+        width: 2.2222vh
+        height: 2.2222vh
+        margin-right: 0.463vh
+        background-repeat: no-repeat
+        background-size: contain
+        background-position: center
+        &.cloud
+            background-image: url(./assets/images/weather/cloud_small.png)
+        &.fog
+            background-image: url(./assets/images/weather/fog_small.png)
+        &.rain
+            background-image: url(./assets/images/weather/rain_small.png)
+        &.snow
+            background-image: url(./assets/images/weather/snow_small.png)
+        &.sunny
+            background-image: url(./assets/images/weather/sun_small.png)
+        &.thunder
+            background-image: url(./assets/images/weather/thunder_small.png)
+        &.night
+            background-image: url(./assets/images/weather/moon_small.png)
+        &.nightcloud
+            background-image: url(./assets/images/weather/moon_small_cloud.png)
+        &.nightfog
+            background-image: url(./assets/images/weather/moon_small_fog.png)
+        &.nightrain
+            background-image: url(./assets/images/weather/moon_small_rain.png)
+        &.nightthunder
+            background-image: url(./assets/images/weather/moon_small_thunder.png)
+        &.nightsnow
+            background-image: url(./assets/images/weather/moon_small_snow.png)
+    .newphone__weather_sunny
+        background: white
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #FDC964 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_cloud
+        background: white
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #C4DAE7 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_rain
+        background: white
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #B5DFF7 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_snow
+        background: white
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #EFF5F8 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_thunder
+        background: white
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #BEBEBE 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_fog
+        background: white
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #C3CCD4 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_night
+        background: #052947
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #0f1e2b 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_nightcloud
+        background: #052947
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #0f1e2b 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_nightfog
+        background: #052947
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #0f1e2b 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_nightrain
+        background: #052947
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #0f1e2b 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_nightthunder
+        background: #052947
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #0f1e2b 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather_nightsnow
+        background: #052947
+        position: relative
+        &::after
+            border-radius: 1.1111vh
+            content: ''
+            width: 100%
+            height: 100%
+            position: absolute
+            left: 0
+            top: 0
+            background: linear-gradient(180deg, #0f1e2b 29.17%, rgba(255, 255, 255, 0) 100)
+    .newphone__weather
+        width: 100%
+        height: 100%
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        &::after
+            border-radius: 1.1111vh
+            z-index: 10001
+        .newphone__weather_icon
+            width: 2.2222vh
+            height: 2.2222vh
+            margin-right: 0.463vh
+            background-repeat: no-repeat
+            background-size: contain
+            background-position: center
+            &.cloud
+                background-image: url(./assets/images/weather/cloud_small.png)
+            &.fog
+                background-image: url(./assets/images/weather/fog_small.png)
+            &.rain
+                background-image: url(./assets/images/weather/rain_small.png)
+            &.snow
+                background-image: url(./assets/images/weather/snow_small.png)
+            &.sunny
+                background-image: url(./assets/images/weather/sun_small.png)
+            &.thunder
+                background-image: url(./assets/images/weather/thunder_small.png)
+            &.night
+                background-image: url(./assets/images/weather/moon_small.png)
+            &.nightcloud
+                background-image: url(./assets/images/weather/moon_small_cloud.png)
+            &.nightfog
+                background-image: url(./assets/images/weather/moon_small_fog.png)
+            &.nightrain
+                background-image: url(./assets/images/weather/moon_small_rain.png)
+            &.nightthunder
+                background-image: url(./assets/images/weather/moon_small_thunder.png)
+            &.nightsnow
+                background-image: url(./assets/images/weather/moon_small_snow.png)
+        .newphone__weather_headicon
+            width: 2.2222vh
+            height: 2.2222vh
+            margin-right: 1.4815vh
+            background-repeat: no-repeat
+            background-size: contain
+            background-image: url(./assets/images/weather.png)
+            background-position: center
+        .blue
+            color: #3D77FA
+            margin-left: 0.463vh
+        .newphone__weather_header
+            display: flex
+            align-items: center
+            z-index: 20000
+            position: relative
+            font-size: 1.6667vh
+            line-height: 1.9444vh
+            font-weight: bold
+        .box-column
+            z-index: 20000
+        .newphone__weather_day
+            margin-top: 0.9259vh
+            font-size: 1.4815vh
+            line-height: 1.7593vh
+            font-weight: 500
+        .newphone__weather_city
+            margin-top: 0.3704vh
+            font-size: 1.8519vh
+            line-height: 2.2222vh
+            font-weight: bold
+        .newphone__weather_image
+            z-index: 20000
+            width: 100%
+            height: 19.8148vh
+            background-size: contain
+            background-position: right
+            background-repeat: no-repeat
+            margin-top: 1.8519vh
+            &.cloud
+                background-image: url(./assets/images/weather/cloud.png)
+            &.fog
+                background-image: url(./assets/images/weather/fog.png)
+            &.rain
+                background-image: url(./assets/images/weather/rain.png)
+            &.snow
+                background-image: url(./assets/images/weather/snow.png)
+            &.sunny
+                background-image: url(./assets/images/weather/sun.png)
+            &.thunder
+                background-image: url(./assets/images/weather/thunder.png)
+            &.night
+                background-image: url(./assets/images/weather/moon.png)
+            &.nightcloud
+                background-image: url(./assets/images/weather/mooncloud.png)
+            &.nightfog
+                background-image: url(./assets/images/weather/moonfog.png)
+            &.nightrain
+                background-image: url(./assets/images/weather/moonrain.png)
+            &.nightthunder
+                background-image: url(./assets/images/weather/moonthunder.png)
+            &.nightsnow
+                background-image: url(./assets/images/weather/moonsnow.png)
+        .newphone__weather_temp
+            display: flex
+            font-size: 8.3333vh
+            line-height: 9.9074vh
+            font-weight: 500
+            z-index: 20000
+            .newphone__weather_number
+                margin-right: 0.9259vh
+            .newphone__weather_type
+                font-size: 2.2222vh
+                line-height: 2.6852vh
+            .newphone__weather_gr
+                height: 5.5556vh
+        .newphone__weather_list
+            display: flex
+            align-items: center
+            justify-content: space-between
+            font-size: 1.2963vh
+            line-height: 1.4815vh
+            padding-right: 1.8519vh
+            margin-top: 1.8519vh
+            font-weight: 500
+            z-index: 20000
+            .newphone__weather_element
+                display: flex
+                flex-direction: column
+                align-items: center
+                justify-content: center
+                .newphone__weather_time
+                    margin-bottom: 0.9259vh
+                .newphone__weather_icon
+                    margin: 0
+                .newphone__weather_temper
+                    margin-top: 0.9259vh
+                    font-size: 1.3889vh
+                    line-height: 1.5741vh
+                    font-weight: 600
+    .newphone__homebutton
+        height: 0.5556vh
+        width: 100%
+        display: flex
+        align-items: center
+        justify-content: center
+        z-index: 20000
+        margin-top: auto
+        margin-bottom: 1.1111vh
+        margin-top: 1.1111vh
+        .newphone__homebutton_button
+            width: 18.5185vh
+            height: 0.5556vh
+            background: #fff
+            border-radius: 0.2778vh
+    .newphone__weather_content
+        display: flex
+        flex-direction: column
+        width: 100%
+        height: 100%
+        padding-left: 1.8519vh
+        padding-top: 1.8519vh
+        padding-bottom: 1.8519vh
+
+
+    .newphone__maps_wrapper
+        position: absolute
+        top: 0
+        left: 0
+        width: 100%
+        height: 100%
+        overflow: hidden
+
+        .newphone__maps_icon
+            font-size: 2.3148vh
+            color: #FB4F69
+            position: absolute
+            top: calc(50% - 0vh)
+            left: calc(50% - 0vh)
+            transform: translate(-50%, -50%)
+            pointer-events: none
+            z-index: 1
+
+        .newphone__maps_container
+            position: relative
+            pointer-events: none
+
+            .newphone__maps_image
+                position: absolute
+                top: 0
+                left: 0
+                //background-image: url('./images/images/rsz_1map.jpg')
+                width: 758.5185vh
+                height: 758.5185vh
+                background-repeat: no-repeat
+                background-position: top left
+                pointer-events: none
+
+    .newphone__maps
+        position: relative
+        overflow: hidden
+        width: 29.2222vh
+        height: 58.7037vh
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        //background-position: -74.0741vh -55.5556vh
+        //background-repeat: no-repeat
+        color: white
+
+        .newphone__maps_box
+            position: absolute
+            top: 0
+            left: 0
+            width: 100%
+            height: 58.7037vh
+
+        .newphone__maps_content
+            display: flex
+            flex-direction: column
+            width: 100%
+            height: auto
+            padding-left: 1.8519vh
+            padding-top: 1.8519vh
+            z-index: 1
+        .box-flex
+            align-items: center
+        &.taxi
+            .newphone__important_icon, .newphone__chevron-back
+                color: #FF7A00 !important
+            .newphone__maps_square, .newphone__project_button
+                background: #FF7A00 !important
+            .newphone__maps_element
+                .newphone__maps_elementicon
+                    color: #FF7A00 !important
+            .newphone__project_button
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    background: #d36600 !important
+            .newphone__maps_selected
+                .box-column
+                    .newphone__maps_headersubtitle
+                        font-size: 1.1111vh
+        &.mech
+            .newphone__important_icon, .newphone__chevron-back, .newphone__column_subtitle
+                color: #3E3E3E !important
+            .newphone__maps_square, .newphone__project_button
+                background: #3E3E3E !important
+            .newphone__maps_element
+                .newphone__maps_elementicon
+                    color: #3E3E3E !important
+            .newphone__project_button
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    background: #5a5a5a !important
+            .newphone__chevron-back
+                color: #DA2640 !important
+            .newphone__client_button
+                background: rgba(231, 29, 54, 0.2)
+                color: #DA2640
+                font-size: 1.4815vh
+        .newmphone__maps_circle
+            background: #A6B1BA
+            min-width: 1.4815vh
+            height: 1.4815vh
+            position: relative
+            border-radius: 50%
+            margin-right: 0.9259vh
+            margin-bottom: 2.4074vh
+            .newmphone__maps_circle2
+                position: absolute
+                background: white
+                left: 50%
+                top: 50%
+                transform: translate(-50%, -50%)
+                min-width: 0.3704vh
+                min-height: 0.3704vh
+                border-radius: 50%
+        .newphone__maps_column
+            display: flex
+            flex-direction: column
+            width: 100%
+            padding-bottom: 0.9259vh
+            margin-bottom: 1.6667vh
+            border-bottom: 2, "solid #E2EAF0"
+            cursor: pointer
+            &.hover
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    border-bottom: 2, "solid #707477"
+                    .newphone__column_title
+                        color: #666f75
+                    .newphone__column_subtitle
+                        color: #c46004
+            .newphone__column_title
+                font-size: 1.4815vh
+                line-height: 1.7593vh
+                color: #869199
+                font-weight: 500
+            .newphone__column_subtitle
+                margin-top: 0.3704vh
+                font-size: 1.6667vh
+                line-height: 1.9444vh
+                color: #FF7A00
+                font-weight: 500
+
+    .newphone__maps_icon
+        color: #FB4F69
+        font-size: 2.7778vh
+    .newphone__maps_headerimage
+        width: 2.963vh
+        height: 2.963vh
+        background-image: url('./assets/images/renticon.png')
+        background-position: center
+        background-size: contain
+        background-repeat: no-repeat
+        margin-right: 1.4815vh
+        &.trucker
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/trucker.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.taxi
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/taxi.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.tinderimg
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/tinder.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.mech
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/mech.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.radio
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/radioicon.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.rent
+            width: 1.8519vh
+            height: 1.8519vh
+            background-image: url('./assets/images/renticon.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.property
+            width: 1.8519vh
+            height: 1.8519vh
+            background-image: url('./assets/images/propertyicon.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.news
+            width: 5.0926vh
+            height: 2.2222vh
+            background-image: url('./assets/images/newsicon.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.9259vh
+        &.ravito
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/avito.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.3704vh
+        &.auction
+            width: 2.963vh
+            height: 2.963vh
+            background-image: url('./assets/images/auction.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-right: 0.3704vh
+        &.small
+            background-image: url('./assets/images/notification.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            width: 1.8519vh
+            height: 1.8519vh
+            border-radius: 0.3704vh
+    .newphone__maps_headertitle
+        font-weight: bold
+        font-size: 1.3889vh
+        line-height: 1.8519vh
+        margin-bottom: 0.3704vh
+    .newphone__maps_headertitleGPS
+        font-weight: bold
+        font-size: 1.3889vh
+        line-height: 1.8519vh
+        margin-bottom: 0.3704vh
+        &.mw-60
+            max-width: 5.5556vh
+            width: 5.5556vh
+    .newphone__maps_headersubtitle
+        color: #E2EAF0
+        font-weight: normal
+        font-style: normal
+        font-size: 1.1111vh
+        line-height: 1.4815vh
+    .newphone__maps_headersubtitleGPS
+        color: #E2EAF0
+        font-weight: normal
+        font-style: normal
+        text-shadow: 0.1852vh 0.1852vh 0.2778vh #000
+        font-size: 1.1111vh
+        line-height: 1.4815vh
+    .newphone__maps_importannt
+        display: flex
+        overflow-x: scroll
+        overflow-y: hidden
+        margin-top: auto
+        width: 100%
+        color: #000000
+        &::-webkit-scrollbar
+            width: 0vh
+            opacity: 0
+        &::-webkit-scrollbar-track
+            background: rgba(255, 255, 255, 0)
+            border-radius: 0.5556vh
+            opacity: 0
+        &::-webkit-scrollbar-thumb
+            background: rgba(255, 255, 255, 0)
+            border-radius: 0.5556vh
+            opacity: 0
+
+        .newphone__important_element
+            display: flex
+            align-items: center
+            padding-left: 1.2963vh
+            padding-right: 1.2963vh
+            padding-top: 0.7407vh
+            padding-bottom: 0.7407vh
+            background: #FFFFFF
+            box-shadow: 0vh 0.3704vh 0.3704vh rgba(0, 0, 0, 0.25)
+            border-radius: 1.8519vh
+            margin-right: 0.9259vh
+            font-size: 1.2963vh
+            cursor: pointer
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                box-shadow: 0vh 0vh 0.5556vh rgba(0, 0, 0, 0.4)
+            .newphone__important_icon
+                margin-right: 0.463vh
+                color: #DA2640
+                font-size: 1.1111vh
+    .newphone__maps_categories
+        width: 100%
+        height: auto
+        margin-top: auto
+        max-height: 52.7778vh
+        background: #1B1B1B
+        border-radius: 3.1481vh 3.1481vh 1.1111vh 1.1111vh
+        color: #fff
+        display: flex
+        flex-direction: column
+        z-index: 1
+        .newphone__maps_price
+            display: flex
+            align-items: center
+            position: relative
+            width: 100%
+            height: 6.4815vh
+            padding-left: 2.5926vh
+            color: white
+            .newphone__maps_car
+                position: absolute
+                right: 0vh
+                top: -2.7778vh
+                width: 15.8333vh
+                height: 11.2963vh
+                background-image: url(./assets/images/taxicar.png)
+                background-repeat: no-repeat
+                background-size: contain
+                background-position: center
+                &.mech
+                    width: 12.6852vh
+                    height: 10.2778vh
+                    background-image: url(./assets/images/mechcar.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+                &.truck
+                    width: 12.6852vh
+                    height: 10.2778vh
+                    background-image: url(./assets/images/truckcar.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+            .newphone__maps_pricetitle
+                color: rgba(255, 255, 255, 0.7)
+                font-size: 1.2963vh
+                line-height: 1.5741vh
+            .newphone__maps_pricesubtitle
+                font-weight: 600
+                font-size: 1.4815vh
+                line-height: 1.6667vh
+        .newphone__maps_subcategories
+            width: 100%
+            height: auto
+            background: none
+            border-radius: 1.1111vh
+            color: #fff
+            display: flex
+            flex-direction: column
+            padding-top: 1.4815vh
+    .phoneicons-add1
+        font-size: 2.1296vh
+        color: #A6B1BA
+        transform: rotate(45deg)
+        transition: all 0.5s ease
+        &:hover
+            color: #5e6469
+            transition: all 0.5s ease
+    .newphone__maps_header
+        font-size: 2.2222vh
+        font-weight: bold
+        margin-bottom: 1.4815vh
+        &.none-m
+            margin-bottom: 0
+        &.m-top
+            margin-top: 1.4815vh
+    .newphone__maps_grid
+        min-height: 23.3333vh
+        max-height: 23.3333vh
+        margin-bottom: 2.4074vh
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        grid-template-rows: repeat(3, 1fr)
+        gap: 1.1111vh
+        width: 100%
+        .newphone__maps_element
+            height: 7.037vh
+            width: 7.037vh
+            padding: 0.463vh
+            background: rgba(255, 255, 255, 0.03)
+            border-radius: 0.9259vh
+            display: flex
+            flex-direction: column
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                box-shadow: 0vh 0vh 0.5556vh rgba(0, 0, 0, 0.4)
+            .newphone__maps_elementicon
+                font-size: 2.2222vh
+                color: #E7FF54
+                margin-bottom: 0.7407vh
+            .newphone__maps_elementname
+                color: #fff
+                text-align: center
+                font-weight: 500
+                font-size: 1.2037vh
+                line-height: 1.5741vh
+    .newphone__chevron-back
+        color: #FB4F69
+        font-size: 1.4815vh
+        margin-left: auto
+        transform: rotate(180deg)
+    .newphone__maps_selected
+        display: flex
+        align-items: center
+        width: 23.5185vh
+        background: rgba(255, 255, 255, 0.03)
+        box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.1)
+        border-radius: 1.1111vh
+        min-height: 6.4815vh
+        padding: 1.1111vh
+        margin-bottom: 1.1111vh
+        cursor: pointer
+        transition: all 0.5s ease
+        &:hover
+            transition: all 0.5s ease
+            box-shadow: 0vh 0vh 0.5556vh rgba(0, 0, 0, 0.4)
+        .newphone__maps_square
+            color: white
+            display: flex
+            align-items: center
+            justify-content: center
+            font-size: 2.2222vh
+            background: #E7FF54
+            border-radius: 0.3704vh
+            min-height: 3.2407vh
+            min-width: 3.2407vh
+            margin-right: 1.8519vh
+        .newphone__maps_headertitle
+            font-weight: 600
+            font-size: 1.4815vh
+            color: #fff
+            line-height: 1.7593vh
+        .newphone__maps_headersubtitle
+            font-weight: normal
+            font-size: 1.4815vh
+            color: #869199
+            line-height: 1.7593vh
+    .newphone__shadow
+        text-shadow: 0.0926vh 0.0926vh 0.0926vh #000
+    .newphone__maps_client
+        width: 23.5185vh
+        padding-left: 1.4815vh
+        padding-right: 1.4815vh
+        padding-top: 1.1111vh
+        padding-bottom: 1.1111vh
+        border-radius: 0.7407vh
+        font-size: 1.1111vh
+        margin-bottom: 1.1111vh
+        box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.1)
+        .box-flex
+            margin-bottom: 0.7407vh
+        .gray
+            margin-bottom: 0.7407vh
+            color: #869199
+        .orange
+            font-weight: bold
+        .newphone__client_button
+            width: 100%
+            height: 4.0741vh
+            display: flex
+            align-items: center
+            justify-content: center
+            background: rgba(255, 122, 0, 0.2)
+            border-radius: 0.7407vh
+            color: #FF7A00
+            margin-top: 0.9259vh
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                cursor: pointer
+                background: rgba(255, 122, 0, 0.1)
+
+        .newmphone__client_circle
+            min-width: 0.7407vh
+            min-height: 0.7407vh
+            margin-right: 0.463vh
+            border-radius: 50%
+            background: #1E262F
+            border: 0.0926vh solid #1E262F
+            box-shadow: 0vh 0vh 0.1852vh 0.1852vh rgba(255, 107, 0, 0.3)
+            &.to
+                background: #FF7A00
+                border: 0.0926vh solid #FF7A00
+            &.mech
+                background: #DA2640
+                border: 0.0926vh solid #DA2640
+                box-shadow: 0vh 0vh 0.1852vh 0.1852vh rgba(231, 29, 54, 0.2)
+    .newphone__maps_list
+        min-height: 38.9815vh
+        max-height: 38.9815vh
+        padding-top: 0.9259vh
+        padding-bottom: 0.9259vh
+        overflow-y: auto
+        overflow-x: hidden
+        display: flex
+        flex-direction: column
+        align-items: center
+        width: 26.6667vh
+        padding-right: 0.9259vh
+        margin-right: 0.5556vh
+        padding-left: 1.4815vh
+        &.newphone__maps_clients
+            height: 42.7778vh
+
+        &::-webkit-scrollbar
+            width: 0.2778vh
+
+        &::-webkit-scrollbar-track
+            background: rgba(253,255,252,0.2)
+            border-radius: 0.1852vh
+
+        &::-webkit-scrollbar-thumb
+            background: #C6D1DA
+            border-radius: 0.5556vh
+        .newphone__maps_title
+            text-align: center
+            color: #fff
+            font-size: 2.5926vh
+            line-height: 2.963vh
+            margin-bottom: 1.1111vh
+            margin-top: 2.2222vh
+            font-weight: bold
+        .newphone__maps_subtitle
+            text-align: center
+            color: #ffffff23
+            font-size: 1.6667vh
+            margin-bottom: 1.2963vh
+    .newphone__project_button
+        margin-top: 1.5519vh
+        margin-bottom: 1.8519vh
+        font-size: 1.6667vh
+        display: flex
+        align-items: center
+        justify-content: center
+        background: #DA2640
+        border-radius: 1.1111vh
+        width: 24.2593vh
+        min-height: 4.8148vh
+        color: white
+        transition: all 0.5s ease
+        cursor: pointer
+        text-align: center
+        align-self: center
+        &:hover
+            transition: all 0.5s ease
+            background: #c0233b
+        &.rent
+            background: rgba(255, 107, 0, 0.15)
+            color: #FF6B00
+            margin-bottom: 0vh
+            &:hover
+                background: #FF6B00
+                color: white
+        &.tinder
+            max-height: 4.8148vh
+            height: 4.8148vh
+            background: #F44E73
+            color: white
+            margin-bottom: 0vh
+            &:hover
+                background: #c7425f
+                color: white
+        &.rentnm
+            background: rgba(255, 107, 0, 0.15)
+            color: #FF6B00
+            &:hover
+                background: #FF6B00
+                color: white
+        &.radio
+            background: #9001D1
+            color: white
+            &:hover
+                background: #670992
+                color: white
+        &.property
+            background: #5D5FEF
+            color: white
+            margin-bottom: 0vh
+            &:hover
+                background: #5052c7
+                color: white
+        &.auction
+            background: #259A70
+            color: white
+            &:hover
+                background: #196449
+                color: white
+        &.forbes
+            background: #1E262F
+            color: white
+            margin-right: 1.8519vh
+            margin-left: 1.8519vh
+            width: 22.963vh
+            &:hover
+                background: #14191f
+                color: white
+        &.small
+            min-height: 3.3333vh
+            min-width: 11.1111vh
+            width: 11.1111vh
+            font-size: 1.1111vh
+    .newphone__gallery
+        width: 100%
+        height: 100%
+        background: #1b1b1b
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #fff
+        position: relative
+        .newphone__homebutton
+            margin-top: 0
+        .newphone__gallery_grid
+            padding-left: 0.9259vh
+            padding-right: 0.463vh
+            margin-right: 0.463vh
+            padding-top: 1.8519vh
+            width: 26.8519vh
+            max-height: 51.7593vh
+            display: grid
+            grid-template-rows: max-content
+            grid-template-columns: repeat(3, 1fr)
+            gap: 0.1852vh
+            overflow-y: auto
+            overflow-x: hidden
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+        .newphone__gallery_count
+            font-weight: bold
+            font-size: 1.2963vh
+            margin-top: auto
+            margin-bottom: 0.9259vh
+            text-align: center
+        .newphone__gallery_item
+            width: 8.1481vh
+            height: 8.1481vh
+            background-size: cover
+            background-position: center
+            background-repeat: no-repeat
+            cursor: pointer
+            position: relative
+            &.active
+                &::after
+                    content: ''
+                    position: absolute
+                    left: 0
+                    top: 0
+                    width: 8.1481vh
+                    height: 8.1481vh
+                    background-size: cover
+                    background-position: center
+                    background-repeat: no-repeat
+                    background-image: url(./assets/images/selected__image.png)
+        .newphone__gallery_title
+            padding-left: 0.9259vh
+            padding-top: 0.9259vh
+            font-weight: bold
+            font-size: 2.2222vh
+    .newphone__gallery_date
+        display: flex
+        align-items: center
+        justify-content: center
+        flex-direction: column
+        .newphone__gallery_month
+            font-size: 1.2963vh
+            color: #fff
+        .newphone__gallery_time
+            font-size: 1.1111vh
+            color: #fff
+    .newphone__gallery_image
+        width: 100%
+        height: 100%
+        background-size: contain
+        background-repeat: no-repeat
+        background-position: center
+        background-color: #1B1B1B
+        border-top: 0.0926vh solid gray
+    .newphone__gallery_header
+        display: flex
+        justify-content: space-between
+        align-items: center
+        font-size: 1.2963vh
+        padding-left: 0.9259vh
+        padding-right: 0.9259vh
+        padding-top: 0.9259vh
+    .newphone__backicon
+        font-size: 1.4815vh
+        color: #156FE3
+    .newphone__gallery_footer
+        display: flex
+        flex-direction: column
+        align-items: center
+        padding-bottom: 0.9259vh
+        .box-between
+            color: #216BCD
+            font-size: 2.037vh
+            margin-bottom: 1.2963vh
+            padding-left: 1.8519vh
+            padding-right: 1.8519vh
+            width: 100%
+            .phoneicons-upload
+                cursor: pointer
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    color: #1d57a1
+            .phoneicons-trash
+                cursor: pointer
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    color: #1d57a1
+            .phoneicons-reload
+                cursor: pointer
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    color: #1d57a1
+        .newphone__gallery_last
+            display: flex
+            align-items: center
+            justify-content: center
+            width: 100%
+            border-bottom-left-radius: 1.3889vh
+            border-bottom-right-radius: 1.3889vh
+            overflow-x: scroll
+            overflow-y: hidden
+            margin-top: auto
+            width: 100%
+            &::-webkit-scrollbar
+                width: 0vh
+                opacity: 0
+            &::-webkit-scrollbar-track
+                background: rgba(255, 255, 255, 0)
+                border-radius: 0.5556vh
+                opacity: 0
+            &::-webkit-scrollbar-thumb
+                background: rgba(255, 255, 255, 0)
+                border-radius: 0.5556vh
+                opacity: 0
+            .newphone__galleryfooter_item
+                min-width: 2.7778vh
+                height: 3.7037vh
+                background-size: cover
+                background-position: center
+                background-repeat: no-repeat
+    .newphone__popup
+        position: absolute
+        left: 50%
+        bottom: 0%
+        transform: translate(-50%, 0)
+        height: 100%
+        width: 100%
+        z-index: 2000
+        display: flex
+        flex-direction: column
+        align-items: center
+        justify-content: flex-end
+        padding-bottom: 2.2222vh
+        background: #5250504d
+        border-radius: 1.1111vh
+        max-width: 27.2222vh
+        z-index: 30000
+        .newphone__popup_element
+            width: 95%
+            height: 4.6296vh
+            background: white
+            border-radius: 1.2963vh
+            margin-bottom: 0.9259vh
+            color: #1d57a1
+            display: flex
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                background: #E2E1DD
+            &.red
+                color: #E2424F
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    background: #E2E1DD
+
+    .orange
+        color: #FF7A00
+    .red
+        color: #DA2640
+    .purple
+        color: #9001D1
+    .violet
+        color: #5D5FEF !important
+    .green
+        color: #259A70 !important
+    .green__background
+        background: #259A70 !important
+    .newphone__ads_violet
+        color: #5D5FEF !important
+        margin-bottom: 0.9259vh
+        padding-left: 1.4815vh
+        width: 100%
+        font-weight: 600
+        text-align: left
+    .violet__background
+        cursor: pointer
+        background: #5D5FEF !important
+    .red__background
+        background: #DA2640 !important
+        cursor: pointer
+    .orange__background
+        background: #FF7A00 !important
+        cursor: pointer
+    .newphone__rent
+        width: 100%
+        height: 100%
+        background: #1B1B1B
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #fff
+        position: relative
+        .newphone__rent_status
+            background: rgba(255, 255, 255, 0.03)
+            border-radius: 0.1852vh
+            padding-left: 0.5556vh
+            padding-right: 0.5556vh
+            padding-top: 0.2778vh
+            padding-bottom: 0.2778vh
+            margin-left: 0.7407vh
+            font-weight: 500
+            font-size: 1.1111vh
+
+        .newphone__rent_content
+            width: 100%
+            height: 100%
+            display: flex
+            flex-direction: column
+            .box-flex
+                align-items: center
+
+            .box-center
+                text-align: center
+        .newphone__rent_list
+            height: auto
+            max-height: 47.5926vh
+            overflow-y: auto
+            overflow-x: hidden
+            display: flex
+            flex-direction: column
+            align-items: center
+            width: 100%
+            padding-left: 1.4815vh
+            padding-right: 0.7407vh
+            margin-right: 0.7407vh
+            &.small
+                max-height: 42.037vh
+
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+        .newphone__rent_none
+            margin-top: 1.8519vh
+            background: rgba(255, 255, 255, 0.03)
+            border-radius: 1.1111vh
+            width: 24.2593vh
+            min-height: 9.6296vh
+            padding-left: 1.4815vh
+            display: flex
+            justify-content: space-between
+            align-items: center
+            align-self: center
+            transition: all 0.5s ease
+            position: relative
+            &.vehicle
+                .box-flex
+                    position: relative
+                    width: fit-content
+                    .newphone__rent_status
+                        position: absolute
+                        left: 100%
+
+            &:first-child
+                margin-top: 0.463vh
+            &:last-child
+                margin-bottom: 0.463vh
+            .box-column
+                .box-flex
+                    align-items: center
+                    margin-bottom: 0.9259vh
+                    .orange
+                        overflow: hidden
+                        white-space: nowrap
+                        text-overflow: ellipsis
+                        max-width: 6.0185vh
+            &.hover
+                &:hover
+                    transition: all 0.5s ease
+                    box-shadow: 0vh 0vh 0.5556vh rgba(0, 0, 0, 0.4)
+            .orange
+                color: #FF6B00
+                font-weight: 600
+                font-size: 1.4815vh
+                line-height: 1.6667vh
+            .gray
+                color: #869199
+                font-weight: 500
+                font-size: 1.1111vh
+                line-height: 1.2963vh
+            .newphone__rent_noneimage
+                min-width: 9.0741vh
+                height: 9.6296vh
+                background-image: url(./assets/images/nonerent.png)
+                background-repeat: no-repeat
+                background-size: contain
+                background-position: inherit
+                &.pos-center
+                    background-position: center
+                &.rent
+                    margin-right: 0.9259vh
+                &.auction
+                    margin-right: 0.9259vh
+                    background-image: url(./assets/images/auction_pers.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: bottom
+                &.house
+                    margin-right: 0.9259vh
+                    background-image: url(./assets/images/house.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+                &.business
+                    margin-right: 0.9259vh
+                    background-image: url(./assets/images/shop.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+                &.person
+                    margin-right: 0.9259vh
+                    background-image: url(./assets/images/person.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+                &.heal
+                    margin-right: 0.9259vh
+                    background-image: url(./assets/images/heal.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+                &.signal
+                    margin-right: 0.9259vh
+                    background-image: url(./assets/images/signal.png)
+                    background-repeat: no-repeat
+                    background-size: contain
+                    background-position: center
+            .date
+                margin-top: 0.7407vh
+    .newphone__project_title
+        color: #fff
+        font-size: 2.2222vh
+        line-height: 2.6852vh
+    .newphone__margin_left16
+        margin-left: 1.4815vh
+    .newphone__auction_content
+        height: auto
+        max-height: 45.8333vh
+        padding-top: 0.9259vh
+        padding-bottom: 0.9259vh
+        width: 100%
+        overflow-y: auto
+        overflow-x: hidden
+        display: flex
+        flex-direction: column
+        align-items: center
+        width: 26.6667vh
+        padding-right: 0.9259vh
+        margin-right: 0.5556vh
+        .box-center
+            text-align: center
+        &.newphone__maps_clients
+            max-height: 42.7778vh
+
+        &::-webkit-scrollbar
+            width: 0.2778vh
+
+        &::-webkit-scrollbar-track
+            background: rgba(253,255,252,0.2)
+            border-radius: 0.1852vh
+
+        &::-webkit-scrollbar-thumb
+            background: #C6D1DA
+            border-radius: 0.5556vh
+
+    .newphone__ads_list
+        height: auto
+        max-height: 34.6296vh
+        padding-top: 0.9259vh
+        padding-bottom: 0.9259vh
+        width: 100%
+        overflow-y: auto
+        overflow-x: hidden
+        display: flex
+        flex-direction: column
+        align-items: center
+        width: 26.6667vh
+        padding-right: 0.9259vh
+        margin-right: 0.5556vh
+        padding-left: 1.4815vh
+        &.auction
+            max-height: 33.8889vh
+            padding-top: 0.9259vh
+            &.big
+                max-height: 41.6667vh
+        &.filter
+            box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.1)
+            border-radius: 0.7407vh
+            width: 24.2593vh
+            margin-bottom: 1.8519vh
+            align-self: center
+            .w-100
+                width: 100%
+                margin-bottom: 0.9259vh
+        &.newphone__maps_clients
+            max-height: 42.7778vh
+
+        &::-webkit-scrollbar
+            width: 0.2778vh
+
+        &::-webkit-scrollbar-track
+            background: rgba(253,255,252,0.2)
+            border-radius: 0.1852vh
+
+        &::-webkit-scrollbar-thumb
+            background: #C6D1DA
+            border-radius: 0.5556vh
+    .newphone__ads_element
+        width: 23.5185vh
+        display: flex
+        flex-direction: column
+        box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.1)
+        border-radius: 0.7407vh
+        margin-bottom: 1.1111vh
+        padding-top: 1.4815vh
+        padding-bottom: 1.4815vh
+        align-items: center
+        min-height: fit-content
+        .box-between
+            min-height: fit-content
+        .newphone__ads_image
+            width: 19.4444vh
+            height: 12.963vh
+            min-height: 12.963vh
+            background-repeat: no-repeat
+            background-size: cover
+            background-position: center
+            margin-bottom: 1.4815vh
+            &.contain
+                background-size: contain
+        .newphone__ads_titletext
+            padding-left: 1.4815vh
+            padding-right: 1.4815vh
+            margin-top: 0.9259vh
+            margin-bottom: 0.463vh
+            font-size: 1.4815vh
+            font-weight: bold
+            color: #000000
+            width: 100%
+        .newphone__ads_text
+            padding-left: 1.4815vh
+            padding-right: 1.4815vh
+            margin-bottom: 0.9259vh
+            font-size: 1.2963vh
+            word-break: break-all
+            font-weight: 500
+            color: #000000
+            width: 100%
+        .box-between
+            padding-left: 1.4815vh
+            padding-right: 1.4815vh
+            font-size: 1.2963vh
+            font-weight: 500
+            width: 100%
+
+        .newphone__ads_vip
+            width: 100%
+            background: #DA2640
+            display: flex
+            align-items: center
+            overflow: hidden
+            justify-content: center
+            white-space: nowrap
+            color: white
+            font-size: 1.2963vh
+            margin-bottom: 1.4815vh
+            div
+                margin-right: 1.1111vh
+        .newphone__ads_circle
+            color: white
+            background: #DA2640
+            border-radius: 50%
+            width: 2.2222vh
+            height: 2.2222vh
+            display: flex
+            align-items: center
+            justify-content: center
+            font-size: 1.2963vh
+            margin-right: 0.7407vh
+            cursor: pointer
+            &:last-child
+                margin: 0
+            &:hover
+                background: #aa2034
+    .newphone__ads_gray
+        font-size: 1.2963vh
+        font-weight: 500
+        color: #869199
+        &.m-8
+            margin-bottom: 0.7407vh
+    .newphone__message_textarea
+        font-family: inherit
+        resize: none
+        width: 100%
+        height: 11.1111vh
+        margin-bottom: 0.9259vh
+        border: none
+        outline: none
+        padding-right: 0.9259vh
+        background: none
+        color: #fff
+        &.profile
+            width: 24.4444vh
+            border: 1, "solid black"
+            border-radius: 1.4815vh
+            padding: 1.2963vh
+    .newphone__ads_info
+        font-size: 1.2963vh
+        font-weight: 500
+        color: #869199
+        width: 23.5185vh
+        align-self: center
+        height: 20.9259vh
+        padding: 1.4815vh
+        margin-bottom: 0.9259vh
+        border: 0.0926vh solid #A6B1BA
+        box-sizing: border-box
+        border-radius: 0.7407vh
+        font-family: inherit
+        &.small
+            height: 16.2037vh
+            .newphone__ads_textarea
+                height: 6.0185vh
+        .newphone__ads_textarea
+            font-family: inherit
+            resize: none
+            width: 100%
+            height: 11.1111vh
+            margin-bottom: 0.9259vh
+            border: none
+            outline: none
+            padding-right: 0.9259vh
+            background: none
+            color: #fff
+        .newphone__ads_capture
+            display: flex
+            justify-content: flex-end
+            align-items: flex-end
+            height: 5.5556vh
+            cursor: pointer
+            .newphone__ads_addimg
+                margin-right: 0.463vh
+                min-width: 9.2593vh
+                height: 5.5556vh
+                background-image: url(./assets/images/nonerent.png)
+                background-repeat: no-repeat
+                background-size: cover
+                background-position: bottom
+            .box-column
+                cursor: pointer
+                color: #DA2640
+                font-size: 1.8519vh
+                display: flex
+                flex-direction: column
+                justify-content: space-between
+                height: 100%
+    .newphone__project_categorie
+        width: 23.5185vh
+        min-height: 4.6296vh
+        background: rgba(255, 255, 255, 0.03)
+        box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.1)
+        border-radius: 0.7407vh
+        padding-left: 1.1111vh
+        padding-right: 1.1111vh
+        padding-top: 1.4815vh
+        padding-bottom: 1.4815vh
+        margin-bottom: 1.1111vh
+        cursor: pointer
+        display: flex
+        justify-content: space-between
+        align-items: center
+        font-weight: 600
+        color: #fff
+        font-size: 1.4815vh
+        transition: all 0.5s ease
+        &:hover
+            transition: all 0.5s ease
+            box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.4)
+        &:last-child
+            margin: 0
+        .newphone__tinder_circle
+            min-width: 3.3333vh
+            height: 3.3333vh
+            border-radius: 100%
+            //background-image: url(./images/images/cameraphoto.png)
+            background-repeat: no-repeat
+            background-size: cover
+            background-position: center
+            display: flex
+            align-items: center
+            justify-content: center
+    .newphone__radio
+        width: 100%
+        height: 100%
+        background: #1b1b1b
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #fff
+        position: relative
+        .newphone__radio_list
+            height: auto
+            height: 44.4444vh
+            padding-top: 0.9259vh
+            padding-bottom: 0.9259vh
+            padding-right: 0.9259vh
+            padding-left: 0.9259vh
+            width: 100%
+            overflow-y: auto
+            overflow-x: hidden
+            display: flex
+            flex-direction: column
+            align-items: center
+
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+        .newphone__radio_back
+            margin-top: auto
+            width: 100%
+            text-align: center
+            display: flex
+            align-items: center
+            justify-content: center
+        .newphone__project_categorie
+            .box-flex
+                margin-left: 0.7407vh
+        .newphone__chevron-back
+            color: #9001D1
+        .newphone__project_title
+            font-size: 1.4815vh
+        .newphone__radio_headertitle
+            font-weight: 600
+            font-size: 1.4815vh
+            color: #fff
+            line-height: 1.7593vh
+        .newphone__radio_content
+            width: 100%
+            height: 100%
+            padding: 1.8519vh
+            .box-flex
+                align-items: center
+        .newphone__radio_live
+            background: #DA2640
+            border-radius: 50%
+            width: 0.7407vh
+            height: 0.7407vh
+            margin-right: 0.7407vh
+        .m-t33
+            margin-top: 3.0556vh
+        .newphone__radio_headphones
+            margin-top: 1.6667vh
+            margin-bottom: 1.6667vh
+            min-width: 25.1852vh
+            height: 25.1852vh
+            background-image: url(./assets/images/headphones.png)
+            background-repeat: no-repeat
+            background-size: contain
+            background-position: bottom
+        .newphone__radio_button
+            width: 2.2222vh
+            height: 2.2222vh
+            background: #E2EAF0
+            border-radius: 0.5556vh
+            color: #9001D1
+            display: flex
+            align-items: center
+            justify-content: center
+            font-size: 1.8519vh
+            margin-right: 1.8519vh
+            transition: all 0.5s ease
+            cursor: pointer
+            &:hover
+                transition: all 0.5s ease
+                background: #bfc5ca
+            &.m-l
+                margin-right: 0vh
+                margin-left: 1.6667vh
+        .box-between
+            margin-top: 0.7407vh
+        .switch input
+            display: none
+
+        .switch
+            position: relative
+            display: inline-block
+            background: #131517
+            border-radius: 3.7037vh
+            width: 4.4444vh
+            height: 2.5926vh
+            .slider
+                position: absolute
+                cursor: pointer
+                top: 0
+                left: 0
+                right: 0
+                bottom: 0
+                background: #9001D1
+                -webkit-transition: .4s
+                transition: .4s
+
+                &::before
+                    position: absolute
+                    content: ""
+                    width: 2.037vh
+                    height: 2.037vh
+                    left: 1.5741vh
+                    top: 50%
+                    -webkit-transition: .4s
+                    transition: .4s
+                    background: #FFFFFF
+                    box-sizing: border-box
+                    box-shadow: -0.3704vh 0vh 0.9259vh rgba(0, 0, 0, 0.25)
+                    transform: translate(-50%, -50%)
+            input:checked + .slider:before
+                height: 2.037vh
+                left: 3.1481vh
+                background: white
+                box-sizing: border-box
+                box-shadow: -0.3704vh 0vh 0.9259vh rgba(0, 0, 0, 0.25)
+
+            .slider.round
+                border-radius: 3.1481vh
+
+                &::before
+                    border-radius: 50%
+    .newphone__forbes
+        width: 100%
+        height: 100%
+        background: #1B1B1B
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #fff
+        position: relative
+        .newphone__forbes_list
+            height: 45.1852vh
+            padding-top: 0.9259vh
+            padding-bottom: 0.9259vh
+            width: 26.6667vh
+            padding-right: 0.9259vh
+            margin-right: 0.5556vh
+            padding-left: 1.4815vh
+            overflow-y: auto
+            overflow-x: hidden
+            display: flex
+            flex-direction: column
+            align-items: center
+            &.small
+                margin-top: 0.9259vh
+                height: 29.8148vh
+                .newphone__forbes_subtitle
+                    padding-left: 0.3704vh
+                .newphone__forbes_element
+                    font-size: 1.4815vh
+                    background: rgba(255, 255, 255, 0.03)
+                    .box-column
+                        width: 100%
+                    .box-between
+                        width: 100%
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+        .newphone__forbes_back
+            margin-top: auto
+            width: 100%
+            text-align: center
+            display: flex
+            align-items: center
+            justify-content: center
+        .newphone__forbes_categorie
+            .box-flex
+                margin-left: 0.7407vh
+        .newphone__chevron-back
+            color: #fff
+        .newphone__project_title
+            margin-top: 0.5556vh
+            font-size: 1.6667vh
+            padding-left: 1.8519vh
+            font-weight: bold
+        .newphone__forbes_headertitle
+            font-weight: 600
+            font-size: 1.4815vh
+            color: #fff
+            line-height: 1.7593vh
+        .newphone__forbes_content
+            width: 100%
+            height: 100%
+            max-height: 53.5185vh
+            padding-top: 1.8519vh
+            .box-flex
+                align-items: center
+        .newphone__forbes_headerimage
+            width: 6.4815vh
+            height: 1.8519vh
+            background-image: url('./assets/images/forbesicon.png')
+            background-position: center
+            background-size: contain
+            background-repeat: no-repeat
+            margin-bottom: 0.9259vh
+            margin-left: 1.8519vh
+        .newphone__forbes_element
+            width: 23.5185vh
+            min-height: 7.7778vh
+            display: flex
+            justify-content: space-between
+            display: flex
+            align-items: center
+            padding-left: 1.1111vh
+            padding-right: 1.1111vh
+            padding-top: 0.7407vh
+            padding-bottom: 0.7407vh
+            margin-bottom: 0.9259vh
+            background: rgba(255, 255, 255, 0.03)
+            box-shadow: 0vh 0.463vh 1.2963vh rgba(0, 0, 0, 0.1)
+            border-radius: 0.7407vh
+            font-size: 1.4815vh
+            line-height: 1.7593vh
+            font-weight: 600
+            cursor: pointer
+            transition: all 0.5s ease
+            &.hover
+                &:hover
+                    transition: all 0.5s ease
+                    box-shadow: 0vh 0vh 0.5556vh rgba(0, 0, 0, 0.4)
+            .gray
+                color: #fff
+                font-weight: 500
+                font-size: 1.1111vh
+                line-height: 1.2963vh
+                margin-bottom: 0.3704vh
+                margin-top: 0.3704vh
+        .newphone__forbes_position
+            height: 100%
+            margin-right: 1.4815vh
+        .newphone__forbes_title
+            font-weight: 500
+            font-size: 2.2222vh
+            line-height: 2.6852vh
+            margin-bottom: 1.4815vh
+        .newphone__forbes_subtitle
+            font-weight: 500
+            font-size: 1.6667vh
+            line-height: 1.9444vh
+            margin-bottom: 1.4815vh
+            color: #fff
+            text-align: left
+            width: 100%
+        .newphone__forbes_text
+            font-weight: 500
+            font-size: 1.6667vh
+            line-height: 1.9444vh
+        .box-between
+            .box-flex
+                font-weight: 500
+                font-style: normal
+                font-size: 1.6667vh
+                line-height: 1.9444vh
+                .gray
+                    color: #fff
+                    margin-right: 0.463vh
+    .newphone__project_padding16
+        padding-left: 1.4815vh
+        padding-right: 1.4815vh
+        color: #fff
+    .newphone__project_padding20
+        padding-left: 1.8519vh
+        padding-right: 1.8519vh
+        margin-bottom: 1.8519vh
+        &.p-top
+            padding-top: 1.8519vh
+        .newphone__project_title
+            padding: 0
+    .newphone__project_padding
+        padding-left: 1.2963vh
+        padding-right: 1.8519vh
+        .newphone__project_title
+            padding: 0
+    .phoneicons-clubs
+        font-size: 2.7778vh
+        margin-bottom: 1.3889vh
+    .newphone__forbes_hidden
+        width: 3.7037vh
+        height: 3.7037vh
+        background-image: url(./assets/images/hidden.svg)
+        background-repeat: no-repeat
+        background-size: contain
+        background-position: center
+        margin-bottom: 1.3889vh
+        &.noneelements
+            background-image: url(./assets/images/tumbleweed.png)
+            background-repeat: no-repeat
+            background-size: contain
+            background-position: center
+    .newphone__forbes_anon
+        margin-top: 1.3889vh
+        margin-bottom: 23.6111vh
+        color: #fff
+        font-weight: 500
+        font-size: 1.1111vh
+        line-height: 1.2963vh
+        display: flex
+        flex-direction: column
+        align-items: center
+        text-align: center
+        &.no-mar
+            margin-bottom: 22.8704vh
+    .phoneicons-filter
+        width: 1.1111vh
+        height: 1.1111vh
+        background-image: url(./assets/images/filter.svg)
+        background-repeat: no-repeat
+        background-size: contain
+        background-position: center
+        margin-right: 0.463vh
+    .newphone__button_filter
+        width: 7.4074vh
+        height: 2.4074vh
+        font-size: 1.1111vh
+        color: white
+        background: rgba(255, 255, 255, 0.03)
+        border-radius: 0.7407vh
+        transition: all 0.5s ease
+        cursor: pointer
+        align-items: center
+        display: flex
+        justify-content: center
+        &:hover
+            background: rgba(255, 255, 255, 0.05)
+            transition: all 0.5s ease
+        .phoneicons-close
+            margin-left: 0.1852vh
+    .newphone__ads_categorie
+        background: #1b1b1b
+        border-radius: 0.1852vh
+        padding: 0.3704vh
+        color: #fff
+        line-height: 0.0926vh
+        text-transform: lowercase
+    .m-0
+        margin: 0
+    .w-1
+        width: 100%
+    .newphone__ads_input
+        font-family: inherit
+        width: 23.5185vh
+        border-radius: 0.7407vh
+        border: 0.0926vh solid #86919921
+        padding-left: 1.4815vh
+        padding-right: 1.4815vh
+        padding-top: 0.9259vh
+        padding-bottom: 0.9259vh
+        background: none
+        color: #fff
+        font-size: 1.4815vh
+        margin-bottom: 0.9259vh
+        align-self: center
+        &.small
+            width: 9.2593vh
+        &.small170
+            width: 15.7407vh
+    .newphone__ads_title
+        width: 100%
+        font-size: 1.8519vh
+        margin-bottom: 0.9259vh
+    .newphone__font_16
+        font-size: 1.4815vh
+    .newphone__font_12
+        font-size: 1.1111vh
+    .newphone__mb-10
+        margin-bottom: 0.9259vh
+    .newphone__checkbox
+        width: 1.8519vh
+        height: 1.8519vh
+        position: relative
+        .styled-checkbox-1
+            width: 1.8519vh
+            height: 1.8519vh
+        .styled-checkbox
+            position: absolute // take it out of document flow
+            opacity: 0 // hide it
+
+            & + label
+                position: relative
+                cursor: pointer
+                padding: 0
+
+
+            // Box.
+            & + label:before
+                content: ''
+                display: inline-block
+                vertical-align: text-top
+                width: 1.8519vh
+                height: 1.8519vh
+                border-radius: 0.3704vh
+                background: #dedcdc
+
+            // Box checked
+            &:checked + label:before
+                background: #DA2640
+
+
+            // Disabled state label.
+            &:disabled + label
+                color: #b8b8b8
+                cursor: auto
+
+
+            // Disabled box.
+            &:disabled + label:before
+                box-shadow: none
+                background: #ddd
+
+
+            // Checkmark. Could be replaced with an image
+            &:checked + label:after
+                content: ''
+                position: absolute
+                background-image: url(./assets/images/check.svg)
+                background-repeat: no-repeat
+                background-size: contain
+                background-position: center
+                left: 50%
+                top: 50%
+                transform: translate(-50%, -50%)
+                width: 1.4815vh
+                height: 1.4815vh
+                color: white
+            &.viol
+                &:checked + label:before
+                    background: #5D5FEF !important
+    .newphone__call
+        width: 100%
+        height: 100%
+        background: #1B1B1B
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #fff
+        position: relative
+    .nephone__call_selectors
+        width: 100%
+        height: 10.7407vh
+        padding-top: 1.4815vh
+        background: #1B1B1B
+        z-index: 2000
+        box-shadow: 0vh -0.3704vh 3.7037vh rgba(131, 134, 166, 0.12)
+        display: flex
+        justify-content: center
+        align-items: center
+        padding-left: 2.8704vh
+        padding-right: 2.8704vh
+        display: flex
+        flex-direction: column
+        border-radius: 0vh 0vh 1.1111vh 1.1111vh
+        .newphone__call_selector
+            display: flex
+            flex-direction: column
+            align-items: center
+            justify-content: center
+            color: rgba(52, 52, 53, 1)
+            font-size: 1.1111vh
+            font-size: 1.2963vh
+            font-weight: 500
+            &:active, &.active
+                color: #E7FF54
+        .newphone__selector_icon
+            font-size: 1.8519vh
+            margin-bottom: 0.5556vh
+    .newphone__dial
+        width: 100%
+        height: 100%
+        background: #1B1B1B
+        display: flex
+        flex-direction: column
+        align-items: center
+        color: #fff
+        padding-top: 3.2407vh
+        border-radius: 1.1111vh
+    .newphone__dial_input
+        font-family: inherit
+        width: 22.2222vh
+        padding-left: 1.4815vh
+        padding-right: 1.4815vh
+        color: #fff
+        background: none
+        font-size: 2.5926vh
+        text-align: center
+        font-weight: 500
+        margin-bottom: 0.7407vh
+        align-self: center
+    .newphone__dial_button
+        width: 21.2963vh
+        height: 3.0556vh
+        border-radius: 1.8519vh
+        display: flex
+        align-items: center
+        justify-content: center
+        font-size: 1.2963vh
+        font-weight: 600
+        color: #2F6AA4
+        cursor: pointer
+        transition: all 0.5s ease
+        &:hover
+            transition: all 0.5s ease
+            color: #255585
+
+    .newphone__dial_grid
+        display: grid
+        grid-template-rows: repeat(4, 1fr)
+        grid-template-columns: repeat(3, 1fr)
+        width: 21.2963vh
+        grid-gap: 1.1111vh
+        column-gap: 2.037vh
+        margin-top: 2.3148vh
+    .newphone__dial_element
+        cursor: pointer
+        width: 5.3704vh
+        height: 5.3704vh
+        background: rgba(172, 177, 187, 0.2)
+        display: flex
+        align-items: center
+        justify-content: center
+        border-radius: 50%
+        color: #fff
+        font-size: 3.3333vh
+        transition: all 0.5s ease
+        &:hover
+            background: rgba(172, 177, 187, 0.5)
+            transition: all 0.5s ease
+        &.hidden
+            background: transparent
+        &.call
+            background: linear-gradient(137.39deg, #0BBC28 14.46%, #5BF775 94.6)
+            color: white
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                background: #5BF775
+                color: white
+        &.decline
+            background: linear-gradient(137.39deg, #DA0211 14.46%, #FF0000 94.6)
+            color: white
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                background: #FF0000
+    .newphone__dial_remove
+        width: 1.8519vh
+        height: 1.8519vh
+        transition: all 0.5s ease
+        background: rgba(172, 177, 187, 0.2)
+        color: #fff
+        position: relative
+        font-size: 1.2963vh
+        display: flex
+        align-items: center
+        justify-content: center
+        &:hover
+            background: rgba(172, 177, 187, 0.5)
+            transition: all 0.5s ease
+            &::after
+                transition: all 0.5s ease
+                border-right: 10, "solid rgba(172, 177, 187, 0.5)"
+        &::after
+            transition: all 0.5s ease
+            content: ''
+            position: absolute
+            width: 0
+            height: 0
+            border-top: 10, "solid transparent"
+            border-bottom: 10, "solid transparent"
+            border-right: 10, "solid rgba(172, 177, 187, 0.0185vh"
+            left: -0.4456vh
+            top: 0.9259vh
+            transform: translate(-50%, -50%)
+    .newphone__dial_popup
+        width: 100%
+        height: 100%
+        position: absolute
+        left: 0
+        top: 0
+        background: rgba(0, 0, 0, 0.7)
+        z-index: 20000
+        border-radius: 2.5926vh
+        display: flex
+        flex-direction: column
+        justify-content: flex-end
+    .newphone__dial_popupback
+        background: #1B1B1B
+        height: 90%
+        width: 100%
+        border-radius: 2.5926vh
+        padding-top: 1.4815vh
+        padding-right: 1.4815vh
+        padding-left: 1.4815vh
+    .newphone__addcontact_image
+        width: 20.1852vh
+        height: 16.2963vh
+        background-image: url(./assets/images/addcontact.png)
+        background-repeat: no-repeat
+        background-size: contain
+        background-position: center
+        margin-bottom: 1.8519vh
+        align-self: center
+    .newphone__addcontact_element
+        width: 24.2593vh
+        padding: 1.1111vh
+        background: rgba(255, 255, 255, 0.03)
+        border-radius: 1.1111vh
+        margin-bottom: 1.1111vh
+        text-align: left
+        align-self: center
+        &.edit
+            background: rgba(255, 255, 255, 0.03)
+            .newphone__addcontact_input
+                background: none
+        .gray
+            color: #fff
+            font-weight: 500
+            font-size: 1.2963vh
+            line-height: 1.4815vh
+            margin-bottom: 0.3704vh
+        .newphone__addcontact_input
+            font-family: inherit
+            width: 100%
+            color: #fff
+            font-size: 1.7593vh
+            text-align: left
+            font-weight: 500
+            background: none
+    .newphone__addcontact_button
+        cursor: pointer
+        display: flex
+        align-items: center
+        justify-content: center
+        background: linear-gradient(90.02deg, #2A8CFF 0.01%, #0A75F2 99.98%)
+        border-radius: 1.1111vh
+        width: 24.2593vh
+        height: 4.6296vh
+        color: white
+        font-weight: 500
+        transition: all 0.5s ease
+        margin-top: 7.4074vh
+        &:hover
+            transition: all 0.5s ease
+            background: linear-gradient(90.02deg, #1e6bc4 0.01%, #0c54a7 99.98%)
+        .phoneicons-add1
+            color: white
+            margin-right: 0.9259vh
+            font-size: 1.7593vh
+            transform: rotate(0)
+    .newphone__contacts
+        width: 100%
+        height: 100%
+        background: #1b1b1b
+        display: flex
+        flex-direction: column
+        align-items: center
+        color: #fff
+        padding-top: 3.2407vh
+        border-radius: 1.1111vh
+    .contactgray
+        color: rgba(255, 255, 255, 0.5)
+        font-weight: 600
+        margin-top: 1.8519vh
+        font-size: 1.2vh
+    .blue
+        color: #E7FF54
+        margin: 0
+    .newphone__maps_header
+        margin: 0
+    .newphone__contacts_circle
+        font-size: 1.7593vh
+        width: 2.2222vh
+        height: 2.2222vh
+        border: 3, "solid #E7FF54"
+        color: #E7FF54
+        display: flex
+        align-items: center
+        justify-content: center
+        font-weight: bold
+        border-radius: 50%
+        cursor: pointer
+        &:hover
+            border: 3, "solid #E7FF54"
+            color: #E7FF54
+    .newphone__contacts_inputblock
+        background: rgba(255, 255, 255, 0.03)
+        border-radius: 0.5556vh
+        width: 24.2593vh
+        height: 3.7037vh
+        display: flex
+        align-items: center
+        justify-content: center
+        padding-left: 1.6667vh
+        padding-right: 1.6667vh
+        padding-top: 0.9259vh
+        padding-bottom: 0.9259vh
+        margin-top: 1.4815vh
+        margin-bottom: 2.037vh
+        color: #fff
+        .newphone__contacts_input
+            margin-left: 0.9259vh
+            background: none
+            width: 100%
+            height: 100%
+            font-family: inherit
+            font-size: 1.4815vh
+            text-align: left
+            font-weight: 500
+            color: #fff
+
+    .newphone__gallery_nophoto
+        margin-bottom: 1.8519vh
+        font-size: 1.4815vh
+        text-align: center
+        font-weight: 500
+
+    .newphone__contacts_info
+        display: flex
+        align-items: center
+        width: 100%
+        font-weight: 600
+        font-size: 1.8519vh
+        line-height: 2.2222vh
+        margin-bottom: 1.8519vh
+        color: #ffffff69
+        &.b-white
+            background: rgba(255, 255, 255, 0.03)
+            height: 7.4074vh
+            margin-top: 0.9259vh
+        .newphone__contacts_avatar
+            height: 4.6296vh
+            width: 4.6296vh
+            margin-right: 1.1111vh
+            border-radius: 50%
+            background: #444444
+            background-position: center
+            background-repeat: no-repeat
+        .gray
+            color: #fff
+            font-weight: 500
+            margin-bottom: 0.3704vh
+
+    .newphone__contacts_list
+        height: auto
+        max-height: 28.0556vh
+        overflow-y: auto
+        overflow-x: hidden
+        display: flex
+        flex-direction: column
+        align-items: center
+        width: 100%
+        padding-left: 1.4815vh
+        padding-right: 0.7407vh
+        margin-right: 0.7407vh
+        &.n-p
+            border-top: 0.0926vh solid rgba(0, 0, 0, 0.1)
+            border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+            margin: 0
+            padding: 0
+            margin-bottom: auto
+        &.big
+            max-height: 40.3704vh
+            margin-top: 0.7407vh
+        &::-webkit-scrollbar
+            width: 0.2778vh
+
+        &::-webkit-scrollbar-track
+            background: rgba(253,255,252,0.2)
+            border-radius: 0.1852vh
+
+        &::-webkit-scrollbar-thumb
+            background: rgba(255, 255, 255, 0.03)
+            border-radius: 0.5556vh
+        .newphone__contacts_categorie
+            width: 100%
+            min-height: 2.7778vh
+            padding-left: 3.0556vh
+            color: #fff
+            font-weight: 600
+            font-size: 1.4815vh
+            line-height: 1.7593vh
+            display: flex
+            align-items: center
+        .newphone__contacts_element
+            cursor: pointer
+            display: flex
+            align-items: center
+            width: 100%
+            border-bottom: 0.1852vh solid rgba(0, 0, 0, 0.1)
+            min-height: 4.4444vh
+            padding-left: 3.0556vh
+            color: #fff
+            font-weight: 500
+            font-size: 1.4815vh
+            line-height: 1.7593vh
+    .box-between
+        .box-flex
+            transition: all 0.5s ease
+            opacity: 1
+            &:hover
+                transition: all 0.5s ease
+                opacity: 0.7
+    .newphone__contacts_bigicon
+        font-size: 8.3333vh
+        margin-top: 2.2222vh
+        margin-bottom: 0.9259vh
+        align-self: center
+        background-size: cover
+        background-position: center
+        background-repeat: no-repeat
+        min-width: 8.3333vh
+        min-height: 8.3333vh
+        width: 8.3333vh
+        height: 8.3333vh
+        border-radius: 50%
+        &.hover
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                opacity: 0.75
+    .newphone__contacts_name
+        text-align: center
+        font-size: 2.2222vh
+        line-height: 2.5926vh
+        font-weight: 500
+        margin-bottom: 1.8519vh
+    .newphone__contacts_box
+        border-radius: 0.9259vh
+        background: rgba(255, 255, 255, 0.03)
+        color: #E7FF54
+        min-width: 11.6667vh
+        height: 5.5556vh
+        display: flex
+        align-items: center
+        justify-content: center
+        flex-direction: column
+        transition: all 0.5s ease
+        &:hover
+            transition: all 0.5s ease
+            background: rgba(255, 255, 255, 0.05)
+        .newphone__contacts_but
+            font-size: 2.037vh
+            margin-bottom: 0.3704vh
+            color: #fff
+    .newphone__contacts_number
+        margin-top: 0.9259vh
+        border-top: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        padding-top: 1.4815vh
+        padding-bottom: 1.4815vh
+        width: 100%
+        font-weight: 500
+        font-size: 1.4815vh
+        line-height: 1.7593vh
+        color: #000000
+        .blue
+            margin-top: 0.5556vh
+
+    .newphone__contacts_button
+        border-top: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        background: rgba(255, 255, 255, 0.03)
+        width: 100%
+        height: 4.3519vh
+        display: flex
+        align-items: center
+        text-align: left
+        padding-left: 1.4815vh
+        margin-bottom: 0.9259vh
+        &:hover
+            transition: all 0.5s ease
+            background: rgba(255, 255, 255, 0.05)
+        &.red
+            color: #FF0000
+    .newphone__recent_element
+        display: flex
+        align-items: center
+        justify-content: space-between
+        border-top: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        padding-top: 1.2963vh
+        padding-bottom: 1.2963vh
+        font-weight: 600
+        color: #000000
+        width: 100%
+        padding-left: 1.4815vh
+        padding-right: 1.4815vh
+        .box-flex
+            align-items: center
+        .phoneicons-call
+            margin-right: 0.7407vh
+            color: rgba(0, 0, 0, 0.2)
+        .gray
+            color: rgba(0, 0, 0, 0.4)
+        .newphone__recent_info
+            width: 1.6667vh
+            height: 1.6667vh
+            display: flex
+            align-items: center
+            justify-content: center
+            border-radius: 50%
+            border: 0.0926vh, "solid #2A8CFF"
+            color: #2A8CFF
+            font-size: 1.1111vh
+            margin-left: 0.463vh
+        &:last-child
+            border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        .newphone__recent_name
+            overflow: hidden
+            white-space: nowrap
+            text-overflow: ellipsis
+            width: 11.6667vh
+    .newphone__callview
+        backdrop-filter: blur(1.4815vh)
+        height: 100%
+        width: 100%
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #000000
+        position: relative
+        .newphone__callview_content
+            border-radius: 1.1111vh
+            height: 100%
+            width: 100%
+            display: flex
+            flex-direction: column
+            align-items: center
+            padding-top: 6.8519vh
+            .newphone__contacts_bigicon
+                color: rgba(255, 255, 255, 0.4)
+            .newphone__callview_name
+                margin-top: 1.4815vh
+                margin-bottom: 1.4815vh
+                text-align: center
+                font-size: 3.2407vh
+                font-weight: 500
+                color: white
+            .gray
+                color: rgba(255, 255, 255, 0.5)
+                text-align: center
+                font-size: 1.4815vh
+                font-weight: 500
+        .newphone__calview_center
+            display: flex
+            align-items: center
+            justify-content: center
+            width: 100%
+            height: 100%
+
+        .newphone__dial_element
+            width: 5.5556vh
+            font-size: 2.5vh
+            height: 5.5556vh
+            background: rgba(255, 255, 255, 0.2)
+            color: rgba(255, 255, 255, 0.8)
+            &:hover, &.active
+                background: rgba(255, 255, 255, 0.8)
+                color: black
+            &.call
+                background: #5BF775
+                color: white
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    background: #5BF775
+                    color: white
+            &.decline
+                background: #DA0211
+                color: white
+                transition: all 0.5s ease
+                &:hover
+                    transition: all 0.5s ease
+                    background: #FF0000
+        .newphone__calview_flex
+            display: flex
+            align-items: center
+            justify-content: space-between
+            width: 19.8148vh
+            margin-top: auto
+            margin-bottom: 5.1852vh
+            color: white
+
+            &.isCall
+                justify-content: center
+
+            .newphone__dial_element
+                margin-bottom: 0.9259vh
+            .box-column
+                align-items: center
+                font-weight: 400
+                font-size: 1.2963vh
+    .newphone__settings
+        background: #1b1b1b
+        height: 100%
+        width: 100%
+        border-radius: 1.1111vh
+        display: flex
+        flex-direction: column
+        color: #fff
+        position: relative
+        .newphone__settings_imagesselect
+            display: grid
+            grid-template-rows: repeat(4, 1fr)
+            grid-template-columns: repeat(3, 1fr)
+            width: 26.6667vh
+            grid-gap: 1.1111vh
+            column-gap: 1.1111vh
+            height: auto
+            max-height: 46.9444vh
+            overflow-y: auto
+            overflow-x: hidden
+            padding-left: 1.4815vh
+            padding-right: 0.7407vh
+            margin-right: 0.7407vh
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+        .newphone__settings_imageselector
+            background-repeat: no-repeat
+            background-size: cover
+            background-position: center
+            width: 7.4074vh
+            height: 14.8148vh
+            border: 0.1852vh, "solid transparent"
+            &.active
+                border: 0.1852vh, "solid #2A8CFF"
+        .phoneicons-asdasd
+            color: #3F8AE0
+        .newphone__settings_content
+            width: 100%
+            height: 100%
+            display: flex
+            flex-direction: column
+            padding-top: 1.3889vh
+        .switch input
+            display: none
+
+        .switch
+            position: relative
+            display: inline-block
+            background: white
+            border-radius: 3.7037vh
+            width: 4.4444vh
+            height: 2.5926vh
+            border: none
+            .slider
+                position: absolute
+                cursor: pointer
+                top: 0
+                left: 0
+                right: 0
+                bottom: 0
+                border: 0.0926vh solid #b6b6b6
+                background: #d6d6d6
+                -webkit-transition: .4s
+                transition: .4s
+
+                &::before
+                    position: absolute
+                    content: ""
+                    width: 2.037vh
+                    height: 2.037vh
+                    left: 1.5741vh
+                    top: 50%
+                    -webkit-transition: .4s
+                    transition: .4s
+                    box-sizing: border-box
+                    box-shadow: -0.3704vh 0vh 0.9259vh rgba(0, 0, 0, 0.25)
+                    transform: translate(-50%, -50%)
+            input:checked + .slider:before
+                height: 2.037vh
+                left: 3.1481vh
+                background: #3F8AE0
+                box-sizing: border-box
+                box-shadow: -0.3704vh 0vh 0.9259vh rgba(0, 0, 0, 0.25)
+            .slider.round
+                border-radius: 3.1481vh
+
+                &::before
+                    border-radius: 50%
+        .newphone__chevron-back
+            color: rgba(10, 54, 104, 0.2)
+        .newphone__settings_icon
+            min-width: 2.7778vh
+            margin-right: 1.0185vh
+            height: 2.7778vh
+            display: flex
+            align-items: center
+            justify-content: center
+            background-size: contain
+            background-position: center
+            background-repeat: no-repeat
+            color: white
+            &.wallpaper
+                background-image: url(./assets/images/wallpaper.png)
+            &.sound
+                background-image: url(./assets/images/sound.png)
+            &.sounds
+                background-image: url(./assets/images/sounds.png)
+            &.mute
+                background: #FF9402
+                border-radius: 0.7407vh
+            &.forbes
+                background-image: url(./assets/images/forbes.png)
+                border: 0.0926vh solid gray
+                border-radius: 0.7407vh
+    .phoneicons-Vector-Stroke
+        margin-right: 0.5556vh
+    .newphone__settings_flex
+        display: flex
+        align-items: center
+        justify-content: space-between
+        margin-top: 2.7778vh
+        margin-bottom: 1.8519vh
+        .box-flex
+            width: 5.5556vh
+            color: #3F8AE0
+            transition: all 0.5s ease
+            &:hover
+                transition: all 0.5s ease
+                color: #3470b4
+    .newphone__settings_element
+        cursor: pointer
+        display: flex
+        align-items: center
+        width: 100%
+        min-height: 4.4444vh
+        padding-left: 1.2037vh
+        color: #fff
+        font-weight: 500
+        font-size: 1.4815vh
+        line-height: 1.7593vh
+        background: rgba(255, 255, 255, 0.03)
+        &:hover
+            transition: all 0.5s ease
+            .newphone__chevron-back
+                transition: all 0.5s ease
+                color: #3F8AE0
+        &.bot
+            border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+            border-top: 0.0926vh solid rgba(0, 0, 0, 0.1)
+            margin-top: 2.4074vh
+        .box-between
+            min-height: 4.4444vh
+            padding-right: 1.2037vh
+            border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        .last-child
+            border: 0vh solid transparent !important
+        &:last-child
+            .box-between
+                border-bottom: none
+        &.tinderprofile
+            .box-between
+                padding: 0
+                .sound__input-block
+                    .switch
+                        position: relative
+                        display: inline-block
+                        background: white
+                        border-radius: 3.7037vh
+                        width: 4.4444vh
+                        height: 2.5926vh
+                        border: none
+                        .slider
+                            position: absolute
+                            cursor: pointer
+                            top: 0
+                            left: 0
+                            right: 0
+                            bottom: 0
+                            border: 0.0926vh solid #b6b6b6
+                            background: #d6d6d6
+                            -webkit-transition: .4s
+                            transition: .4s
+
+                            &::before
+                                position: absolute
+                                content: ""
+                                width: 2.037vh
+                                height: 2.037vh
+                                left: 1.5741vh
+                                top: 50%
+                                -webkit-transition: .4s
+                                transition: .4s
+                                box-sizing: border-box
+                                box-shadow: -0.3704vh 0vh 0.9259vh rgba(0, 0, 0, 0.25)
+                                transform: translate(-50%, -50%)
+                        input:checked + .slider:before
+                            height: 2.037vh
+                            left: 3.1481vh
+                            background: #F44E73
+                            box-sizing: border-box
+                            box-shadow: -0.3704vh 0vh 0.9259vh rgba(0, 0, 0, 0.25)
+                        .slider.round
+                            border-radius: 3.1481vh
+
+                            &::before
+                                border-radius: 50%
+    .newphone__messages
+        width: 100%
+        height: 100%
+        background: #1B1B1B
+        display: flex
+        flex-direction: column
+        align-items: center
+        color: #fff
+        padding-top: 3.2407vh
+        border-radius: 1.1111vh
+        .newphone__messages_list
+            height: auto
+            max-height: 38.8889vh
+            overflow-y: auto
+            overflow-x: hidden
+            display: flex
+            flex-direction: column
+            align-items: center
+            width: 100%
+            padding-left: 0.5556vh
+            padding-right: 0.7407vh
+            margin-right: 0.7407vh
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+        .newphone__messages_element
+            cursor: pointer
+            display: flex
+            align-items: center
+            width: 100%
+            min-height: 6.6667vh
+            padding-left: 1.2037vh
+            color: #fff
+            font-weight: 500
+            font-size: 1.4815vh
+            line-height: 1.7593vh
+            background: rgba(255, 255, 255, 0.03)
+            &:hover
+                transition: all 0.5s ease
+            .box-between
+                width: 100%
+            .last-child
+                border: 0vh solid transparent !important
+            .box-column
+                border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+        .newphone__settings_bigicon
+            font-size: 3.7037vh
+            background-position: center
+            background-repeat: no-repeat
+            background-size: cover
+            width: 3.7037vh
+            height: 3.7037vh
+            margin-right: 0.7407vh
+            border-radius: 50%
+            color: rgba(10, 54, 104, 0.2)
+            &.n-m
+                margin: 0
+        .phoneicons-Button
+            width: 4.0741vh
+        .text-center
+            text-align: center
+        .pr-13
+            width: 17.7778vh
+        .gray
+            color: #818C99
+            font-weight: 500
+            font-size: 1.2963vh
+            line-height: 1.4815vh
+        .newphone__messages_name
+            width: 8.5185vh
+            overflow: hidden
+            white-space: nowrap
+            text-overflow: ellipsis
+            font-size: 1.5741vh
+            line-height: 2.037vh
+            font-weight: bold
+            &.w-162
+                width: 15vh
+        .newphone__messages_message
+            width: 17.7778vh
+            overflow: hidden
+            white-space: nowrap
+            text-overflow: ellipsis
+            color: #6D7885
+            font-weight: 500
+            font-size: 1.3889vh
+            line-height: 1.8519vh
+            margin-bottom: 0.5556vh
+        .newphone__messages_time
+            font-size: 1.1111vh
+            color: #6D7885
+            font-weight: normal
+            width: max-content
+            text-overflow: ellipsis
+            overflow: hidden
+            white-space: nowrap
+            width: 8.3333vh
+        .newphone__circle_count
+            color: white
+            display: flex
+            align-items: center
+            justify-content: center
+            background: #0779F2
+            min-width: 0.7407vh
+            height: 0.7407vh
+            margin-right: 0.463vh
+            border-radius: 50%
+
+            &.isNotVisible
+                opacity: 0
+
+        .phoneicons-Button
+            color: #3A9FFF
+        .newphone__messages_smallicon
+            transform: rotate(0)
+            font-size: 2.1296vh
+            color: #3A9FFF
+            transition: all 0.5s ease
+            cursor: pointer
+            &:hover
+                transition: all 0.5s ease
+                color: #348de0
+        .newphone__messages_bottom
+            display: flex
+            align-items: center
+            justify-content: space-between
+            width: 100%
+            margin-bottom: 1.9444vh
+            position: relative
+            .newphone__messages_smiles
+                position: absolute
+                bottom: 4.6296vh
+                right: 0.463vh
+                width: 25.9259vh
+                height: 37.037vh
+                z-index: 30000
+                background: white
+                border-radius: 0.7407vh
+                border: 0.0926vh, "solid #d9d9d9"
+                display: flex
+                flex-direction: column
+                align-items: center
+                .newphone__smiles_input
+                    font-family: inherit
+                    color: #818C99
+                    display: flex
+                    align-items: center
+                    width: 25vh
+                    border-radius: 1.6667vh
+                    padding-left: 1.1111vh
+                    padding-right: 1.1111vh
+                    padding-top: 0.5556vh
+                    padding-bottom: 0.5556vh
+                    color: #869199
+                    font-size: 1.1111vh
+                    border: 0.0926vh solid #E1E3E6
+                    background: #F2F3F5
+                    margin-top: 0.9259vh
+                    input
+                        font-family: inherit
+                        font-size: 1.1111vh
+                        color: #869199
+                        width: 100%
+                        height: 100%
+                        background: #F2F3F5
+                    .phonesmiles-loop
+                        margin-right: 0.463vh
+                .newphone__smiles_selector
+                    padding-left: 0.7407vh
+                    padding-right: 0.7407vh
+                    display: flex
+                    justify-content: space-between
+                    align-items: center
+                    border-bottom: 0.0926vh, "solid #d9d9d9"
+                    padding-top: 0.7407vh
+                    padding-bottom: 0.3704vh
+                    width: 100%
+                    .newphone__smiles_select
+                        color: gray
+                        height: 2.2222vh
+                        border-bottom: 0.1852vh, "solid transparent"
+                        &.active, &:hover
+                            color: black
+                            border-bottom: 0.1852vh, "solid #DA0211"
+                .newphone__smiles_info
+                    display: flex
+                    align-items: center
+                    border-top: 0.0926vh, "solid #d9d9d9"
+                    padding-left: 1.1111vh
+                    padding-right: 1.1111vh
+                    height: 4.9074vh
+                    position: relative
+                    width: 100%
+                    .newphone__smiles_image
+                        width: 3.3333vh
+                        height: 3.3333vh
+                        margin-right: 0.9259vh
+                        font-size: 2.7778vh
+                        display: flex
+                        align-items: center
+                        justify-content: center
+                        text-align: center
+
+
+                .newphone__smiles_subtitle
+                    color: gray
+                    font-size: 1.1111vh
+                    margin-top: 0.1852vh
+                .newphone__smiles_skins
+                    padding: 0.1852vh
+                    border: 0.0926vh, "solid #d9d9d9"
+                    border-radius: 1.1111vh
+                    background-color: #fff
+                    display: flex
+                    justify-content: space-between
+                    align-items: center
+                    position: absolute
+                    right: 1.1111vh
+                    bottom: 50%
+                    transform: translate(0%, 50)
+                    .newphone__smiles_skin
+                        width: 1.1111vh
+                        height: 1.1111vh
+                        display: flex
+                        align-items: center
+                        justify-content: center
+                        border-radius: 100%
+                        position: relative
+                        &.mr-3
+                            margin-right: 0.2778vh
+                        &.yellow
+                            background-color: #ffc93a
+                        &.white
+                            background-color: #fadcbc
+                        &.medium
+                            background-color: #e0bb95
+                        &.zagar
+                            background-color: #bf8f68
+                        &.nigger
+                            background-color: #9b643d
+                        &.makaka
+                            background-color: #594539
+                        &.selected
+                            &::after
+                                content: ""
+                                position: absolute
+                                top: 50%
+                                left: 50%
+                                transform: translate(-50%, -50%)
+                                width: 0.3704vh
+                                height: 0.3704vh
+                                background-color: #fff
+                                border-radius: 100%
+                                transition: opacity .2s ease-out
+
+                .newphone__smiles_block
+                    width: 25vh
+                    max-height: 24.0741vh
+                    height: 24.0741vh
+                    margin-top: 0.9259vh
+                    padding-left: 0.5556vh
+                    padding-right: 0.5556vh
+                    overflow-y: auto
+                    .newphone__smiles_categorie
+                        font-size: 1.2963vh
+                        margin-bottom: 0.7407vh
+                        margin-top: 0.7407vh
+                        text-align: left
+                    .newphone__smiles_grid
+                        display: grid
+                        grid-template-columns: repeat(6, 1fr)
+                        gap: 0.5556vh
+                        .newphone__smiles_box
+                            height: 3.3333vh
+                            width: 3.3333vh
+                            z-index: 1
+                            position: relative
+                            display: flex
+                            align-items: center
+                            justify-content: center
+                            text-align: center
+
+
+                            .newphone__smile_img
+                                height: 2.4074vh
+                                width: 2.4074vh
+                                background-position: center
+                                background-repeat: no-repeat
+                                background-size: contain
+                                position: relative
+                                z-index: 2
+
+                            .newphone__smile_text
+                                font-size: 2.4074vh
+                                position: relative
+                                z-index: 2
+
+                            &:hover
+                                &::after
+                                    z-index: -1
+                                    content: ""
+                                    position: absolute
+                                    top: 50%
+                                    left: 50%
+                                    transform: translate(-50%, -50%)
+                                    height: 3.3333vh
+                                    width: 3.3333vh
+                                    background-color: #f4f4f4
+                                    border-radius: 100%
+
+                        .newphone__smiles_smile
+                            height: 3.3333vh
+                            width: 3.3333vh
+                            z-index: 1
+                            position: relative
+                            display: flex
+                            align-items: center
+                            justify-content: center
+                            .newphone__smile_img
+                                height: 2.4074vh
+                                width: 2.4074vh
+                                position: relative
+                                z-index: 2
+                            &:hover
+                                &::after
+                                    z-index: -1
+                                    content: ""
+                                    position: absolute
+                                    top: 50%
+                                    left: 50%
+                                    transform: translate(-50%, -50%)
+                                    height: 3.3333vh
+                                    width: 3.3333vh
+                                    background-color: #f4f4f4
+                                    border-radius: 100%
+                        &.stickers_grid
+                            grid-template-columns: repeat(2, 1fr)
+                            gap: 1.8519vh
+                            .newphone__smiles_smile
+                                height: 8.3333vh
+                                width: 8.3333vh
+                                .newphone__smile_img
+                                    height: 7.4074vh
+                                    width: 7.4074vh
+                                &:hover
+                                    &::after
+                                        z-index: -1
+                                        content: ""
+                                        position: absolute
+                                        top: 50%
+                                        left: 50%
+                                        transform: translate(-50%, -50%)
+                                        height: 8.3333vh
+                                        width: 8.3333vh
+                                        background-color: #f4f4f4
+                                        border-radius: 100%
+                    &::-webkit-scrollbar
+                        width: 0.2778vh
+
+                    &::-webkit-scrollbar-track
+                        background: rgba(253,255,252,0.2)
+                        border-radius: 0.1852vh
+
+                    &::-webkit-scrollbar-thumb
+                        background: #C6D1DA
+                        border-radius: 0.5556vh
+                .newphone__messages_smile
+                    cursor: pointer
+        .newphone__messages_input
+            font-family: inherit
+            color: #fff
+            min-width: 15.5556vh
+            width: 100%
+            margin-right: 0.5556vh
+            margin-left: 0.5556vh
+            border-radius: 1.6667vh
+            padding-left: 1.1111vh
+            padding-right: 1.1111vh
+            padding-top: 0.5556vh
+            padding-bottom: 0.5556vh
+            font-size: 1.5741vh
+            border: 0.0926vh solid #e1e3e624
+            background: none
+        .newphone__messages_chat
+            width: 100%
+            border-bottom: 0.0926vh solid rgba(0, 0, 0, 0.1)
+            border-top: 0.0926vh solid rgba(0, 0, 0, 0.1)
+            margin-top: 0.7407vh
+            margin-bottom: 0.7407vh
+            height: auto
+            max-height: 40.7407vh
+            min-height: 40.7407vh
+            overflow-y: auto
+            overflow-x: hidden
+            display: flex
+            flex-direction: column
+            align-items: center
+            padding-left: 1.4815vh
+            padding-right: 0.7407vh
+            padding-top: 0.7407vh
+            margin-right: 0.7407vh
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+            .newphone__messages_sms
+                padding-left: 1.1111vh
+                padding-right: 1.1111vh
+                padding-top: 0.6481vh
+                padding-bottom: 0.6481vh
+                max-width: 18.8889vh
+                background: rgba(255, 255, 255, 0.03)
+                border-radius: 1.6667vh
+                align-self: flex-start
+                color: #fff
+                margin-bottom: 1.4815vh
+                font-weight: 500
+                font-size: 1.4815vh
+                line-height: 2.037vh
+                .message
+                    margin-bottom: 0.1852vh
+                .message__time
+                    font-size: 1.0185vh
+                    color: #fff
+                    opacity: 0.4
+                    text-align: right
+
+                .getElementData
+                    position: absolute
+                    width: 100%
+                    height: 100%
+
+                .message__img
+                    width: 18.8889vh
+                    min-height: 12.963vh
+                    max-height: 12.963vh
+                    border-radius: 1.6667vh
+                    background-position: center
+                    background-size: cover
+                    background-repeat: no-repeat
+
+                &.me
+                    align-self: flex-end
+                    background: #5A5E63
+                    color: #FFFFFF
+                    .message__time
+                        font-size: 1.0185vh
+                        color: #FFFFFF
+                        opacity: 0.6
+                        text-align: right
+                        &.message__error
+                            color: #E86270
+
+                &.map
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    width: 18.8889vh
+                    min-height: 12.963vh
+                    height: 12.963vh
+                    position: relative
+                    margin-bottom: 1.8519vh
+                    .newphone__maps_wrapper
+                        border-radius: 1.6667vh
+                        width: 18.8889vh
+                        min-height: 12.963vh
+                        height: 12.963vh
+                    .message__time
+                        bottom: -1.8519vh
+                        right: 0.9259vh
+                        position: absolute
+                        opacity: 1
+                        color: #000000
+                &.image
+                    width: 18.8889vh
+                    min-height: 12.963vh
+                    max-height: 12.963vh
+                    position: relative
+                    margin-bottom: 1.8519vh
+                    padding: 0
+                    .message__time
+                        bottom: -1.8519vh
+                        right: 0.9259vh
+                        position: absolute
+                        opacity: 1
+                        color: #000000
+    .m-top10
+        margin-top: 0.9259vh
+    .newphone__messages_smallicon
+        transform: rotate(0)
+        font-size: 2.1296vh
+        color: #3A9FFF
+        transition: all 0.5s ease
+        cursor: pointer
+        margin-left: 0.7407vh
+        &:hover
+            transition: all 0.5s ease
+            color: #348de0
+        &.small
+            font-size: 1.6667vh
+    .m-0
+        margin: 0
+    .newphone__popup_border
+        max-height: 48.7037vh
+        height: auto
+        background: white
+        border-radius: 1.1111vh
+        max-width: 27.2222vh
+        .newphone__gallery_grid
+            height: auto
+            padding-bottom: 2.2222vh
+            max-height: 40.7407vh
+    .b-2
+        bottom: 2%
+        max-height: 58.8889vh
+        padding: 0
+    .pt-20
+        padding-top: 1.8519vh
+
+    .mb-10
+        margin-bottom: 0.9259vh
+    .mb-0
+        margin-bottom: 0
+    .w-100
+        width: 100%
+    .mechcolor
+        color: #bcbbbb
+    .mt-5
+        margin-top: 0.463vh
+    .mt-15
+        margin-top: 1.3889vh
+
+    .fs-18
+        font-size: 1.6667vh
+
+    .mr-6
+        margin-right: 0.5556vh
+
+    .mb-4
+        margin-bottom: 0.3704vh
+    .mb-6
+        margin-bottom: 0.5556vh
+    .width-12
+        width: 1.1111vh
+    .box-100
+        display: flex
+        flex-direction: column
+        height: 100%
+        &.over
+            height: 44.4444vh
+            overflow-x: auto
+            &::-webkit-scrollbar
+                width: 0.2778vh
+
+            &::-webkit-scrollbar-track
+                background: rgba(253,255,252,0.2)
+                border-radius: 0.1852vh
+
+            &::-webkit-scrollbar-thumb
+                background: #C6D1DA
+                border-radius: 0.5556vh
+    .mt-0
+        margin-top: 0
+    .newphone__charts
+        height: max-content !important
+        min-height: max-content !important
+        width: 100%
+        .chart-container
+            height: max-content !important
+            min-height: max-content !important
+            width: 100%
+            .frappe-chart
+                width: 100%
+    .chart-legend
+        height: max-content !important
+        min-height: max-content !important
+        width: 100%
+
+    .truckercolor
+        color: #FAD2D7
+    .w-262
+        width: 24.2593vh
+    .colorwhite
+        color: white
+    .greenid
+        font-weight: 500
+        font-size: 1.1111vh
+        line-height: 1.2963vh
+        color: #259A70
+        margin-bottom: 0.1852vh
+        &.auc
+            padding-left: 1.4815vh
+            padding-right: 1.4815vh
+            width: 100%
+
+    .tinder
+        width: 100%
+        height: 100%
+        overflow: hidden
+        display: flex
+        flex-direction: column
+        position: relative
+        opacity: 1
+        transition: opacity 0.1s ease-in-out
+        .loaded
+            &.tinder
+                opacity: 1
+        .tinder--status
+            position: absolute
+            top: 50%
+            margin-top: -2.7778vh
+            z-index: 1000
+            width: 100%
+            text-align: center
+            pointer-events: none
+            i
+                font-size: 9.2593vh
+                opacity: 0
+                transform: scale(0.3)
+                transition: all 0.2s ease-in-out
+                position: absolute
+                width: 9.2593vh
+                margin-left: -4.6296vh
+        &.tinder_love
+            .tindericons-heart
+                opacity: 0.7
+                transform: scale(1)
+        &.tinder_nope
+            .tindericons-mark
+                opacity: 0.7
+                transform: scale(1)
+        .tinder--cards
+            flex-grow: 1
+            text-align: center
+            display: flex
+            justify-content: center
+            align-items: flex-start
+            z-index: 1
+            max-height: 34.8148vh
+        .tinder--card
+            display: inline-block
+            width: 100%
+            min-height: 27.2222vh
+            background: #FFFFFF
+            padding-bottom: 3.7037vh
+            overflow: hidden
+            position: absolute
+            will-change: transform
+            transition: all 0.3s ease-in-out
+            cursor: grab
+            h3
+                margin-top: 2.963vh
+                font-size: 2.963vh
+                padding: 0 1.4815vh
+                pointer-events: none
+            p
+                margin-top: 2.2222vh
+                font-size: 1.8519vh
+                padding: 0 1.4815vh
+                pointer-events: none
+        .moving
+            &.tinder--card
+                transition: none
+                cursor: grabbing
+        .tinder--buttons
+            flex: 0 0 9.2593vh
+            text-align: center
+            padding-top: 1.8519vh
+            button
+                border-radius: 50%
+                line-height: 5.5556vh
+                width: 5.5556vh
+                border: 0
+                background: #FFFFFF
+                display: inline-block
+                margin: 0 0.7407vh
+                &:focus
+                    outline: 0
+            i
+                font-size: 2.963vh
+                vertical-align: middle
+        .tindericons-heart
+            color: #FFACE4
+        .tindericons-mark
+            color: #CDD6DD
+        .tinder__name
+            user-select: none
+            margin-top: 0.5556vh
+            font-size: 1.6667vh
+            width: 100%
+            text-align: left
+            &.gray
+                margin-top: 0.3704vh
+                font-size: 1.2963vh
+                color: rgba(0,0,0,0.70)
+    .tinder__button
+        &:hover
+            opacity: 0.7
+    .tinder__line
+        user-select: none
+        width: 100%
+        height: 0.0926vh
+        background: gray
+        margin-top: 0.7407vh
+        margin-bottom: 0.7407vh
+    .tinder__descr
+        user-select: none
+        font-size: 1.2963vh
+        width: 100%
+        color: grey
+        max-height: 13.3333vh
+        text-align: left
+    .tindimage
+        width: 27.2222vh
+        height: 13.8889vh
+        background-image: url(./assets/images/cameraphoto.png)
+        background-repeat: no-repeat
+        background-size: cover
+        background-position: center
+        pointer-events: none
+        display: flex
+        flex-direction: column
+        align-items: center
+        justify-content: flex-start
+        .tindimage__photo_selectors
+            display: flex
+            align-items: center
+            justify-content: center
+            .tindimage__photo_selector
+                width: 0.5556vh
+                height: 0.5556vh
+                border-radius: 50%
+                margin-right: 0.3704vh
+                background: white
+                &.active
+                    background: #FE4F68
+    .newphone__charts
+        .frappe-chart
+            height: 64.8148vh
+            width: 100%
+            color: red

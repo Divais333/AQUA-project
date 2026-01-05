@@ -1,0 +1,64 @@
+.improvements {
+    &-wrapper {
+        display: flex;
+        gap: .5vw;
+
+        margin-bottom: 1vw;
+    }
+
+    &-block {
+        position: relative;
+
+        width: 2.5vw;
+        height: 2.5vw;
+
+        border-radius: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: rgb(3, 4, 25, .5);
+
+        &.Illegal {
+            svg path {
+                stroke: red;
+
+                &:nth-last-of-type(2) {
+                    fill: red;
+                }
+            }
+        }
+
+        &.Legal {
+            svg path {
+                stroke: rgb(47, 134, 255);
+
+                &:nth-last-of-type(2) {
+                    fill: rgb(47, 134, 255);
+                }
+            }
+        }
+
+        &.Neutral {
+            svg path {
+                stroke: rgb(89, 255, 47);
+
+                &:nth-last-of-type(2) {
+                    fill: rgb(89, 255, 47);
+                }
+            }
+        }
+
+        svg {
+            width: 60%;
+        }
+
+        &__time {
+            position: absolute;
+            bottom: -.5vw;
+
+            font-size: .75vw;
+        }
+    }
+}

@@ -1,0 +1,45 @@
+.narkogame {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: radial-gradient(64.12% 61.62% at 50% 91.85%, rgba(0, 14, 35, 0.67) 0%, rgba(20, 20, 20, 0.81) 100%);
+}
+
+.narkogame > .narkogame_text {
+    position: absolute; 
+    bottom: 31vh; /* Replaced with vh */
+    left: 50%;
+    transform: translate(-50%, 0%);
+    font-size: 3.08vh; /* Replaced with vh */
+    font-weight: 600;
+    letter-spacing: .2vh;
+}
+
+.narkogame > .narkogame_subtext {
+    position: absolute; 
+    bottom: 12vh; /* Replaced with vh */
+    left: 50%;
+    transform: translate(-50%, 0%);
+    font-size: 2.75vh; /* Replaced with vh */
+    font-weight: 600;
+    letter-spacing: .2vh;
+}
+
+.narkogame > .narkogame_btns {
+    position: absolute;
+    height: 9vh; /* Replaced with vh */
+    bottom: 18vh; /* Replaced with vh */
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.narkogame > .narkogame_btns > .narkogame_btn {
+    display: inline-block;
+    height: 9vh; /* Replaced with vh */
+}
+
+.narkogame > .narkogame_btns > .narkogame_second {
+    margin-right: .8vh;
+}

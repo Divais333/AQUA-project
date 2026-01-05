@@ -1,0 +1,27 @@
+.centrized {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+[v-cloak] {
+    display: none;
+}
+
+body {
+    overflow: hidden;
+    user-select: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.fade-enter-active, .fade-leave-active {
+    transition: opacity .5s;
+}
+
+.fade-enter, .fade-leave-to  {
+    opacity: 0;
+}

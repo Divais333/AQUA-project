@@ -1,0 +1,419 @@
+@import @styles/mixins.sass
+
+@function get-vh($object)
+    $vh: calc(1080 / 100) * 1px
+    @return calc($object / $vh) * 1vh
+
+#blackjack
+    display: flex
+    width: 100%
+    height: 100%
+
+    background: radial-gradient(70.19% 70.19% at 50% 50%, rgba(9, 9, 9, 0.0097) 0%, rgba(10, 10, 10, 0.9409) 100%)
+
+    position: absolute
+
+    &:before
+        content: ""
+        display: block
+        width: 100%
+        height: 100%
+
+        background: radial-gradient(121.2% 90.93% at 18.31% 0%, rgba(31, 143, 179, 0.1) 0%, rgba(7, 7, 7, 0) 100%)
+
+        position: absolute
+        z-index: 1
+
+    > .header
+        display: flex
+        justify-content: space-between
+        align-items: center
+
+        position: absolute
+        top: get-vh(69px)
+        left: get-vh(44px)
+        right: get-vh(44px)
+        z-index: 1
+
+        > .item
+            display: flex
+            width: get-vh(400px)
+
+            flex-direction: column
+            align-items: center
+
+            color: #FFFFFF
+
+            > span:first-child
+                font-weight: 600
+                font-size: get-vh(25px)
+                line-height: get-vh(30px)
+                letter-spacing: 0.15em
+                font-variant: all-small-caps
+
+            &.jackpot > span:first-child
+                font-weight: 700
+                font-size: get-vh(50px)
+                line-height: get-vh(61px)
+                letter-spacing: 0.095em
+
+            > span:last-child
+                font-weight: 700
+                font-size: get-vh(50px)
+                line-height: get-vh(61px)
+                letter-spacing: 0.095em
+
+            &.jackpot > span:last-child
+                color: #F3B845
+            &.balance > span:last-child
+                color: #E3FF39
+            &.bet > span:last-child
+                color: #39B8FF
+
+    > .bet
+        display: flex
+        width: get-vh(392px)
+
+        flex-direction: column
+
+        position: absolute
+        bottom: get-vh(71px)
+        left: 50%
+        transform: translateX(-50%)
+        z-index: 1
+
+        > input
+            width: 100%
+            height: get-vh(73px)
+
+            background: rgba(80, 80, 80, 0.5)
+            color: #FFFFFF
+
+            font-weight: 600
+            font-size: get-vh(25px)
+            line-height: get-vh(30px)
+            letter-spacing: 0.095em
+            text-align: center
+            text-transform: uppercase
+
+            border: get-vh(2px) solid rgba(255, 255, 255, 0.37)
+            border-radius: get-vh(7px)
+
+        > button
+            width: 100%
+            height: get-vh(91px)
+
+            background: #02ceff
+            color: #FFFFFF
+
+            font-weight: 600
+            font-size: get-vh(25px)
+            line-height: get-vh(30px)
+            letter-spacing: 0.095em
+
+            border-radius: get-vh(7px)
+
+            margin-top: get-vh(22px)
+
+            &:hover
+                filter: brightness(0.8)
+            &:active
+                filter: brightness(0.9)
+
+    > .controls
+        display: flex
+        flex-direction: column
+
+        position: absolute
+        right: get-vh(75px)
+        bottom: get-vh(71px)
+        z-index: 2
+
+        > .row
+            display: flex
+
+            &:not(:first-child)
+                margin-top: get-vh(26px)
+
+            > .control
+                display: flex
+                width: get-vh(186px)
+                height: get-vh(59px)
+
+                justify-content: center
+                align-items: center
+
+                font-weight: 600
+                font-size: get-vh(25px)
+                line-height: get-vh(30px)
+                letter-spacing: 0.095em
+
+                border-radius: get-vh(7px)
+
+                &:hover
+                    filter: brightness(0.8)
+                &:active
+                    filter: brightness(0.9)
+
+                &.grey
+                    background: rgba(89, 89, 89, 0.5)
+                    color: #FFFFFF
+
+                    border: get-vh(2px) solid #FFFFFF
+
+                &.turquoise
+                    background: rgba(37, 157, 135, 0.5)
+                    color: #2AF9D3
+
+                    border: get-vh(2px) solid #2AF9D3
+
+                &.blue
+                    background: rgba(37, 70, 157, 0.5)
+                    color: #377BFF
+
+                    border: get-vh(2px) solid #377BFF
+
+                &.orange
+                    background: rgba(157, 87, 37, 0.5)
+                    color: #FF8C37
+
+                    border: get-vh(2px) solid #FF8C37
+
+                &:not(:first-child)
+                    margin-left: get-vh(33px)
+
+    .close
+        display: flex
+        width: get-vh(208px)
+        height: get-vh(62px)
+
+        align-items: center
+
+        background: rgba(121, 121, 121, 0.14)
+        border-radius: get-vh(12px)
+
+        position: absolute
+        bottom: get-vh(60px)
+        left: get-vh(49px)
+        z-index: 2
+
+        .square
+            display: flex
+            width: get-vh(62px)
+            height: get-vh(62px)
+
+            justify-content: center
+            align-items: center
+
+            background: rgba(147, 147, 147, 0.14)
+            border-radius: get-vh(12px)
+
+        &:hover .square
+            background: rgba(147, 147, 147, 0.24)
+        &:active .square
+            background: rgba(147, 147, 147, 0.14)
+
+        .square::after
+            content: ""
+            display: block
+            width: get-vh(20px)
+            height: get-vh(20px)
+
+            background-size: 100%
+            background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1.35407 1.35212C1.87304 0.833148 2.71446 0.833148 3.23343 1.35212L10.2672 8.38587L17.3009 1.35212C17.8199 0.833148 18.6613 0.833148 19.1803 1.35212C19.6993 1.87109 19.6993 2.7125 19.1803 3.23147L12.1465 10.2652L19.1803 17.299C19.6993 17.818 19.6993 18.6594 19.1803 19.1783C18.6613 19.6973 17.8199 19.6973 17.3009 19.1783L10.2672 12.1446L3.23343 19.1783C2.71446 19.6973 1.87304 19.6973 1.35407 19.1783C0.835101 18.6594 0.835101 17.818 1.35407 17.299L8.38783 10.2652L1.35407 3.23147C0.835101 2.7125 0.835101 1.87109 1.35407 1.35212Z' fill='white'/%3E%3C/svg%3E")
+
+
+        .text
+            display: flex
+            height: 100%
+
+            flex-grow: 1
+            align-items: center
+
+            color: #FFFFFF
+
+            font-weight: 500
+            font-size: get-vh(20px)
+
+            margin-left: get-vh(20px)
+
+//#casino-main
+//    position: relative
+//    width: 100%
+//    height: 100%
+//    display: flex
+//    flex-direction: column
+//    align-items: flex-end
+//    justify-content: space-between
+//    color: white
+//
+//    font-style: normal
+//    font-weight: bold
+//
+//    .box-date
+//        z-index: 1000
+//        position: absolute
+//        @include fluid("top", 50)
+//        @include fluid("right", 50)
+//        @include fluid("width", 138)
+//        font-style: normal
+//        font-weight: bold
+//        display: flex
+//        justify-content: flex-end
+//        @include fluid("font-size", 10)
+//        @include fluid("line-height", 10)
+//        color: white
+//
+//        .box-time
+//            display: flex
+//            flex-direction: column
+//            align-items: center
+//            .time
+//                @include fluid("margin-bottom", 5)
+//                @include fluid("font-size", 24)
+//                @include fluid("line-height", 24)
+//
+//    .box-KeyInfo
+//        position: absolute
+//        @include fluid("top", 50)
+//        @include fluid("left", 50)
+//
+//    .bet-block
+//        @include fluid("width", 400)
+//        background: rgba(1,22,39,0.8)
+//        @include fluid("padding-top", 32)
+//        display: flex
+//        flex-direction: column
+//        align-items: center
+//        position: relative
+//
+//        .icon-dollar
+//            @include fluid("font-size", 97)
+//            @include fluid("margin-bottom", 23)
+//
+//        .e-win
+//            @include fluid("font-size", 16)
+//            @include fluid("height", 32)
+//
+//        .text
+//            @include fluid("font-size", 32)
+//            @include fluid("margin-bottom", 24)
+//
+//        .bet-list
+//            flex-direction: row
+//            display: flex
+//            @include fluid("width", 205)
+//
+//            .bet
+//                @include fluid("width", 30)
+//                @include fluid("height", 30)
+//                background: rgba(27, 30, 40, 0.4)
+//                @include fluid("border", 1, "solid rgba(193, 193, 193, 0.2)")
+//                @include fluid("border-radius", 6)
+//                display: flex
+//                align-items: center
+//                justify-content: center
+//                @include fluid("margin-bottom", 12)
+//                @include fluid("margin-left", 10)
+//
+//                &:first-child
+//                    @include fluid("margin-left", 0)
+//
+//                &:active
+//                    background: rgba(105, 108, 116, 0.4)
+//
+//            .bet-45
+//                @include fluid("width", 45)
+//
+//        .e-input
+//            @include fluid("width", 205)
+//            @include fluid("height", 50)
+//            resize: none
+//            background: #111319
+//            color: white
+//            @include fluid("font-size", 28)
+//            display: flex
+//            align-items: center
+//            justify-content: center
+//            @include fluid("padding", 10)
+//            text-align: center
+//
+//        .bet-button
+//            @include fluid("width", 247)
+//            @include fluid("height", 61)
+//            background: white
+//            @include fluid("border-radius", 6)
+//            display: flex
+//            align-items: center
+//            justify-content: center
+//            @include fluid("font-size", 24)
+//            @include fluid("margin-top", 24)
+//            color: black
+//
+//            &.black
+//                background: rgba(17, 19, 25, 0.9)
+//                color: white
+//                @include fluid("margin-bottom", 32)
+//    .bottom-line
+//        width: 100%
+//        @include fluid("height", 2)
+//        background: white
+//        position: absolute
+//        bottom: 0
+//
+//    .info-area
+//        flex-direction: row
+//        display: flex
+//        @include fluid("font-size", 24)
+//        @include fluid("height", 30)
+//
+//        .gray-color
+//            color: #C1C1C1
+//            @include fluid("margin-right", 5)
+//
+//        .margin-5
+//            @include fluid("margin-right", 5)
+//
+//    .info-block
+//        @include fluid("width", 400)
+//        @include fluid("height", 428)
+//        background: rgba(1,22,39,0.8)
+//        @include fluid("padding-top", 46)
+//        @include fluid("margin-top", 59)
+//        display: flex
+//        flex-direction: column
+//        align-items: center
+//        position: relative
+//
+//        .line-top
+//            bottom: 100%
+//
+//        .bet-money
+//            flex-direction: row
+//            display: flex
+//            align-items: center
+//            @include fluid("margin-bottom", 26)
+//
+//            .icon-dollar
+//                @include fluid("font-size", 42)
+//                @include fluid("margin-right", 18)
+//
+//        .info-buttons
+//            @include fluid("margin-top", 50)
+//            @include fluid("grid-gap", 15)
+//            @include fluid("width", 340)
+//            @include fluid("height", 135)
+//            display: grid
+//            grid-template-columns: repeat(2, 1fr)
+//            grid-template-rows: repeat(2, 1fr)
+//
+//            .bet-button
+//                width: 100%
+//                height: 100%
+//                background: rgba(17, 19, 25, 0.9)
+//                color: white
+//                @include fluid("border-radius", 6)
+//                display: flex
+//                align-items: center
+//                justify-content: center
+//                @include fluid("font-size", 24)

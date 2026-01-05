@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqua</title>
+
+    <link href="https://fonts.cdnfonts.com/css/geometria" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/font-awesome.css">
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+
+    <link rel="stylesheet" href="./assets/css/carmarket.css">
+
+    <link rel="stylesheet" href="./assets/css/exChanger.css">
+    <link rel="stylesheet" href="./assets/css/gift.css">
+
+    <link rel="stylesheet" href="./assets/css/containers.css">
+
+    <link rel="stylesheet" href="./assets/css/fishingMinigame.css">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <link rel="stylesheet" href="./assets/css/userMenu.css">
+
+	<link rel="stylesheet" href="./assets/css/narkogame.css">
+
+	<link rel="stylesheet" href="./assets/css/lockPick/style.css">
+
+	<link rel="stylesheet" href="./assets/fonts/ProximaNova/stylesheet.css">
+    <link rel="stylesheet" href="./src/auth/style.css">
+    <link rel="stylesheet" href="./src/charactersSelector/style.css">
+    <link rel="stylesheet" href="./src/intro/style.css">
+    <link rel="stylesheet" href="./src/spawnSelector/style.css">
+
+	<link rel="stylesheet" href="./src/creator/style.css">
+	<link rel="stylesheet" href="./src/vueSlider/vue-slider.css">
+</head>
+<body style="--IntegratedFont: ProximaNova;">
+	<section id="auth" v-cloak>
+        <transition name="slide_from_top_vertical">
+            <div v-if="opened && page === 'login'" class="auth_container centrized">
+                <div class="auth_container-logo">
+                    <img src="./assets/pictures/logotype1.svg" alt="">
+                </div>
+
+                <div class="auth_container-description">
+                    Добро пожаловать на сервер. <br> Войдите под своим аккаунтом или зарегестрируйте новый
+                </div>
+
+                <div class="auth_container-inputs">
+                    <div class="auth_container-input">
+                        <input type="text" placeholder="Введите логин" v-model="loginData.login">
+                    </div>
+                    <div class="auth_container-input">
+                        <input type="password" placeholder="Введите пароль" v-model="loginData.password">
+                    </div>
+                </div>
+
+                <div class="auth_container-buttons">
+                    <button @click="onLogin()">Войти</button>
+                    <button @click="setPage('register')">Регистрация</button>
+                </div>
+
+                <div class="auth_container-help">
+                    <div class="auth_container-help_text">Забыли пароль? <a @click="setPage('recovery')">Восстановить</a></div>
+                </div>
+            </div>
+        </transition>
+
+		<transition name="slide_from_bottom_vertical">
+            <div v-if="opened && page === 'recovery'" class="auth_container centrized">
+                <div class="auth_container-logo">
+                    <img src="./assets/pictures/logotype1.svg" alt="">
+                </div>
+
+                <div class="auth_container-description">
+                    Добро пожаловать на сервер. <br> Войдите под своим аккаунтом или зарегестрируйте новый
+                </div>
+
+                <div class="auth_container-inputs">
+                    <div class="auth_container-input">
+                        <input type="text" placeholder="Введите почту" v-model="recoveryData.email">
+                    </div>
+                    <div v-if="recoveryData.isCodeSended" class="auth_container-input">
+                        <input type="password" placeholder="Введите код" v-model="recoveryData.code">
+                    </div>
+                </div>
+
+                <div class="auth_container-buttons">
+                    <button @click="onRestore()">Подтвердить</button>
+                    <button @click="setPage('login')">Назад</button>
+                </div>
+            </div>
+        </transition>
+
+        <transition name="slide_from_bottom_vertical">
+            <div v-if="opened && page === 'register'" class="auth_container centrized">
+                <div class="auth_container-logo">
+                    <img src="./assets/pictures/logotype1.svg" alt="">
+                </div>
+
+                <div class="auth_container-description">
+                    Добро пожаловать на сервер. <br> Вам необходимо пройти регистрацию.
+                </div>
+
+                <div class="auth_container-inputs">
+                    <div class="auth_container-input">
+                        <input type="text" placeholder="Введите логин" v-model="regData.login">
+                    </div>
+                    <div class="auth_container-input">
+                        <input type="email" placeholder="Введите почту" v-model="regData.email">
+                    </div>
+                    <div class="auth_container-input">
+                        <input type="password" placeholder="Введите пароль" v-model="regData.password">
+                    </div>
+                    <div class="auth_container-input">
+                        <input type="password" placeholder="Повторите пароль" v-model="regData.confirmPassword">
+                    </div>
+                    <div class="auth_container-input">
+                        <input type="text" placeholder="Введите промокод" v-model="regData.promocode">
+                    </div>
+                </div>
+
+                <div class="auth_container-buttons">
+                    <button @click="onRegister()">Зарегестрироваться</button>
+                    <button @click="setPage('login')">Отмена</button>
+                </div>
+            </div>
+        </transition>
+    </section>
+
+    <section id="charactersSelector" v-cloak>
+        <transition name="fade">
+            <div v-if="opened" class="charactersSelector">
+                <div class="characterSelector_header">
+                    <div class="characterSelector_header-cyl button">
+                        <img src="./assets/pictures/characterSelector/settings.svg" alt="">
+                    </div>
+                    <div class="characterSelector_header-cyl">
+                        <img :src="'https://a.rsg.sc/n/' + socialClub" alt="">
+
+                        <div class="characterSelector_header-cyl_subData">
+                            <p>Логин аккаунта:</p>
+                            <h1>{{ login }}</h1>
+                        </div>
+                    </div>
+                    <div class="characterSelector_header-cyl button">
+                        <img src="./assets/pictures/characterSelector/leave.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="characterSelector_donate">
+                    <div class="characterSelector_donate-block">
+                        {{ redBucks | formatThousands }} <img src="http://cdnx.aquapro.fun/cloud/img/rbcoin.svg" alt="">
+                    </div> 
+                    <div class="characterSelector_donate-block">
+                        {{ aquaCoins | formatThousands }} <img src="http://cdnx.aquapro.fun/cloud/img/acoin.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="charactersSelector_chars">
+                    <div v-for="(characterUuid, index) in charsSlot" @click="onClick_Character(characterUuid, index)" class="charactersSelector_chars-block" :class="{ selected: selectedSlot === index, disabled: getCharacterData(characterUuid) == null, ban: getCharacterData(characterUuid) != null && getCharacterData(characterUuid).Type == 'ban' }">
+                        <div v-if="getCharacterData(characterUuid)" class="charactersSelector_chars-block_content">
+                            <div class="charactersSelector_chars-block_data">
+                                <h1>{{ getCharacterData(characterUuid).Data.FirstName }} {{ getCharacterData(characterUuid).Data.LastName }}</h1>
+                                <p>#{{ getCharacterData(characterUuid).Data.UUID }}</p>
+                            </div>
+
+                            <div class="charactersSelector_chars-block_data">
+                                <p>Статус персонажа:</p>
+                                <h2>{{ getCharacterData(characterUuid).TypeData }}</h2>
+                            </div>
+
+                            <div class="charactersSelector_chars-block_data lvl">
+                                <a>{{ getCharacterData(characterUuid).Data.LVL }}</a>
+                                <p>Уровень</p>
+                            </div>
+
+                            <div v-if="getCharacterData(characterUuid).Type == 'ban'" class="charactersSelector_chars-block_ban">
+                                Забанен
+                            </div>
+
+                            <div class="charactersSelector_chars-block_data">
+                                <h2><img src="./assets/pictures/characterSelector/money.svg" alt=""> ${{ getCharacterData(characterUuid).Data.Money | formatThousands }}</h2>
+                                <h2><img src="./assets/pictures/characterSelector/bank.svg" alt=""> ${{ getCharacterData(characterUuid).Data.Bank | formatThousands }}</h2>
+                            </div>
+
+                            <div class="charactersSelector_chars-block_data" v-if="getCharacterData(characterUuid).Type == 'ban'">
+                                <p>Администратор: <b>{{ getCharacterData(characterUuid).ban.Admin }}</b></p>
+                                <p>Дата разбана: <b>{{ getCharacterData(characterUuid).ban.Until }}</b></p>
+                                <p>Причина: <b>{{ getCharacterData(characterUuid).ban.Reason }}</b></p>
+                            </div>
+
+                            <div @click="selectCharacter(characterUuid)" class="charactersSelector_chars-block_button">Начать игру</div>
+                        </div>
+                        <div v-else class="charactersSelector_chars-block_content">
+                            <div class="charactersSelector_chars-block_freeSlot">
+                                <h1>{{ characterUuid == -2 ? 'Платный слот' : 'Бесплатный слот' }}</h1>
+                                <p>{{ characterUuid == -2 ? 'Разблокируйте нового персонажа' : 'Создайте нового персонажа' }}</p>
+                                <h2><img src="http://cdnx.aquapro.fun/cloud/img/acoin.svg" alt=""> {{ characterUuid == -2 ? 1000 : 0 }}</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </transition>
+    </section>
+
+    <div id="intro" v-cloak>
+        <transition name="fade">
+            <div class="intro_container" v-if="opened">
+                <div class="intro_container_logo">
+                    <img src="./assets/pictures/logotype1.svg" alt="">
+                    <div class="intro_container_logo_text">НАЖМИТЕ <a>ЛКМ</a> ЧТОБЫ НАЧАТЬ</div>
+                </div>
+            </div>
+        </transition>
+    </div>
+
+    <section id="spawnSelector" v-cloak>
+        <transition name="fade">
+            <div v-if="opened" class="spawnSelector centrized-horizontal">
+				<div @click="onClick(type)" @mouseover="onHover(type)" @mouseleave="onUnhover()" v-for="(item, type) in data" class="spawnSelector_block">
+					<transition name="fade">
+						<p v-if="type === hovered" class="centrized-horizontal">{{ item.Name }}</p>
+					</transition>
+
+					<transition name="fade">
+						<img v-if="type === hovered" class="spawnSelector_hovered" :src="'./assets/pictures/spawnSelector/spawn_' + type + '_hovered.png'" alt="">
+					</transition>
+					<img :src="'./assets/pictures/spawnSelector/spawn_' + type + '.png'" alt="">
+				</div>
+			</div>
+        </transition>
+    </section>
+
+	 <div id="lockPickMinigame">
+		<div class="lock">
+			<div class="keyhole_main">
+			  <img id="keyhole_img" src="./assets/pictures/lockPick/keyhole.png" alt="keyhole">
+			  <img id="lockpick_img" src="./assets/pictures/lockPick/lockpick.png" alt="screwdriver">
+			</div>
+		  </div>
+		  <div class="help_about_control">
+			<div class="help_element">
+			  <span>A / D</span>
+			  Повернуть замок
+			</div>
+			<div class="help_element">
+			  <span>← 🖱 →</span>
+			  Повернуть отмычку
+			</div>
+			<div class="help_element">
+			  <span>ESC</span>
+			  Отменить
+			</div>
+		</div>
+	</div>
+
+	<div v-cloak class="narkogame" v-if="active">
+        <div class="narkogame_text">Нажмите</div>
+        <div class="narkogame_btns">
+            <img class="narkogame_btn" :class="{second: item == 'down'}" v-for="item in allbtns" :src="item != nowbtn ? './assets/pictures/narkogame/' + item + '.svg' : './assets/pictures/narkogame/' + item + '_a.svg'">
+        </div>
+        <div class="narkogame_subtext">Чтобы скрутить косяк</div>
+    </div>
+
+    <div id="carMarket">
+        <div v-if="Opened" v-cloak class="carMarket_container centrized">
+            <header>
+                Покупка транспорта
+                <div class="carMarket_container_headline">{{ Data.Name }}</div>
+            </header>
+            <nav>
+                <div class="carMarket_container_nav_text">Владелец: <a>{{ Data.Owner.replace('_', ' ') }}</a></div>
+                <div class="carMarket_container_nav_text">Номер телефона: <a>{{ FormatPhone(Data.Phone) }}</a></div>
+                <div class="carMarket_container_nav_text">Двигатель: <a>{{ ConvertComponent(Data.Components.Engine) }}</a></div>
+                <div class="carMarket_container_nav_text">Турбо: <a>{{ ConvertComponent(Data.Components.Turbo) }}</a></div>
+                <div class="carMarket_container_nav_text">Коробка передач: <a>{{ ConvertComponent(Data.Components.Transmission) }}</a></div>
+                <div class="carMarket_container_nav_text">Подвеска: <a>{{ ConvertComponent(Data.Components.Suspension) }}</a></div>
+                <div class="carMarket_container_nav_text big">Цена: <a>{{ Data.Price | formatThousands }}$</a></div>
+            </nav>
+            <button @click="Buy()">Купить</button>
+            <button @click="Back()">Забрать авто с продажи</button>
+        </div>
+    </div>
+
+    <div id="exChanger" v-cloak>
+        <div v-if="opened" class="exChanger centrized">
+            <div class="exChanger_header">
+                <div class="exChanger_header_name">{{ name }}</div>
+            </div>
+            <div class="exChanger_items">
+                <div v-for="(item, index) in items" class="exChanger_items_item">
+                    <div class="exChanger_items_item_picture">
+                        <img class="centrized" :src="getPicture(item)" alt="">
+                    </div>
+                    <div class="exChanger_items_item_data">
+                        <div class="exChanger_items_item_data_name">{{ item.Name }}</div>
+                        <div class="exChanger_items_item_data_text">Нужные предметы</div>
+                        <div class="exChanger_items_item_data_need" v-for="(count, needItem) in item.NeedItemsUI">- {{ needItem }} x{{ count }}</div>
+    
+                        <div @click="action(index)" class="exChanger_items_item_data_button">Обменять</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    
+    
+
+    <div id="gift" v-cloak>
+        <transition-group name="fade">
+            <div v-if="opened" key="gift" class="gift centrized">
+                <!-- <div class="gift_container centrized"> -->
+                    <div class="gift_container_name">ВЫ ПОЛУЧИЛИ</div>
+                    <div class="gift_container_picture">
+                        <img class="centrized" :src="getPicture()" alt="">
+                    </div>
+                    <div class="gift_container_name">{{ name }}</div>
+                    <div @click="close()" class="gift_container_button">Забрать</div>
+                <!-- </div> -->
+            </div>
+        </transition-group>
+    </div>
+
+    <style>
+        /* Основные стили страницы */
+        body, html {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+            background: transparent;
+        }
+
+
+    
+        #carInterface {
+            display: none; /* Изначально скрыт */
+            position: absolute;
+            transform: translate(-50%, -50%);
+            flex-direction: column;
+            align-items: center;
+            color: white;
+            perspective: 1000px; /* Сохраняем перспективу для 3D */
+            z-index: 11;
+        }
+    
+        /* Стили контейнеров */
+        .fuel-efficiency-container, .interaction-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #333333; /* Цвет между черным и серым */
+            border-radius: 8px;
+            padding: 12px;
+            gap: 10px;
+            font-family: Arial, sans-serif;
+            transform-style: preserve-3d;
+        }
+    
+        /* Основные стили текста для топлива и мощности */
+        .fuel-efficiency-container .fuel-consumption,
+        .fuel-efficiency-container .horsepower {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            color: white;
+        }
+    
+        .consumption-value,
+        .horsepower-value {
+            color: #ffffff;
+            font-weight: bold;
+        }
+    
+        .consumption-unit,
+        .horsepower-label {
+            color: rgba(67, 67, 67, 1);
+        }
+    
+        /* Стили для иконок */
+        .icon-circle {
+            background-color: #4A73E8;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+        }
+    
+        .fuel-icon {
+            aspect-ratio: 0.86;
+            object-fit: contain;
+            width: 12px;
+        }
+    
+        /* Текст взаимодействия */
+        .interaction-text {
+            font-size: 12px;
+            color: #ffffff;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+    
+    
+    
+        /* Контейнер для статистики эффективности */
+        .efficiency-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+    
+        /* Индикатор */
+        .indicator {
+            border-radius: 4px;
+            background-color: rgba(105, 148, 71, 1);
+            width: 36px;
+            height: 36px;
+            border: 1px solid rgba(43, 43, 43, 1);
+        }
+    
+        /* Разделитель */
+        .separator {
+            background-color: rgba(255, 255, 255, 1);
+            width: 12px;
+            height: 16px;
+            margin: auto 0;
+        }
+    
+        /* Отступ для взаимодействия */
+        .interaction-container {
+            margin-top: 10px;
+        }
+        
+    </style>
+
+    <div id="carInterface" class="hidden">
+        <div class="centered-container">
+        <section class="fuel-efficiency-container">
+            <div class="efficiency-stats">
+                <div class="fuel-consumption">
+                    <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/85a5a3b0ce2937e1536fa7fe34f52d3f02bab247dd6c8d3b7df2c98b0f11ea4e?placeholderIfAbsent=true&apiKey=1c043183f3604382aa4735a3c18772e1" alt="" class="fuel-icon" />
+                    <span class="consumption-value">80</span>
+                    <span class="consumption-unit">/ 120 л.</span>
+                </div>
+                <div class="horsepower">
+                    <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/97d3f7f90afd360e16bb29667f9985099e41fc68b364dd5ba36263cf141e3219?placeholderIfAbsent=true&apiKey=1c043183f3604382aa4735a3c18772e1" alt="" class="fuel-icon" />
+                    <span class="horsepower-value">100%</span>
+                    <span class="horsepower-label">HP CAR</span>
+                </div>
+            </div>
+            <div role="status" aria-label="Efficiency indicator">
+
+                <svg id="main-svg" width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                    <path id="main-path" d="M2.35703 16.2357L15.944 2.26349C17.2916 0.877684 19.5074 0.846706 20.8933 2.1943L34.9479 15.8614C36.3337 17.209 36.3647 19.4248 35.0171 20.8106L21.4301 34.7829C20.0825 36.1687 17.8667 36.1997 16.4809 34.8521L2.42623 21.185C1.04042 19.8374 1.00944 17.6215 2.35703 16.2357Z" fill="#699447" stroke="#2B2B2B"/>
+
+                    <g id="lock-group" transform="translate(12.5, 10.5)"></g>
+                </svg>
+                
+                <svg id="main-svg1" width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                    <path id="main-path1" d="M2.35703 16.2357L15.944 2.26349C17.2916 0.877684 19.5074 0.846706 20.8933 2.1943L34.9479 15.8614C36.3337 17.209 36.3647 19.4248 35.0171 20.8106L21.4301 34.7829C20.0825 36.1687 17.8667 36.1997 16.4809 34.8521L2.42623 21.185C1.04042 19.8374 1.00944 17.6215 2.35703 16.2357Z" fill="#699447" stroke="#2B2B2B"/>
+        
+
+                    <g transform="translate(12.5, 13.5)">
+                        <path d="M4.14873 0.0656252C3.89443 0.183203 3.75225 0.407422 3.75225 0.694531C3.75225 1.00078 3.92998 1.25781 4.21436 1.35352C4.31006 1.38633 4.47412 1.39453 4.97451 1.39453H5.61435L5.60615 1.7418L5.59795 2.0918L4.90068 2.10547C4.2335 2.11914 4.19795 2.12188 4.10225 2.18203C3.90537 2.30508 3.75225 2.53203 3.75225 2.70156C3.75225 2.83281 3.69756 2.95313 3.61279 2.99414C3.55537 3.02422 3.42686 3.03516 3.09053 3.03516C2.71865 3.03516 2.62568 3.04336 2.53545 3.08711C2.37139 3.16094 2.25928 3.26758 2.18271 3.42344C2.11436 3.56289 2.11162 3.5793 2.11162 4.10703V4.64844H1.75615H1.40068V4.10703C1.40068 3.5793 1.39795 3.56289 1.32959 3.42344C1.05615 2.87109 0.244043 2.91758 0.047168 3.49727C-0.0157227 3.68047 -0.0157227 7.50313 0.047168 7.68633C0.170215 8.04453 0.558496 8.23047 0.938574 8.11563C1.08896 8.07188 1.26123 7.91602 1.33506 7.75469C1.39521 7.62344 1.40068 7.58516 1.40068 7.07383V6.53516H1.75342H2.10889L2.11709 7.22422C2.12529 7.98711 2.12803 8.00078 2.31396 8.18398C2.49717 8.36719 2.54912 8.37813 3.25186 8.39453L3.88623 8.4082L4.52334 9.04258C4.97725 9.49375 5.196 9.69336 5.2835 9.73164C5.40381 9.78633 5.45029 9.78906 8.03154 9.78906H10.6565L10.7933 9.72344C10.8698 9.69063 10.971 9.61406 11.0229 9.55664C11.1897 9.36797 11.2007 9.31328 11.2116 8.70078L11.2226 8.1457L11.444 8.15391L11.6683 8.16211L11.6847 8.38086C11.7038 8.64336 11.7284 8.71172 11.8651 8.86211C12.0155 9.02891 12.1604 9.08359 12.4886 9.1C13.1667 9.13008 13.5933 8.94141 13.8503 8.50117C13.9979 8.24688 14.0062 8.16758 14.0062 6.75391C14.0062 5.75586 13.9979 5.42227 13.9679 5.31836C13.8749 4.96563 13.6562 4.70313 13.3226 4.5418C13.1202 4.44336 13.1147 4.44336 12.7019 4.43516C12.3737 4.42695 12.2589 4.43242 12.155 4.46797C11.8542 4.56914 11.6819 4.81797 11.6819 5.15977V5.35938H11.4522H11.2226L11.2116 4.69492C11.2007 3.96484 11.1952 3.9293 11.0229 3.73242C10.971 3.675 10.8698 3.59844 10.7933 3.56563C10.6675 3.50547 10.621 3.5 10.1972 3.5H9.73506L9.65576 3.4207C9.57646 3.34141 9.57646 3.33594 9.57646 3.02969C9.57646 2.86016 9.56279 2.67422 9.54912 2.61953C9.4999 2.4418 9.35771 2.26406 9.19639 2.18203C9.05146 2.10547 9.04873 2.10547 8.49365 2.10547H7.93584V1.75V1.39453H8.57295C9.07334 1.39453 9.2374 1.38633 9.3331 1.35352C9.71865 1.22227 9.90732 0.771094 9.72959 0.396485C9.65303 0.232422 9.54912 0.13125 9.38506 0.057422C9.26475 0.00273454 9.21826 1.66707e-07 6.77373 1.66707e-07H4.28545L4.14873 0.0656252ZM9.26201 0.533203C9.39053 0.658985 9.33037 0.875 9.16084 0.916016C9.12529 0.924219 8.02334 0.926953 6.71084 0.924219L4.321 0.916016L4.26904 0.850391C4.19521 0.760156 4.20068 0.615235 4.28545 0.533203L4.35107 0.464844H6.77373H9.19639L9.26201 0.533203ZM7.471 1.75V2.10547H6.77373H6.07646V1.75V1.39453H6.77373H7.471V1.75ZM9.02412 2.625C9.10068 2.69883 9.10889 2.73984 9.11709 3.13086C9.12529 3.4918 9.15537 3.5875 9.3085 3.74336C9.48896 3.92656 9.56553 3.94844 10.1151 3.96484C10.5882 3.97852 10.6183 3.98125 10.6757 4.04141L10.7386 4.1043V6.64727V9.19297L10.662 9.25859L10.5854 9.32422H8.02334H5.46396L4.81865 8.68438C4.46592 8.33164 4.13232 8.02266 4.08037 7.99531C3.99834 7.94883 3.90811 7.94336 3.39678 7.93516C3.07412 7.93242 2.78154 7.92148 2.74873 7.91602C2.71592 7.90781 2.66123 7.875 2.63115 7.84219C2.57646 7.78477 2.57646 7.75469 2.57646 5.70938V3.63398L2.64482 3.56836C2.71045 3.50273 2.72139 3.5 3.14521 3.5C3.62373 3.5 3.77139 3.47266 3.93271 3.34961C4.0667 3.24844 4.18154 3.03242 4.20342 2.83828C4.21982 2.7125 4.23623 2.66875 4.29092 2.625C4.35928 2.57031 4.40576 2.57031 6.66162 2.57031C8.93662 2.57031 8.96396 2.57031 9.02412 2.625ZM0.86748 3.56836L0.93584 3.63398V5.5918V7.54961L0.86748 7.61523C0.785449 7.7 0.640527 7.70547 0.550293 7.63164L0.484668 7.57969L0.476465 5.65469C0.47373 4.59922 0.476465 3.70508 0.484668 3.67227C0.525684 3.50273 0.744434 3.44258 0.86748 3.56836ZM13.1312 4.96016C13.2651 5.02852 13.3991 5.1625 13.4675 5.29102C13.5276 5.39766 13.5276 5.42773 13.5358 6.69648C13.544 8.14023 13.5413 8.18125 13.3663 8.38359C13.3116 8.44922 13.2077 8.52305 13.1257 8.56133C12.9999 8.61602 12.937 8.62422 12.6308 8.62695H12.278L12.2124 8.55039L12.1468 8.47383V6.75117V5.02852L12.2151 4.96016C12.2862 4.88906 12.289 4.88906 12.6608 4.9C12.9589 4.9082 13.0546 4.91914 13.1312 4.96016ZM2.11162 5.60547V6.07031H1.75615H1.40068V5.60547V5.14063H1.75615H2.11162V5.60547ZM11.6819 6.75391V7.68359H11.4495H11.2171V6.75391V5.82422H11.4495H11.6819V6.75391Z" fill="white"/>
+                    </g>
+                </svg>
+            </div>
+        </section>
+        <div class="interaction-label">
+            <div class="interaction-container">
+                <div class="icon-circle">G</div>
+                <span class="interaction-text">ДЛЯ ВЗАИМОДЕЙСТВИЯ</span>
+            </div>
+        </div>
+    </div>
+
+    <div v-cloak id="containers">
+        <transition name="modal">
+          <div class="containers_container" v-if="active">
+            <header>
+              <img src="./assets/pictures/containers/path_to_your_anchor_image.png" class="ebal-donata-mates" />
+              <h1>ID: {{container.ID}}</h1>
+              <span>
+                <img @click="closeMenu()" src="./assets/pictures/containers/path_to_your_image.png" class="my-icon" />
+              </span>
+            </header>
+            <div class="containers_main" v-if="page == 0">
+              <div class="containers_upblock">
+                <div class="containers_avatar">
+                  <img :src="`./assets/pictures/containers/` + container.Name + `.png`">
+                </div>
+                <div class="containers_info">
+                  <h2>
+                    Информация
+                  </h2>
+                  <p>
+                    <img src="./assets/pictures/containers/path_to_your_dropbox_image.png" class="atb-silniy-chel" /> Контейнер: <b>{{container.Name}}</b>
+                  </p>
+                  <img src="./assets/pictures/containers/path_to_your_dropbox_image1.png" class="atb-silniy-chel2" /> Количество товара: <b>{{filterLoots.length}}</b>
+                  </p>
+                  <p>
+                    <img src="./assets/pictures/containers/path_to_your_dropbox_image2.png" class="atb-silniy-chel3" /> Цена для открытия: <b>{{container.Price}}</b>
+                  </p>
+                </div>
+              </div>
+              <div class="containers_description">
+                <p> Вам могут выпасть так и товар, который Вы хотели, так и другой, который Вам совсем ни к чему! Всё зависит от Вашего везения. После открытия, машина будет доставлена в Ваш гараж, а если у Вас нет дома, то отвезена на ближайшую стоянку. </p>
+                <p>
+                  <a class="containers_btnBuy" @click="openContainer()">Открыть</a>
+                </p>
+              </div>
+            </div>
+            <div class="containers_main pageBuys" v-if="page == 1">
+              <h2>Возможные выигрыши</h2>
+              <div class="containers_items">
+                <div class="containers_item" v-for="(item, index) in filterLoots">
+                  <img :src="`http://cdnx.aquapro.fun/cloud/inventoryItems/vehicle/` + item + `.png`" alt="">
+                  <p>
+                    <b>{{item}}</b>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <footer>
+              <div class="containers_buttons-container">
+                <a :class="{btnActive: page == 0}" class="containers_button" @click="changePage(0)">Главная</a>
+                <a :class="{btnActive: page == 1}" class="containers_button" @click="changePage(1)">Товары</a>
+              </div>
+            </footer>
+          </div>
+        </transition>
+        <transition name="fade">
+          <div class="containers_fade" v-if="active"></div>
+        </transition>
+    </div>
+
+    <div id="fishingGameContent" style="display: none;" class="d-flex column center jobsGame-outer-bottom">
+        <div id="fishingBlock">
+            <div id="fishingFishImage"></div>
+            <div id="fishingProgressBlock">
+                <div id="fishingProgressValue"></div>
+            </div>
+            <div id="fishingEndImage"></div>
+            <div id="fishingMouseBlock"></div>
+        </div>
+    </div>
+
+    <svg>
+        <defs>
+            <linearGradient id="ykTabGradActive" gradientTransform="rotate(90)">
+                <stop offset="0%" stop-color="#02ceff"/>
+                <stop offset="100%" stop-color="#02ceff"/>
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <div id="fishShop" v-cloak>
+        <div v-if="Opened" class="content-block center">
+            <div class="yk-block" style="background: radial-gradient(122.31% 217.44% at 1.56% 94.83%, #293342 0%, #121720 100%); width: 800px;">
+                <div class="yk-tab-block-h">
+                    <button v-for="category in categories" @click="selectCategory(category)" class="yk-tab-button" :class="{'active': selectedCategoryId === category}">
+                        <svg v-if="category == 'fishingCategoryRod'" class="yk-tab-button-ico" width="24" height="24" viewBox="0 0 24 24" >
+                            <path d="M17.6716 16.9688C15.5995 16.9688 13.8625 18.4759 13.0007 19.3882C12.3448 18.7067 11.5089 18.219 10.5775 17.9862L10.3422 17.9273C10.1322 17.8748 9.9096 17.922 9.73893 18.0552C9.56826 18.1885 9.46851 18.3929 9.46851 18.6094V22.3594C9.46851 22.5759 9.56826 22.7803 9.73893 22.9136C9.8638 23.0111 10.0164 23.0625 10.1716 23.0625C10.2285 23.0625 10.2858 23.0556 10.3422 23.0415L10.5775 22.9827C11.5089 22.7499 12.3448 22.2621 13.0007 21.5807C13.8625 22.4929 15.5995 24 17.6716 24C20.5797 24 22.8283 21.0313 22.9227 20.9049C23.1088 20.6555 23.1088 20.3134 22.9227 20.0639C22.8283 19.9375 20.5797 16.9688 17.6716 16.9688ZM10.8748 21.3949V19.5739C11.3421 19.7876 11.7592 20.0973 12.0997 20.4844C11.7592 20.8715 11.3421 21.1811 10.8748 21.3949ZM13.901 20.481C14.6535 19.6512 16.1381 18.375 17.6716 18.375C18.0781 18.375 18.4746 18.4608 18.851 18.6005C18.5406 19.1764 18.3748 19.8227 18.3748 20.4844C18.3748 21.1444 18.5398 21.7889 18.8486 22.3636C18.4676 22.5065 18.0714 22.5938 17.6716 22.5938C16.0312 22.5938 14.5535 21.1994 13.901 20.481ZM20.085 21.6934C19.8869 21.323 19.781 20.9085 19.781 20.4844C19.781 20.0591 19.8875 19.6433 20.0866 19.2722C20.6695 19.6864 21.1429 20.1582 21.4423 20.4878C21.1118 20.8522 20.64 21.3027 20.085 21.6934Z" />
+                            <path d="M23.4533 12.9331C22.869 12.2441 22.5472 11.2611 22.5472 10.1651V0.703148H22.5459C22.5459 0.523195 22.4773 0.343242 22.34 0.205945C22.0654 -0.0686484 21.6202 -0.0686484 21.3456 0.205945L10.0517 11.4999C9.07518 10.8979 7.83069 10.8979 6.85419 11.4999L5.63554 10.2812C5.36094 10.0066 4.91577 10.0066 4.64118 10.2812L2.65246 12.2699C2.37786 12.5445 2.37786 12.9897 2.65246 13.2643C2.92705 13.5389 3.37222 13.5389 3.64682 13.2643L5.13838 11.7727L5.85983 12.4942C5.54783 13.0003 5.3975 13.5782 5.40894 14.1538L0.663691 18.8991C-0.158731 19.7215 -0.158731 21.0597 0.663691 21.8822C1.48611 22.7046 2.82435 22.7046 3.64682 21.8822L8.39202 17.137C9.19241 17.1528 9.99791 16.8569 10.6074 16.2474C11.2484 15.6064 11.5429 14.7484 11.4921 13.9076C12.5821 14.0972 13.7449 13.7729 14.5849 12.9328C15.3972 12.1205 15.728 11.0063 15.5775 9.94798C16.6358 10.0984 17.75 9.76765 18.5623 8.95535C19.7629 7.75484 19.9118 5.89498 19.0095 4.53073L21.1409 2.39932V10.165C21.1409 11.5938 21.5812 12.8998 22.3807 13.8426C22.5185 14.005 22.5733 14.2136 22.5353 14.4302C22.4871 14.7052 22.2523 14.9399 21.9773 14.9882C21.7622 15.0259 21.5544 14.9718 21.3924 14.8358C21.2325 14.7016 21.1409 14.5052 21.1409 14.2969C21.1409 13.9085 20.8261 13.5937 20.4378 13.5937C20.0495 13.5937 19.7346 13.9085 19.7346 14.2969C19.7346 14.9217 20.0092 15.5106 20.4881 15.9127C20.8709 16.2341 21.3514 16.4059 21.8468 16.4059C21.9709 16.4059 22.0959 16.3952 22.2205 16.3733C23.0719 16.2238 23.771 15.5247 23.9204 14.6733C24.0304 14.047 23.8601 13.4127 23.4533 12.9331ZM2.65246 20.8879C2.37829 21.162 1.93222 21.162 1.6581 20.8879C1.38397 20.6137 1.38397 20.1676 1.6581 19.8935L5.85983 15.6918C5.98166 15.8894 6.12735 16.0764 6.29849 16.2475C6.46963 16.4186 6.65661 16.5643 6.85424 16.6862L2.65246 20.8879ZM9.61302 15.2531C8.97336 15.8927 7.9325 15.8927 7.29285 15.2531C6.83104 14.7912 6.70279 14.1203 6.90782 13.5422L7.95576 14.5901C8.23035 14.8647 8.67552 14.8647 8.95011 14.5901C9.22471 14.3156 9.22471 13.8704 8.95011 13.5958L7.90218 12.5479C8.48029 12.3428 9.15121 12.471 9.61302 12.9329C10.2527 13.5725 10.2527 14.6134 9.61302 15.2531ZM13.5905 11.9385C12.9424 12.5867 11.974 12.7236 11.1901 12.3502L14.0022 9.5381C14.3756 10.322 14.2386 11.2904 13.5905 11.9385ZM17.568 7.96104C16.9198 8.60918 15.9515 8.74615 15.1676 8.3727L17.9797 5.56062C18.3531 6.34455 18.2161 7.3129 17.568 7.96104Z" />
+                        </svg>  
+                        <svg v-if="category == 'fishingCategoryBait'" class="yk-tab-button-ico" width="24" height="24" viewBox="0 0 24 24" >
+                            <path d="M21 14.077H19.1538V11.077C19.1538 7.13228 15.9447 3.92313 12 3.92313C8.05533 3.92313 4.84617 7.13228 4.84617 11.077V14.077H3C1.34578 14.077 0 15.4227 0 17.077C0 18.7312 1.34578 20.077 3 20.077H6.46153C8.8792 20.077 10.8462 18.11 10.8462 15.6924V11.077C10.8462 10.4407 11.3638 9.92313 12 9.92313C12.6362 9.92313 13.1538 10.4407 13.1538 11.077V15.6924C13.1538 18.11 15.1207 20.077 17.5385 20.077H21C22.6542 20.077 24 18.7312 24 17.077C24 15.4227 22.6542 14.077 21 14.077ZM21 18.6923H17.5385C15.8842 18.6923 14.5385 17.3465 14.5385 15.6923V11.0769C14.5385 9.67722 13.3997 8.53844 12 8.53844C10.6003 8.53844 9.46153 9.67717 9.46153 11.0769V15.6923C9.46153 17.3465 8.11575 18.6923 6.46153 18.6923H3C2.10928 18.6923 1.38459 17.9677 1.38459 17.0769C1.38459 16.1862 2.10923 15.4615 3 15.4615H3.46153V16.6153C3.46153 16.9977 3.77152 17.3076 4.15383 17.3076C4.53619 17.3076 4.84613 16.9976 4.84613 16.6153V15.4615H5.07689C5.71312 15.4615 6.23072 14.9439 6.23072 14.3077V12.6923H7.38455C7.76691 12.6923 8.07684 12.3823 8.07684 12C8.07684 11.6176 7.76686 11.3077 7.38455 11.3077H6.23072V11.0769C6.23072 9.97267 6.54281 8.94002 7.08305 8.06214L7.59417 8.57327C7.72936 8.70845 7.90655 8.77605 8.08369 8.77605C8.26083 8.77605 8.43806 8.70845 8.5732 8.57327C8.84358 8.30294 8.84358 7.86456 8.5732 7.59419L7.95075 6.97174C8.83819 6.0963 10.007 5.50567 11.3077 5.34939V6.46155C11.3077 6.84391 11.6176 7.15385 12 7.15385C12.3823 7.15385 12.6923 6.84386 12.6923 6.46155V5.34939C13.9929 5.50567 15.1617 6.0963 16.0492 6.97174L15.4267 7.59419C15.1563 7.86452 15.1563 8.30289 15.4267 8.57327C15.5618 8.70845 15.739 8.77605 15.9162 8.77605C16.0933 8.77605 16.2705 8.70845 16.4057 8.57327L16.9168 8.06214C17.4571 8.94002 17.7692 9.97267 17.7692 11.0769V11.3077H16.6154C16.233 11.3077 15.9231 11.6177 15.9231 12C15.9231 12.3823 16.2331 12.6923 16.6154 12.6923H17.7692V14.3077C17.7692 14.9439 18.2868 15.4615 18.9231 15.4615H21C21.8907 15.4615 22.6154 16.1861 22.6154 17.0769C22.6154 17.9677 21.8907 18.6923 21 18.6923Z" />
+                            <path d="M21.4573 17.4706C21.4554 17.448 21.4517 17.4254 21.4471 17.4032C21.4429 17.381 21.4374 17.3589 21.4309 17.3376C21.424 17.3159 21.4166 17.2943 21.4078 17.2734C21.3991 17.2527 21.3894 17.2324 21.3787 17.2125C21.3682 17.1923 21.3566 17.1729 21.3441 17.1539C21.3317 17.1354 21.3183 17.117 21.304 17.0994C21.2897 17.0819 21.274 17.0649 21.2583 17.0486C21.2421 17.0329 21.225 17.0172 21.2075 17.0029C21.19 16.9886 21.1715 16.9752 21.153 16.9628C21.1341 16.9503 21.1147 16.9388 21.0944 16.9282C21.0746 16.9176 21.0542 16.9079 21.0335 16.8991C21.0127 16.8904 20.991 16.8829 20.9697 16.876C20.948 16.8696 20.926 16.864 20.9038 16.8594C20.8816 16.8553 20.859 16.8516 20.8363 16.8492C20.7916 16.8446 20.7454 16.8446 20.7002 16.8492C20.678 16.8516 20.6554 16.8553 20.6332 16.8594C20.6111 16.864 20.5889 16.8696 20.5672 16.876C20.546 16.883 20.5243 16.8904 20.5035 16.8991C20.4828 16.9079 20.462 16.9176 20.4421 16.9282C20.4223 16.9388 20.4029 16.9503 20.384 16.9628C20.365 16.9753 20.347 16.9886 20.3295 17.0029C20.3119 17.0173 20.2949 17.0329 20.2787 17.0486C20.263 17.0649 20.2473 17.0819 20.233 17.0994C20.2187 17.117 20.2053 17.1354 20.1928 17.1539C20.1803 17.1729 20.1688 17.1922 20.1583 17.2125C20.1477 17.2324 20.138 17.2527 20.1291 17.2734C20.1204 17.2942 20.113 17.3159 20.1061 17.3376C20.0996 17.3589 20.0941 17.381 20.0895 17.4032C20.0853 17.4253 20.0817 17.448 20.0793 17.4706C20.0771 17.4932 20.0762 17.5158 20.0762 17.5384C20.0762 17.561 20.0771 17.5841 20.0794 17.6067C20.0817 17.6289 20.0854 17.6515 20.0896 17.6736C20.0942 17.6958 20.0998 17.7179 20.1061 17.7396C20.1131 17.7609 20.1205 17.7826 20.1292 17.8034C20.138 17.8241 20.1477 17.8444 20.1583 17.8643C20.1688 17.8846 20.1804 17.904 20.1929 17.9229C20.2054 17.9413 20.2187 17.9598 20.233 17.9774C20.2474 17.9949 20.263 18.012 20.2787 18.0281C20.2949 18.0439 20.312 18.0596 20.3295 18.0738C20.3471 18.0882 20.3655 18.1016 20.384 18.114C20.4029 18.1265 20.4223 18.1381 20.4426 18.1486C20.4625 18.1592 20.4828 18.1689 20.5035 18.1777C20.5243 18.1864 20.546 18.1939 20.5672 18.2007C20.5889 18.2073 20.6111 18.2127 20.6332 18.2173C20.6554 18.2215 20.678 18.2252 20.7002 18.2275C20.7228 18.2298 20.7459 18.2307 20.7685 18.2307C20.7911 18.2307 20.8137 18.2298 20.8363 18.2275C20.8589 18.2253 20.8815 18.2215 20.9037 18.2173C20.9259 18.2127 20.948 18.2072 20.9697 18.2007C20.9909 18.1938 21.0127 18.1864 21.0335 18.1777C21.0542 18.169 21.0745 18.1593 21.0943 18.1486C21.1146 18.1381 21.134 18.1265 21.153 18.114C21.1714 18.1015 21.1899 18.0882 21.2075 18.0738C21.225 18.0595 21.242 18.0439 21.2582 18.0281C21.274 18.012 21.2897 17.9949 21.3039 17.9774C21.3183 17.9598 21.3317 17.9414 21.3441 17.9229C21.3566 17.904 21.3681 17.8846 21.3787 17.8643C21.3893 17.8444 21.399 17.8241 21.4077 17.8034C21.4165 17.7826 21.424 17.7609 21.4308 17.7396C21.4373 17.7179 21.4428 17.6958 21.447 17.6736C21.4517 17.6515 21.4553 17.6289 21.4572 17.6067C21.4595 17.5841 21.4609 17.561 21.4609 17.5384C21.461 17.5158 21.4597 17.4932 21.4573 17.4706Z" />
+                        </svg>      
+                        <svg v-if="category == 'fishingCategoryFish'" class="yk-tab-button-ico" width="24" height="24" viewBox="0 0 24 24" >
+                            <path d="M21 14.077H19.1538V11.077C19.1538 7.13228 15.9447 3.92313 12 3.92313C8.05533 3.92313 4.84617 7.13228 4.84617 11.077V14.077H3C1.34578 14.077 0 15.4227 0 17.077C0 18.7312 1.34578 20.077 3 20.077H6.46153C8.8792 20.077 10.8462 18.11 10.8462 15.6924V11.077C10.8462 10.4407 11.3638 9.92313 12 9.92313C12.6362 9.92313 13.1538 10.4407 13.1538 11.077V15.6924C13.1538 18.11 15.1207 20.077 17.5385 20.077H21C22.6542 20.077 24 18.7312 24 17.077C24 15.4227 22.6542 14.077 21 14.077ZM21 18.6923H17.5385C15.8842 18.6923 14.5385 17.3465 14.5385 15.6923V11.0769C14.5385 9.67722 13.3997 8.53844 12 8.53844C10.6003 8.53844 9.46153 9.67717 9.46153 11.0769V15.6923C9.46153 17.3465 8.11575 18.6923 6.46153 18.6923H3C2.10928 18.6923 1.38459 17.9677 1.38459 17.0769C1.38459 16.1862 2.10923 15.4615 3 15.4615H3.46153V16.6153C3.46153 16.9977 3.77152 17.3076 4.15383 17.3076C4.53619 17.3076 4.84613 16.9976 4.84613 16.6153V15.4615H5.07689C5.71312 15.4615 6.23072 14.9439 6.23072 14.3077V12.6923H7.38455C7.76691 12.6923 8.07684 12.3823 8.07684 12C8.07684 11.6176 7.76686 11.3077 7.38455 11.3077H6.23072V11.0769C6.23072 9.97267 6.54281 8.94002 7.08305 8.06214L7.59417 8.57327C7.72936 8.70845 7.90655 8.77605 8.08369 8.77605C8.26083 8.77605 8.43806 8.70845 8.5732 8.57327C8.84358 8.30294 8.84358 7.86456 8.5732 7.59419L7.95075 6.97174C8.83819 6.0963 10.007 5.50567 11.3077 5.34939V6.46155C11.3077 6.84391 11.6176 7.15385 12 7.15385C12.3823 7.15385 12.6923 6.84386 12.6923 6.46155V5.34939C13.9929 5.50567 15.1617 6.0963 16.0492 6.97174L15.4267 7.59419C15.1563 7.86452 15.1563 8.30289 15.4267 8.57327C15.5618 8.70845 15.739 8.77605 15.9162 8.77605C16.0933 8.77605 16.2705 8.70845 16.4057 8.57327L16.9168 8.06214C17.4571 8.94002 17.7692 9.97267 17.7692 11.0769V11.3077H16.6154C16.233 11.3077 15.9231 11.6177 15.9231 12C15.9231 12.3823 16.2331 12.6923 16.6154 12.6923H17.7692V14.3077C17.7692 14.9439 18.2868 15.4615 18.9231 15.4615H21C21.8907 15.4615 22.6154 16.1861 22.6154 17.0769C22.6154 17.9677 21.8907 18.6923 21 18.6923Z" />
+                            <path d="M21.4573 17.4706C21.4554 17.448 21.4517 17.4254 21.4471 17.4032C21.4429 17.381 21.4374 17.3589 21.4309 17.3376C21.424 17.3159 21.4166 17.2943 21.4078 17.2734C21.3991 17.2527 21.3894 17.2324 21.3787 17.2125C21.3682 17.1923 21.3566 17.1729 21.3441 17.1539C21.3317 17.1354 21.3183 17.117 21.304 17.0994C21.2897 17.0819 21.274 17.0649 21.2583 17.0486C21.2421 17.0329 21.225 17.0172 21.2075 17.0029C21.19 16.9886 21.1715 16.9752 21.153 16.9628C21.1341 16.9503 21.1147 16.9388 21.0944 16.9282C21.0746 16.9176 21.0542 16.9079 21.0335 16.8991C21.0127 16.8904 20.991 16.8829 20.9697 16.876C20.948 16.8696 20.926 16.864 20.9038 16.8594C20.8816 16.8553 20.859 16.8516 20.8363 16.8492C20.7916 16.8446 20.7454 16.8446 20.7002 16.8492C20.678 16.8516 20.6554 16.8553 20.6332 16.8594C20.6111 16.864 20.5889 16.8696 20.5672 16.876C20.546 16.883 20.5243 16.8904 20.5035 16.8991C20.4828 16.9079 20.462 16.9176 20.4421 16.9282C20.4223 16.9388 20.4029 16.9503 20.384 16.9628C20.365 16.9753 20.347 16.9886 20.3295 17.0029C20.3119 17.0173 20.2949 17.0329 20.2787 17.0486C20.263 17.0649 20.2473 17.0819 20.233 17.0994C20.2187 17.117 20.2053 17.1354 20.1928 17.1539C20.1803 17.1729 20.1688 17.1922 20.1583 17.2125C20.1477 17.2324 20.138 17.2527 20.1291 17.2734C20.1204 17.2942 20.113 17.3159 20.1061 17.3376C20.0996 17.3589 20.0941 17.381 20.0895 17.4032C20.0853 17.4253 20.0817 17.448 20.0793 17.4706C20.0771 17.4932 20.0762 17.5158 20.0762 17.5384C20.0762 17.561 20.0771 17.5841 20.0794 17.6067C20.0817 17.6289 20.0854 17.6515 20.0896 17.6736C20.0942 17.6958 20.0998 17.7179 20.1061 17.7396C20.1131 17.7609 20.1205 17.7826 20.1292 17.8034C20.138 17.8241 20.1477 17.8444 20.1583 17.8643C20.1688 17.8846 20.1804 17.904 20.1929 17.9229C20.2054 17.9413 20.2187 17.9598 20.233 17.9774C20.2474 17.9949 20.263 18.012 20.2787 18.0281C20.2949 18.0439 20.312 18.0596 20.3295 18.0738C20.3471 18.0882 20.3655 18.1016 20.384 18.114C20.4029 18.1265 20.4223 18.1381 20.4426 18.1486C20.4625 18.1592 20.4828 18.1689 20.5035 18.1777C20.5243 18.1864 20.546 18.1939 20.5672 18.2007C20.5889 18.2073 20.6111 18.2127 20.6332 18.2173C20.6554 18.2215 20.678 18.2252 20.7002 18.2275C20.7228 18.2298 20.7459 18.2307 20.7685 18.2307C20.7911 18.2307 20.8137 18.2298 20.8363 18.2275C20.8589 18.2253 20.8815 18.2215 20.9037 18.2173C20.9259 18.2127 20.948 18.2072 20.9697 18.2007C20.9909 18.1938 21.0127 18.1864 21.0335 18.1777C21.0542 18.169 21.0745 18.1593 21.0943 18.1486C21.1146 18.1381 21.134 18.1265 21.153 18.114C21.1714 18.1015 21.1899 18.0882 21.2075 18.0738C21.225 18.0595 21.242 18.0439 21.2582 18.0281C21.274 18.012 21.2897 17.9949 21.3039 17.9774C21.3183 17.9598 21.3317 17.9414 21.3441 17.9229C21.3566 17.904 21.3681 17.8846 21.3787 17.8643C21.3893 17.8444 21.399 17.8241 21.4077 17.8034C21.4165 17.7826 21.424 17.7609 21.4308 17.7396C21.4373 17.7179 21.4428 17.6958 21.447 17.6736C21.4517 17.6515 21.4553 17.6289 21.4572 17.6067C21.4595 17.5841 21.4609 17.561 21.4609 17.5384C21.461 17.5158 21.4597 17.4932 21.4573 17.4706Z" />
+                        </svg>                                                                                         
+                        <span v-if="category == 'fishingCategoryRod'" class="yk-tab-button-text">УДОЧКИ</span>
+                        <span v-if="category == 'fishingCategoryBait'" class="yk-tab-button-text">НАЖИВКА</span>
+                        <span v-if="category == 'fishingCategoryFish'" class="yk-tab-button-text">ПРОДАЖА РЫБЫ</span>
+                    </button>
+                    <svg @click="TryClose()" class="ml-auto" width="14" height="14" viewBox="0 0 14 14">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.41425 7.00025L13.7072 1.70725C14.0982 1.31625 14.0982 0.68425 13.7072 0.29325C13.3162 -0.09775 12.6842 -0.09775 12.2933 0.29325L7.00025 5.58625L1.70725 0.29325C1.31625 -0.09775 0.68425 -0.09775 0.29325 0.29325C-0.09775 0.68425 -0.09775 1.31625 0.29325 1.70725L5.58625 7.00025L0.29325 12.2933C-0.09775 12.6842 -0.09775 13.3162 0.29325 13.7072C0.48825 13.9022 0.74425 14.0002 1.00025 14.0002C1.25625 14.0002 1.51225 13.9022 1.70725 13.7072L7.00025 8.41425L12.2933 13.7072C12.4882 13.9022 12.7443 14.0002 13.0002 14.0002C13.2562 14.0002 13.5122 13.9022 13.7072 13.7072C14.0982 13.3162 14.0982 12.6842 13.7072 12.2933L8.41425 7.00025Z" fill="#4D5E77"/>
+                    </svg>                        
+                </div>
+            </div>
+
+            <div class="yk-block d-flex flex-1 mt-20" style="height: 520px; width: 800px; position: relative;">
+                <div class="yk-content d-flex flex-1" style="padding: 10px 10px 10px 10px;">
+                    <div class="yk-scroll text-center flex-1" style="flex-shrink: 0;">
+                        <div 
+                            v-for="(p, index) in products[selectedCategoryId]"
+                            style="display: inline-block; width: 166px; height: 229px; border-radius: 4px; position: relative; margin: 6px 12px;"   
+                            :style="{'background': index !== selectedProductIndex ? '#233045' : '#30405A'}"
+                        >
+                            <img :src="'./assets/pictures/items/' + p.ItemId + '.png'" style="max-width: 94px; max-height: 94px; position: absolute; top: 30px; left: 50%; transform: translateX(-50%); pointer-events: none;">
+                            <div style="position: absolute; top: 130px; left: 50%; transform: translateX(-50%); width: 95%; text-align: center;" class="yk-text w-7 s-14">{{ p.Name }}</div>
+                            <div style="position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); text-align: center; width: 90%; display: flex;">
+                                <button @click="OnAction(index, p.Value)" class="yk-btn s-16 p-5 orange flex-1" style="height: 30px; box-shadow: none;">{{ p.Price }}{{ p.IsDonate ? 'RB' : '$' }}</button>
+                                <div class="yk-input-block ml-5" style="display: inline-flex; width: 60px; padding: 0px;">
+                                    <input class="yk-input center" v-model.number="p.Value">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+	<section v-cloak v-if="opened" id="creator">
+        <transition name="fade">
+            <div v-if="modal.opened" class="creator_modal">
+                <transition name="bounce">
+                    <div :key="modal.type" class="creator_modal-block" :class="modal.type">
+                        <div v-if="modal.type == 'finish'">
+                            <div class="creator_modal-header">
+                                {{ getPhrase('cef.customization.modals.finish.title') }}
+                            </div>
+                            <div class="creator_modal-textFirst">
+                                {{ getPhrase('cef.customization.modals.finish.text.0') }}
+                            </div>
+                            <div class="creator_modal-textSecond">
+                                {{ getPhrase('cef.customization.modals.finish.text.1') }}
+                            </div>
+
+                            <div class="creator_modal-selection">
+                                <div @click="modal.finish.selectionOpened = !modal.finish.selectionOpened" class="creator_modal-selection__block current">
+                                    <img :src="optionsConfig.generator.icons[modal.finish.country]" alt="">
+                                    <span>{{ getPhrase(optionsConfig.generator.values.find(x => x.value == modal.finish.country).label) }}</span>
+                                    <div class="creator_modal-selection__block-icon" v-html="config.svg['arrow-switch']"></div>
+                                </div>
+
+                                <transition name="fade">
+                                    <div v-if="modal.finish.selectionOpened" class="creator_modal-selection__options">
+                                        <div @click="modal.finish.country = item.value; modal.finish.selectionOpened = false" v-for="(item, index) in optionsConfig.generator.values" class="creator_modal-selection__block">
+                                            <img :src="optionsConfig.generator.icons[item.value]" alt="">
+                                            <span>{{ getPhrase(item.label) }}</span>
+                                        </div>
+                                    </div>
+                                </transition>
+                            </div>
+
+                            <div @click="openModal('rules')" class="creator_modal-button">
+                                {{ getPhrase('cef.customization.modals.finish.buttons.nicknameRules') }}
+                            </div>
+
+                            <div class="creator_modal-inputs">
+                                <div class="creator_modal-inputs_input">
+                                    <input v-model="modal.finish.name" type="text" placeholder="Имя">
+                                    <span @click="onClick_randomName()" v-html="config.svg['randomize']"></span>
+                                </div>
+                                <div class="creator_modal-inputs_input">
+                                    <input v-model="modal.finish.surname" type="text" placeholder="Фамилия">
+                                    <span @click="onClick_randomSurname()" v-html="config.svg['randomize']"></span>
+                                </div>
+                            </div>
+
+                            <div class="creator_modal-buttons">
+                                <button @click="startGame()">{{ getPhrase('cef.customization.modals.finish.buttons.startGame') }}</button>
+                                <button @click="modal.opened = false">{{ getPhrase('cef.customization.modals.finish.buttons.goBack') }}</button>
+                            </div>
+                        </div>
+                        <div v-if="modal.type == 'rules'">
+                            <div @click="openModal('finish')" class="creator_modal-rules__close">
+                                <span v-html="config.svg['close']"></span>
+                            </div>
+                            <div class="creator_modal-rules__title">{{ getPhrase('cef.customization.modals.nameRules.title') }}</div>
+                            <div class="creator_modal-rules__subtitle">{{ getPhrase('cef.customization.modals.nameRules.subtitle') }}</div>
+                            <ul class="creator_modal-rules__items">
+                                <li>{{ getPhrase('cef.customization.modals.nameRules.texts.0') }}</li>
+                            </ul>
+                            <div class="creator_modal-rules__notice">{{ getPhrase('cef.customization.modals.nameRules.texts.1') }}</div>
+                            <div class="creator_modal-rules__notice opacity">{{ getPhrase('cef.customization.modals.nameRules.texts.2') }}</div>
+                            <ul class="creator_modal-rules__items">
+                                <li>{{ getPhrase('cef.customization.modals.nameRules.texts.3') }}</li>
+                                <li>{{ getPhrase('cef.customization.modals.nameRules.texts.4') }}</li>
+                            </ul>
+                            <div class="creator_modal-rules__notice">{{ getPhrase('cef.customization.modals.nameRules.texts.5') }}</div>
+                            <ul class="creator_modal-rules__items">
+                                <li>{{ getPhrase('cef.customization.modals.nameRules.texts.6') }}</li>
+                                <li>{{ getPhrase('cef.customization.modals.nameRules.texts.7') }}</li>
+                            </ul>
+                            <div class="creator_modal-rules_warning">{{ getPhrase('cef.customization.modals.nameRules.texts.8') }}</div>
+                        </div>
+                    </div>
+                </transition>
+            </div>
+        </transition>
+        <transition name="fade">
+            <div v-if="opened && !modal.opened" class="creator">
+                <div class="creator_steps">
+                    <div v-if="item != 'second'" v-for="(item, index) in Object.keys(optionsConfig.fields)" :class="{ current: currentStep == item }" @click="setStep(item)" class="creator_steps-block">
+                        <span v-html="config.svg['steps.' + item]"></span>
+                        <div class="creator_steps-block__title">{{ getPhrase(`cef.customization.steps.${item}`) }}</div>
+                    </div>
+                </div>
+
+                <div v-if="panelModal.opened" class="creator_panel pictures">
+                    <div class="creator_panel-header">
+                        {{ getPhrase('cef.customization.steps-title.' + currentStep) }}
+                    </div>
+
+                    <div class="creator_panel__line"></div>
+                    <div class="creator_panel-pre__pictures">
+                        <div class="creator_panel-pictures">
+                            <div class="creator_panel-pictures__item" @click="updateCharacer(panelModal.name, (['mother', 'father'].includes(panelModal.name) ? i - 1 : i))" :class="{ current: characterInfo[panelModal.name] == (['mother', 'father'].includes(panelModal.name) ? i - 1 : i) }" v-for="i in getOptionPictureElements(panelModal.name)" :style="{ 'background-image': `url('${getPicture(i)}')` }"></div>
+                        </div>
+                    </div>
+                    <div class="creator_panel__line"></div>
+
+                    <div class="creator_panel-buttons">
+                        <button @click="panelModal.opened = false" class="creator_panel-buttons__button">OK</button>
+                    </div>
+                </div>
+
+                <transition name="bounce">
+                    <div :key="currentStep" class="creator_panel">
+                        <div class="creator_panel-header">
+                            {{ getPhrase('cef.customization.steps-title.' + currentStep) }}
+                        </div>
+
+                        <div v-if="!['first', 'fourth', 'fifth'].includes(currentStep)" class="creator_panel__line"></div>
+                        
+                        <div v-if="currentStep == 'first'" class="creator_panel-parents">
+                            <div class="creator_panel-parents__background"></div>
+                            <div class="creator_panel-parents__parent mother" :style="{ 'background-image': `url('./src/creator/pictures/mother/parent_female_${characterInfo.mother}.png')` }"></div>
+                            <div class="creator_panel-parents__parent father" :style="{ 'background-image': `url('./src/creator/pictures/father/parent_male_${characterInfo.father}.png')` }"></div>
+                        </div>
+
+                        <div class="creator_panel-items" :class="currentStep">
+                            <creator-parameter-block v-for="(item, index) in values" @open:modal="openPanelModal" @update="updateCharacer" :data="item" :index="index" :phrases="getPhrase" :character="characterInfo"></creator-parameter-block>
+                        </div>
+
+                        <div v-if="!['first', 'fourth', 'fifth'].includes(currentStep)" class="creator_panel__line"></div>
+
+                        <div class="creator_panel-buttons">
+                            <button @click="goNext()" class="creator_panel-buttons__button">{{ getPhrase("cef.customization.buttons.goNext") }}</button>
+                            <button @click="goPrevious()" v-if="Object.keys(optionsConfig.fields).indexOf(currentStep) != 0" class="creator_panel-buttons__button">{{ getPhrase("cef.customization.buttons.goPrevious") }}</button>
+                        </div>
+                    </div>
+                </transition>
+
+                <div class="creator__buttons">
+                    <div @click="onClick_random()" class="creator__buttons-button">
+                        <div class="creator__buttons-button_title">{{ getPhrase('cef.customization.buttons.randomize') }}</div>
+                        <span v-html="config.svg['randomize']"></span>
+                    </div>
+                    <div @click="openModal('finish')" class="creator__buttons-button">
+                        <div class="creator__buttons-button_title">{{ getPhrase('cef.customization.buttons.submit') }}</div>
+                        <span v-html="config.svg['submit']"></span>
+                    </div>
+                    <div @click="onClick_cancel()" class="creator__buttons-button">
+                        <div class="creator__buttons-button_title">{{ getPhrase('cef.customization.buttons.cancel') }}</div>
+                        <span v-html="config.svg['cancel']"></span>
+                    </div>
+                </div>
+            </div>
+        </transition>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.3/howler.core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script>Vue.filter('formatThousands', (x) => { return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") })</script>
+
+	<script src="./json/index.js"></script>
+
+	<script src="./src/app.js"></script>
+	<script src="./src/rage.js"></script>
+	<script src="./src/soundManager.js"></script>
+
+	<script src="./src/narkogame.js"></script>
+    <script src="./src/carMarket.js"></script>
+
+    <script src="./src/christmasEvent/config.js"></script>
+    <script src="./src/christmasEvent/exChanger.js"></script>
+    <script src="./src/christmasEvent/gift.js"></script>
+
+    <script src="./src/containers.js"></script>
+
+    <script src="./src/fishingMinigame.js"></script>
+
+	<script src="./src/ipad.js"></script>
+
+    <script src="./src/fishShop.js"></script>
+
+    <script src="./src/userMenu/data/language.js"></script>
+	<script src="./src/userMenu/data/svg.js"></script>
+
+	<script src="./src/userMenu/components/Settings.js"></script>
+	<script src="./src/userMenu/components/MainPage.js"></script>
+	<script src="./src/userMenu/components/NavigatorCategory.js"></script>
+	<script src="./src/userMenu/components/Navigator.js"></script>
+	<script src="./src/userMenu/index.js"></script>
+
+	<script src="./src/narkogame.js"></script>
+
+	<script src="./src/lockPick/utils.js"></script>
+	<script src="./src/lockPick/cEvent.js"></script>
+	<script src="./src/lockPick/latch.js"></script>
+	<script src="./src/lockPick/keyhole.js"></script>
+	<script src="./src/lockPick/lockpick.js"></script>
+	<script src="./src/lockPick/fpscontrol.js"></script>
+	<script src="./src/lockPick/index.js"></script>
+
+	<script src="./src/auth/index.js"></script>
+    <script src="./src/charactersSelector/index.js"></script>
+    <script src="./src/intro/index.js"></script>
+    <script src="./src/spawnSelector/index.js"></script>
+
+	<script src="./src/vueSlider/vue-slider.js"></script>
+    <script src="./src/creator/data/names.js"></script>
+    <script src="./src/creator/data/config.js"></script>
+    <script src="./src/creator/components/CreatorParameterBlock.js"></script>
+    <script src="./src/creator/index.js"></script>
+</body>
+</html>

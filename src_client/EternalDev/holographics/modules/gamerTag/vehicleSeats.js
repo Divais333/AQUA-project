@@ -1,0 +1,20 @@
+export const VEHICLE_SEATS_BONE = {
+    [-1]: "seat_dside_f",
+    0: "seat_pside_f",
+    1: "seat_dside_r",
+    2: "seat_pside_r",
+    3: "seat_dside_r1",
+    4: "seat_pside_r1",
+    5: "seat_dside_r2",
+    6: "seat_pside_r2",
+    7: "seat_dside_r3",
+    8: "seat_pside_r3",
+    9: "seat_dside_r4",
+    10: "seat_pside_r4",
+    11: "seat_dside_r5",
+    12: "seat_pside_r5",
+    13: "seat_dside_r6",
+    14: "seat_pside_r6",
+    15: "seat_dside_r7",
+    16: "seat_pside_r7"
+}

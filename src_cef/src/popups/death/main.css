@@ -1,0 +1,162 @@
+.gta5devdead {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left: 0vh;
+	top: 0vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: row;
+}
+
+.gta5devdead .menudead {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	z-index: 1;
+}
+
+.gta5devdead .menudead h1 {
+	color: rgb(255, 255, 255);
+	font-family: 'SF Pro Display';
+	font-style: italic;
+	font-weight: 800;
+	font-size: 4.1204vh;
+	line-height: 4.9074vh;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	letter-spacing: 0.06em;
+	width: 35.9259vh;
+}
+
+.gta5devdead .menudead svg {
+	width: 29.1667vh;
+	height: 0.8333vh;
+	margin-top: 1.5741vh;
+	margin-bottom: 3.0556vh;
+	position: relative;
+	right: 3vh;
+}
+
+.gta5devdead .menudead span {
+	width: 35.9259vh;
+	color: rgb(198, 198, 198);
+	font-family: SF Pro Display;
+	font-size: 1.6667vh;
+	font-weight: 400;
+	line-height: 2.1296vh;
+	letter-spacing: 0.0926vh;
+	text-align: left;
+	margin-bottom: 4.6296vh;
+}
+
+.gta5devdead .menudead .deadbutn {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: flex-start;
+	width: 35.9259vh;
+}
+
+.gta5devdead .menudead .deadbutn .butn {
+	width: 16.2963vh;
+	height: 4.2593vh;
+	box-sizing: border-box;
+	border: 0.0926vh solid rgb(62, 62, 62);
+	border-radius: 0.463vh;
+	background: rgb(28, 28, 28);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: rgb(255, 255, 255);
+	font-family: SF Pro Display;
+	font-size: 1.3889vh;
+	font-weight: 600;
+	line-height: 2.1296vh;
+	letter-spacing: 0.0556vh;
+	text-align: center;
+	margin-right: 0.9259vh;
+}
+
+.gta5devdead p,
+h1 {
+	margin: 0;
+}
+
+.gta5devdead .menudead .deadbutn .butn:hover {
+	background: rgb(210, 64, 55);
+	border: none;
+}
+
+.gta5devdead .bgdead {
+	display: flex;
+	width: 100%;
+	height: 44.213vh;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: url(http://gta5dev.online/gta5dev/dead/bg.png);
+	background-size: cover;
+	position: absolute;
+}
+
+.gta5devdead .killinfo {
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: flex-start;
+}
+
+.gta5devdead .killinfo h1 {
+	color: rgb(198, 198, 198);
+	font-family: SF Pro Display;
+	font-size: 1.6667vh;
+	font-weight: 400;
+	line-height: 2.1296vh;
+	letter-spacing: 0.0926vh;
+	text-align: left;
+	margin-bottom: 1vh;
+}
+
+.gta5devdead .killinfo span {
+	color: rgb(198, 198, 198);
+	font-family: SF Pro Display;
+	font-size: 1.6667vh;
+	font-weight: 400;
+	line-height: 2.1296vh;
+	letter-spacing: 0.0926vh;
+	text-align: left;
+	display: flex;
+	margin-bottom: 1vh;
+}
+
+.gta5devdead .killinfo p {
+	color: rgb(255, 255, 255);
+	font-family: SF Pro Display;
+	font-size: 1.6667vh;
+	font-weight: 400;
+	line-height: 2.1296vh;
+	letter-spacing: 0.0926vh;
+	text-align: left;
+}
+
+.gta5devdead .killinfo p span {
+	margin-left: 0.4vh;
+}
+
+.gta5devdead .killinfo span p {
+	margin-left: 0.4vh;
+}
+
+.gta5devdead .killline {
+	width: 0.2vh;
+	height: 12vh;
+	background: #ffffffa6;
+	z-index: 1;
+	margin-left: 5vh;
+	margin-right: 5vh;
+}

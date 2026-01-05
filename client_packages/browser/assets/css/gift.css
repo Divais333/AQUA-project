@@ -1,0 +1,47 @@
+.gift {
+    width: 60vh;
+    height: 60vh;
+    background: radial-gradient(150% 150% at 50% 150%, rgba(var(--color), .5), transparent);
+    background-color: rgba(var(--background));
+    border-radius: 1vh;
+    display: grid;
+    padding: 2vh;
+    transition: transform .2s, opacity .2s;
+}
+
+.gift_container_name {
+    text-align: center;
+    font-size: 3vh;
+    font-weight: bold;
+}
+
+.gift_container_picture {
+    position: relative;
+    width: 48vh;
+    height: 48vh;
+    margin: auto;
+}
+
+.gift_container_picture img {
+    width: 80%;
+    height: 80%;
+}
+
+.gift_container_name {
+    font-size: 2vh;
+}
+
+.gift_container_button {
+    margin: 0 auto;
+    width: 40vh;
+    height: 6vh; 
+    
+    border-radius: .5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5vh;
+    text-transform: uppercase;
+    font-weight: 600;
+    background: rgba(var(--color)) linear-gradient(0, rgba(var(--background), .2), transparent);
+}

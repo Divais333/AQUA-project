@@ -1,0 +1,97 @@
+.gift *,
+.exChanger * {
+    font-family: ''ProximaNova', sans-serif', sans-serif;
+    color: white;
+}
+
+:root {
+    --background: 0, 0, 0;
+    --color: 0, 255, 255;
+}
+
+.exChanger {
+    background: radial-gradient(100% 100% at 50% 125%, rgba(var(--color), .5), transparent);
+    background-color: rgba(var(--background));
+    padding: 1.5vh;
+    border-radius: .5vh;
+    width: 70vh;
+}
+
+.exChanger_header {
+    margin-bottom: 1vh;
+}
+
+.exChanger_header_name {
+    font-size: 2.5vh;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.exChanger_items {
+    display: flex;
+    flex-wrap: wrap;
+    max-height: 45vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.exChanger_items::-webkit-scrollbar {
+    display: none;
+}
+
+.exChanger_items_item {
+    position: relative;
+    width: 32.5vh;
+    height: 17vh;
+    background: rgba(255, 255, 255, .1);
+    border-radius: .5vh;  
+    margin-right: .5vh;
+    margin-bottom: .5vh;
+    padding: 1vh;
+    display: flex;
+}
+.exChanger_items_item_picture {
+    position: relative;
+    width: 15vh;
+    height: 15vh;
+    background: rgba(var(--background), .5) radial-gradient(150% 100% at 50% 125%, rgba(255, 255, 255, .05), transparent);
+    border-radius: .5vh;
+}
+.exChanger_items_item_picture img {
+    width: 60%;
+}
+.exChanger_items_item_data {
+    position: relative;
+    width: calc(32.5vh - 16vh);
+    height: 15vh;
+    margin-left: 1vh;
+    display: grid;
+}
+.exChanger_items_item_data_name {
+    font-size: 2vh;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.exChanger_items_item_data_text {
+    font-size: 1.5vh;
+    text-transform: uppercase;
+    font-weight: 600;
+    opacity: .75;
+}
+.exChanger_items_item_data_need {
+    font-size: 1.5vh;
+    opacity: .5;
+}
+.exChanger_items_item_data_button {
+    position: relative;
+    margin-top: auto;
+    margin-bottom: 0;
+    height: 4vh;
+    border-radius: .5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5vh;
+    text-transform: uppercase;
+    font-weight: 600;
+    background: rgba(var(--color)) linear-gradient(0, rgba(var(--background), .2), transparent);
+}

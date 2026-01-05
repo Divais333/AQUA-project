@@ -1,0 +1,62 @@
+@font-face {
+	font-family: 'documents-icon';
+	src:
+		url('./font/documents-icon.ttf?25338055') format('ttf'),
+		url('./font/documents-icon.woff?25338055') format('woff');
+	font-weight: normal;
+	font-style: normal;
+}
+[class^='documents__icons-']:before,
+[class*='documents__icons-']:before {
+	font-family: 'documents-icon';
+	font-style: normal;
+	font-weight: normal;
+	speak: never;
+	display: inline-block;
+	text-decoration: inherit;
+	width: 1em;
+	margin-right: 0.2em;
+	text-align: center;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1em;
+	margin-left: 0.2em;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.documents__icons-car:before {
+	content: '\e800';
+}
+
+.documents__icons-gun:before {
+	content: '\e801';
+}
+
+.documents__icons-health:before {
+	content: '\e802';
+}
+
+.documents__icons-helipad:before {
+	content: '\e803';
+}
+
+.documents__icons-medical:before {
+	content: '\e804';
+}
+
+.documents__icons-moto:before {
+	content: '\e809';
+}
+
+.documents__icons-plane:before {
+	content: '\e806';
+}
+
+.documents__icons-truck:before {
+	content: '\e807';
+}
+
+.documents__icons-boat:before {
+	content: '\e808';
+} /*# sourceMappingURL=documents.css.map */

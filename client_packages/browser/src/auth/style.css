@@ -1,0 +1,164 @@
+:root {
+    --main-auth-bgColor: 30, 30, 30;
+    --main-auth-color: 0, 158, 255;
+}
+
+body {
+    overflow: hidden;
+    user-select: none;
+}
+
+.auth_container * {
+    font-family: 'ProximaNova', sans-serif;
+}
+
+.auth_container {
+    background: rgba(var(--main-auth-bgColor));
+    border-radius: 1vh;
+
+    padding: 5vh;
+
+    width: 45vh;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2.5vh;
+}
+
+.auth_container-logo {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth_container-logo img {
+    width: 45%;
+}
+
+.auth_container-description {
+    text-align: center;
+    font-size: 1.65vh;
+
+    color: rgba(255, 255, 255, .4);
+}
+
+.auth_container-inputs {
+    display: flex;
+    flex-direction: column;
+
+    gap: .75vh;
+}
+
+.auth_container-input {
+    background: rgba(0, 0, 0, .3);
+    height: 5.5vh;
+
+    display: grid;
+    justify-content: center;
+
+    border-radius: .5vh;
+}
+
+.auth_container-input input {
+    width: 90%;
+    height: 100%;
+
+    background: none;
+    color: white;
+
+    font-size: 1.5vh;
+    font-weight: 400;
+
+    text-align: center;
+
+    outline: none;
+    border: none;
+}
+
+.auth_container-input input::placeholder {
+    color: rgba(255, 255, 255, .4);
+}
+
+.auth_container-buttons {
+    display: flex;
+    gap: .75vh;
+}
+
+.auth_container-buttons button {
+    background: rgba(255, 255, 255, .05);
+    color: rgba(255, 255, 255, .5);
+
+    width: 100%;
+    height: 5.5vh;
+
+    outline: none;
+    border: none;
+
+    font-size: 1.5vh;
+    border-radius: .75vh;
+
+    transition: background .2s, color .2s;
+}
+
+.auth_container-buttons button:hover {
+    background: rgba(var(--main-auth-color));
+    color: white;
+}
+
+.auth_container-help {
+    text-align: center;
+    font-size: 1.5vh;
+}
+
+.auth_container-help_text {
+    color: rgba(255, 255, 255, .4);
+}
+
+.auth_container-help_text a {
+    color: rgba(255, 255, 255);
+}
+
+.slide_from_top_vertical-enter-active {
+    animation: slide_from_top_vertical-Enter .5s forwards ease;
+}
+.slide_from_top_vertical-leave-active {
+    animation: slide_from_top_vertical-Leave .5s forwards ease;
+}
+
+@keyframes slide_from_top_vertical-Enter {
+    from {
+        transform: translate(-50%, 200%);
+        opacity: 0;
+    }
+}
+
+@keyframes slide_from_top_vertical-Leave {
+    to {
+        transform: translate(-50%, 300%);
+        opacity: 0;
+    }
+}
+
+.slide_from_bottom_vertical-enter-active {
+    animation: slide_from_bottom_vertical-Enter .5s forwards ease;
+}
+.slide_from_bottom_vertical-leave-active {
+    animation: slide_from_bottom_vertical-Leave .5s forwards ease;
+}
+
+@keyframes slide_from_bottom_vertical-Enter {
+    from {
+        transform: translate(-50%, -200%);
+        opacity: 0;
+    }
+}
+
+@keyframes slide_from_bottom_vertical-Leave {
+    to {
+        transform: translate(-50%, -300%);
+        opacity: 0;
+    }
+}

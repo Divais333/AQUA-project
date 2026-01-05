@@ -1,0 +1,73 @@
+.carMarket_container * {
+    font-family: 'Geometria', sans-serif;
+    color: white;
+    font-size: 1.65vh;
+}
+
+.carMarket_container {
+    background: radial-gradient(122.31% 217.44% at 1.56% 94.83%, #293342 0%, #121720 100%);
+    padding: 1.5vh;
+    border-radius: 1vh;
+    width: 45vh;
+}
+
+.carMarket_container header {
+    width: 100%;
+    height: fit-content;
+    padding: 2vh 0;
+    border-radius: .75vh;
+    text-align: center;
+    background: rgb(35, 48, 69);
+    font-size: 2vh;
+}
+
+.carMarket_container_headline {
+    font-weight: 600;
+    background: -webkit-linear-gradient(180deg, rgb(5, 195, 239) 0%, rgb(5, 195, 239) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.carMarket_container nav {
+    margin: 1vh 0;
+}
+
+.carMarket_container nav .carMarket_container_nav_text {
+    position: relative;
+    padding: 1vh 0;
+    border-bottom: .25vh solid rgba(255, 255, 255, .1);
+    color: rgba(255, 255, 255, .75);
+}
+.carMarket_container nav .carMarket_container_nav_text a {
+    float: right;
+    color: white;
+}
+.carMarket_container nav .carMarket_container_nav_text.big {
+    display: grid;
+    border: none;
+}
+.carMarket_container nav .carMarket_container_nav_text.big a {
+    font-size: 2.25vh;
+}
+
+.carMarket_container button {
+    position: relative;
+    width: 100%;
+    height: 6vh;
+    border: none; outline: none;
+    background: rgb(35, 48, 69);
+    border-radius: .75vh;
+    margin-top: 1vh;
+    transition: opacity .2s;
+}
+.carMarket_container button:nth-of-type(2) {
+    height: 4vh;
+    font-size: 1.35vh;
+    opacity: .5;
+}
+.carMarket_container button:hover {
+    opacity: 1;
+}
+.carMarket_container button:nth-of-type(1) {
+    background: linear-gradient(270deg, rgb(5, 195, 239) 0%, rgb(5, 195, 239) 100%);
+}

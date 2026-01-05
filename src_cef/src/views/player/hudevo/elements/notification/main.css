@@ -1,0 +1,186 @@
+.notilistpi {
+    position: absolute;
+    left: 2vh;
+    bottom: 26vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    z-index: 1000;
+    gap: 1.2vh;
+    transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1), bottom 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.notilistpi.in-vehicle {
+    left: 2vh;
+    bottom: 26vh;
+}
+
+.notilistpi .notpiblock {
+    min-width: 35vh;
+    max-width: 45vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1.5vh 2vh;
+    border-radius: 1.2vh;
+    background: linear-gradient(135deg, rgba(20, 25, 30, 0.95) 0%, rgba(15, 20, 25, 0.98) 100%);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0.8vh 2.5vh rgba(0, 0, 0, 0.4), 0 0 0 0.15vh rgba(255, 255, 255, 0.05);
+    border-left: 0.4vh solid;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: slideInRight 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-10vh);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.notilistpi .notpiblock:hover {
+    transform: translateX(0.5vh);
+    box-shadow: 0 1vh 3vh rgba(0, 0, 0, 0.5), 0 0 0 0.15vh rgba(255, 255, 255, 0.08);
+}
+
+.notilistpi .notpiblock .leftnotipi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 3.5vh;
+    min-height: 3.5vh;
+    border-radius: 0.8vh;
+    margin-right: 1.5vh;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.notilistpi .notpiblock .rightnotipi {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    color: #FFFFFF;
+    font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 1.4vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+}
+
+.notilistpi .notpiblock .leftnotipi svg {
+    width: 2.4vh;
+    height: 2.4vh;
+}
+
+.notilistpi .notpiblock .rightnotipi p {
+    margin: 0;
+    padding: 0;
+}
+
+.notilistpi .notpiblock.error {
+    border-left-color: #FF4757;
+    background: linear-gradient(135deg, rgba(255, 71, 87, 0.12) 0%, rgba(20, 25, 30, 0.95) 35%);
+}
+
+.notilistpi .notpiblock.error .leftnotipi {
+    background: rgba(255, 71, 87, 0.15);
+}
+
+.notilistpi .notpiblock.success {
+    border-left-color: #26DE81;
+    background: linear-gradient(135deg, rgba(38, 222, 129, 0.12) 0%, rgba(20, 25, 30, 0.95) 35%);
+}
+
+.notilistpi .notpiblock.success .leftnotipi {
+    background: rgba(38, 222, 129, 0.15);
+}
+
+.notilistpi .notpiblock.information {
+    border-left-color: #FFA502;
+    background: linear-gradient(135deg, rgba(255, 165, 2, 0.12) 0%, rgba(20, 25, 30, 0.95) 35%);
+}
+
+.notilistpi .notpiblock.information .leftnotipi {
+    background: rgba(255, 165, 2, 0.15);
+}
+
+.hud_hints {
+    position: absolute;
+    width: fit-content;
+    height: fit-content;
+    left: 30%;
+    bottom: -1%;
+    transform: translate(-50%, -50%);
+    background: rgba(4, 6, 10, 0.75);
+    border-radius: .75vh;
+    display: flex;
+    align-items: center;
+    padding: 1vh 2vh 1vh 1vh;
+}
+
+.hud_hints a {
+    position: relative;
+    width: 3vh;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(0, 87, 255);
+    border-radius: .7vh;
+    font-weight: 600;
+    color: #fff;
+    font-size: 1.75vh;
+}
+
+.hud_hints p {
+    color: white;
+    font-weight: 500;
+    font-size: 1.75vh;
+    margin-left: 1vh;
+}
+
+/* Notification Progressbar */
+.notification-progress-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 0.3vh;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    border-bottom-left-radius: 1.2vh;
+    border-bottom-right-radius: 1.2vh;
+}
+
+.notification-progress-fill {
+    height: 100%;
+    transition: width 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: width;
+    border-bottom-left-radius: 1.2vh;
+    border-bottom-right-radius: 1.2vh;
+}
+
+.notification-progress-fill.error {
+    background: linear-gradient(90deg, #FF4757 0%, #FF6B7A 100%);
+    box-shadow: 0 0 1vh rgba(255, 71, 87, 0.6);
+}
+
+.notification-progress-fill.success {
+    background: linear-gradient(90deg, #26DE81 0%, #4AE99A 100%);
+    box-shadow: 0 0 1vh rgba(38, 222, 129, 0.6);
+}
+
+.notification-progress-fill.information {
+    background: linear-gradient(90deg, #FFA502 0%, #FFB732 100%);
+    box-shadow: 0 0 1vh rgba(255, 165, 2, 0.6);
+}

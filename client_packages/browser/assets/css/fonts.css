@@ -1,0 +1,258 @@
+@font-face {
+    font-family: 'Geometria Bold';
+    src: url('../fonts/Geometria-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Geometria Medium';
+    src: url('../fonts/Geometria-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Geometria Regular';
+    src: url('../fonts/Geometria.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Geometria-Light';
+    src: url('../fonts/Geometria-Light.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Geometria-ExtraLight';
+    src: url('../fonts/Geometria-ExtraLight.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvetica Neue Bold';
+    src: url('../fonts/HelveticaNeueCyr-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvetica Neue Medium';
+    src: url('../fonts/HelveticaNeueCyr-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvetica Neue';
+    src: url('../fonts/HelveticaNeueCyr-Thin.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvetica';
+    src: url('../fonts/HelveticaNeueCyr-Thin.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat Regular';
+    src: url('../fonts/Montserrat-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gotham Pro Bold';
+    src: url('../fonts/GothamPro-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gotham Pro Light';
+    src: url('../fonts/GothamPro-Light.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Determination Mono';
+    src: url('../fonts/Determination-Mono.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:ProximaNova-Condensed;
+    src:url(../fonts/ProximaNovaCond-Regular.45e443b7.ttf);
+    font-weight:400;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova-Condensed;
+    src:url(../fonts/ProximaNovaCond-Light.e72c6a1c.ttf);
+    font-weight:100;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova-Condensed;
+    src:url(../fonts/ProximaNovaCond-LightIt.fee4e5d5.ttf);
+    font-weight:100;
+    font-style:italic
+}
+@font-face{
+    font-family:ProximaNova-Condensed;
+    src:url(../fonts/ProximaNovaCond-Semibold.c8b3d95a.ttf);
+    font-weight:500;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova-ExtraCondensed;
+    src:url(../fonts/ProximaNovaExCn-Regular.44d67cdb.ttf);
+    font-weight:400;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova-ExtraCondensed;
+    src:url(../fonts/ProximaNovaExCn-Light.91f04efd.ttf);
+    font-weight:100;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova-ExtraCondensed;
+    src:url(../fonts/ProximaNovaExCn-Semibold.0ed922a3.ttf);
+    font-weight:500;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova-ExtraCondensed;
+    src:url(../fonts/ProximaNovaExCn-Bold.00063272.ttf);
+    font-weight:900;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Regular.7ce6760d.ttf);
+    font-weight:400;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Regular-Italic.61fd1e83.ttf);
+    font-weight:400;
+    font-style:italic
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Semibold.df8c6264.ttf);
+    font-weight:500
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-SemiboldIt.76050cd0.ttf);
+    font-weight:500;
+    font-style:italic
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Light.0188899c.ttf);
+    font-weight:100
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-LightItalic.4082bf05.ttf);
+    font-weight:100;
+    font-style:italic
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Bold.926a08fb.ttf);
+    font-weight:900;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-BoldItalic.0e18c5b3.ttf);
+    font-weight:900;
+    font-style:italic
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Extrabld.51563919.ttf);
+    font-weight:700;
+    font-style:normal
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-ExtraBold-Italic.200afa63.ttf);
+    font-weight:700;
+    font-style:italic
+}
+@font-face{
+    font-family:ProximaNova;
+    src:url(../fonts/ProximaNova-Thin.4a396196.ttf);
+    font-weight:300;
+    font-style:normal
+}

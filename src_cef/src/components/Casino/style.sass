@@ -1,0 +1,14 @@
+@use "sass:math"
+
+$base: 1920
+
+@function pxToVw($px)
+  @return math.div($px, $base) * 100vw
+
+.Casino
+  width: 100vw
+  height: 100vh
+  display: flex
+  align-items: center
+  justify-content: center
+  user-select: none

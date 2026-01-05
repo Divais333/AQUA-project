@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLO</title>
+
+    <link rel="stylesheet" href="./assets/fonts/Gilroy/stylesheet.css">
+
+    <link rel="stylesheet" href="./src/main.css">
+    <link rel="stylesheet" href="./src/GAMERTAG/style.css">
+    <link rel="stylesheet" href="./src/VEHICLE_INTERACTION/style.css">
+    <link rel="stylesheet" href="./src/DROPPED_ITEM/style.css">
+</head>
+<body>
+    
+    <div v-cloak v-if="opened" class="gamertag">
+        <div class="microphone" :class="{ off: !microphone, on: microphone }">
+            <span v-html="icons[microphone ? 'mic-on' : 'mic-off']"></span>
+        </div>
+        <div class="name-block">
+            <div class="label">{{ name }} {{ id }}</div>
+        </div>
+        <div v-if="clan" class="clan-block">
+            <div class="label">{{ clan }}</div>
+        </div>
+    </div>
+
+    <div v-cloak v-if="opened" class="vehicleInteract">
+        <div class="vehicle-info">
+            <div class="vehicle-name">
+                {{ modelName }}
+            </div>
+
+            <div class="vehicle-stats">
+                <div class="vehicle-stats__block">
+                    <span class="icon" v-html="icons.fuel"></span>
+                    <div class="vehicle-stats__block-value">{{ vehicleData.fuel }} L.</div>
+                </div>
+                <div class="vehicle-stats__block">
+                    <span class="icon" v-html="icons.door"></span>
+                    <div class="vehicle-stats__block-value">{{ vehicleData.passengers }} места</div>
+                </div>
+                <div class="vehicle-stats__block">
+                    <span class="icon" v-html="icons.weight"></span>
+                    <div class="vehicle-stats__block-value">{{ weight }} кг.</div>
+                </div>
+                <div class="vehicle-stats__block">
+                    <span class="icon" v-html="icons.tabs"></span>
+                    <div class="vehicle-stats__block-value">0 кг.</div>
+                </div>
+                <div class="vehicle-stats__block">
+                    <span class="icon" v-html="icons.health"></span>
+                    <div class="vehicle-stats__block-value">{{ vehicleData.health }}%</div>
+                </div>
+            </div>
+
+            <div class="key-info">
+                <div class="key">
+                    {{ key }}
+                </div>
+
+                <div class="key-text">
+                    Нажмите, для взаимодействия
+                </div>
+            </div>
+        </div>
+
+        <div class="states">
+            <div class="state-block doors" :class="{ on: !vehicleData.lock, off: vehicleData.lock }">
+                <span class="icon" v-html="icons.lock"></span>
+            </div>
+            <div class="state-block engine" :class="{ on: vehicleData.engine, off: !vehicleData.engine }">
+                <span class="icon" v-html="icons.engine"></span>
+            </div>
+        </div>
+    </div>
+
+    <div v-cloak v-if="opened" class="droppedItem">
+        <div class="item-info">
+            <div class="item-name">
+                {{ itemData.Name }}
+            </div>
+
+            <div class="item-stats">
+                <div class="item-stats__block">
+                    <span class="icon" v-html="icons.weight"></span>
+                    <div class="item-stats__block-value">{{ itemData.Weight }} кг.</div>
+                </div>
+                <div class="item-stats__block">
+                    <span class="icon" v-html="icons.tabs"></span>
+                    <div class="item-stats__block-value">{{ itemData.Count }} шт.</div>
+                </div>
+            </div>
+
+            <div class="key-info">
+                <div class="key">
+                    {{ key }}
+                </div>
+
+                <div class="key-text">
+                    Нажмите, для взаимодействия
+                </div>
+            </div>
+        </div>
+
+        <div class="item-image">
+            <img :src="'https://cdn-ra3.ragemp.su/cloud/inventoryItems/items/' + itemData.ItemId + '.png'" alt="">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+
+    <script src="./src/api.js"></script>
+    <script src="./src/GAMERTAG/index.js"></script>
+
+    <script src="./src/VEHICLE_INTERACTION/configs/vehiclesConfig.js"></script>
+    <script src="./src/VEHICLE_INTERACTION/index.js"></script>
+
+    <script src="./src/DROPPED_ITEM/index.js"></script>
+</body>
+</html> 

@@ -1,0 +1,127 @@
+@import @views/assets/styles/fluid.sass
+
+.tracking-container
+    display: flex
+    flex-direction: column
+    @include fluid("padding", 20)
+    @include fluid("gap", 16)
+    font-family: 'Montserrat', sans-serif
+
+.tracking-header
+    display: flex
+    align-items: center
+    @include fluid("gap", 12)
+    @include fluid("margin-bottom", 8)
+
+    .tracking-icon
+        @include fluid("font-size", 32)
+
+    .tracking-title
+        @include fluid("font-size", 24)
+        font-weight: 600
+        color: white
+
+.tracking-content
+    display: flex
+    flex-direction: column
+    @include fluid("gap", 16)
+
+.tracking-description
+    @include fluid("font-size", 14)
+    color: rgba(255, 255, 255, 0.7)
+    @include fluid("line-height", 20)
+
+.tracking-input-group
+    display: flex
+    flex-direction: column
+    @include fluid("gap", 8)
+
+    .tracking-label
+        @include fluid("font-size", 14)
+        font-weight: 500
+        color: white
+
+    .tracking-input
+        @include fluid("padding-top", 12)
+        @include fluid("padding-bottom", 12)
+        @include fluid("padding-left", 16)
+        @include fluid("padding-right", 16)
+        @include fluid("font-size", 16)
+        background: rgba(0, 0, 0, 0.4)
+        border: 1px solid rgba(255, 255, 255, 0.2)
+        @include fluid("border-radius", 8)
+        color: white
+        font-family: 'Montserrat', sans-serif
+        transition: all 0.3s ease
+
+        &:focus
+            outline: none
+            border-color: rgba(255, 255, 255, 0.4)
+            background: rgba(0, 0, 0, 0.6)
+
+        &:disabled
+            opacity: 0.5
+            cursor: not-allowed
+
+        &::placeholder
+            color: rgba(255, 255, 255, 0.4)
+
+.tracking-cooldown
+    display: flex
+    align-items: center
+    @include fluid("gap", 8)
+    @include fluid("padding", 12)
+    background: rgba(255, 165, 0, 0.1)
+    border: 1px solid rgba(255, 165, 0, 0.3)
+    @include fluid("border-radius", 8)
+
+    .cooldown-icon
+        @include fluid("font-size", 20)
+
+    .cooldown-text
+        @include fluid("font-size", 14)
+        color: rgba(255, 165, 0, 0.9)
+        font-weight: 500
+
+.tracking-button
+    @include fluid("padding-top", 14)
+    @include fluid("padding-bottom", 14)
+    @include fluid("padding-left", 24)
+    @include fluid("padding-right", 24)
+    @include fluid("font-size", 16)
+    font-weight: 600
+    background: rgba(76, 175, 80, 0.8)
+    border: 1px solid rgba(76, 175, 80, 1)
+    @include fluid("border-radius", 8)
+    color: white
+    cursor: pointer
+    transition: all 0.3s ease
+    font-family: 'Montserrat', sans-serif
+
+    &:hover:not(.disabled)
+        background: rgba(76, 175, 80, 1)
+        transform: translateY(-2px)
+        box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3)
+
+    &.disabled
+        background: rgba(100, 100, 100, 0.4)
+        border-color: rgba(100, 100, 100, 0.6)
+        cursor: not-allowed
+        opacity: 0.6
+
+.tracking-info
+    display: flex
+    @include fluid("gap", 8)
+    @include fluid("padding", 12)
+    background: rgba(33, 150, 243, 0.1)
+    border: 1px solid rgba(33, 150, 243, 0.3)
+    @include fluid("border-radius", 8)
+
+    .info-icon
+        @include fluid("font-size", 18)
+        flex-shrink: 0
+
+    .info-text
+        @include fluid("font-size", 13)
+        @include fluid("line-height", 18)
+        color: rgba(33, 150, 243, 0.9)

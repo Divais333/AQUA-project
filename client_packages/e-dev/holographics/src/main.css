@@ -1,0 +1,15 @@
+body {
+    overflow: hidden;
+    user-select: none;
+
+    /* background: #444; */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+[v-cloak] {
+    display: none;
+}

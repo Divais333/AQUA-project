@@ -1,0 +1,14 @@
+<svg width="33.000000" height="33.000000" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip36_652">
+			<rect id="plus" rx="0.000000" width="31.625000" height="31.625000" transform="translate(0.687500 0.687500)" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<rect id="plus" rx="0.000000" width="31.625000" height="31.625000" transform="translate(0.687500 0.687500)" fill="#FFFFFF" fill-opacity="0"/>
+	<g clip-path="url(#clip36_652)">
+		<path id="Vector" d="M16.5 6.87L16.5 26.12M6.87 16.5L26.12 16.5" stroke="#616161" stroke-opacity="1.000000" stroke-width="2.750000" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

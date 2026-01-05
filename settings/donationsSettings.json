@@ -1,0 +1,12 @@
+﻿{
+  "IsCheck": false,
+  "IsSaleEnable": false,
+  "Convert": 3,
+  "Multiplier": 3,
+  "HappyHoursRB": 50,
+  "Name": "MainDB",
+  "Server": "46.105.122.17",
+  "DataBase": "donatdb",
+  "User": "donatuser",
+  "Password": "hX1dM3dN8i"
+}

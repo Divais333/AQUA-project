@@ -1,0 +1,671 @@
+.aquagas h1,p {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.aquagas {
+    width: 97.2222vh;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 1.8519vh;
+    background: rgb(22, 22, 22);
+    background-image: url(https://gta5ghost.eu/cdn/cdn/cloud/cloud/img/gasstation/bgglobeol.png);
+    background-size: 109.8vh;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+.aquagas .headgas {
+    width: 97.2222vh;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.aquagas .buygas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 4.6296vh 4.6296vh 1.8519vh 1.8519vh;
+    background: rgb(20, 20, 20);
+    width: 97.2222vh;
+    margin-top: 2.6852vh;
+}
+
+.aquagas .headgas .lefthead {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 3.7037vh;
+    margin-left: 3.7037vh;
+    width: 23.8889vh;
+    height: 22.6852vh;
+}
+
+.aquagas .headgas .fueltankcar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: auto;
+    margin-right: auto;
+    width: 42.1296vh;
+}
+
+.aquagas .headgas .righthead {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+    margin-top: 3.7037vh;
+    margin-right: 3.7037vh;
+    width: 23.8889vh;
+    height: 22.6852vh;
+}
+
+.aquagas .headgas .lefthead .infogas {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-bottom: auto;
+}
+
+.aquagas .headgas .lefthead .infocar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.aquagas .headgas .lefthead .infogas img {
+    width: 6.4815vh;
+    height: 6.4815vh;
+    margin-bottom: 0.9259vh;
+}
+
+.aquagas .headgas .lefthead .infogas p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquagas .headgas .lefthead .infocar h1 {
+    color: rgb(178, 178, 178);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-bottom: 0.8333vh;
+}
+
+.aquagas .headgas .lefthead .infocar p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquagas .headgas .fueltankcar .bgtankcar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 3.7037vh;
+}
+
+.aquagas .headgas .fueltankcar .dopinfo {
+    margin-top: 3.4259vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.aquagas .headgas .fueltankcar .bgtankcar svg {
+    position: absolute;
+    width: 41.4815vh;
+    height: 20.7407vh;
+}
+
+.aquagas .headgas .fueltankcar .bgtankcar svg path {
+    transition: stroke-dasharray 2s ease-in-out;
+}
+
+.aquagas .headgas .fueltankcar .bgtankcar .texttank {
+    width: 42.1296vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    margin-top: 20.9259vh;
+}
+
+.aquagas .headgas .fueltankcar .bgtankcar .texttank p {
+    color: rgb(131, 131, 131);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.aquagas .headgas .fueltankcar .dopinfo h1 {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 1%;
+    text-align: center;
+}
+
+.aquagas .headgas .fueltankcar .dopinfo img {
+    width: 21.6667vh;
+    height: 12.2222vh;
+    margin-top: 4.8148vh;
+}
+
+.aquagas .headgas .righthead .closed {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.7778vh;
+    height: 2.7778vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgb(148, 148, 148);
+    border-radius: 0.463vh;
+    margin-bottom: auto;
+}
+
+.aquagas .headgas .righthead .closed svg {
+    width: 1.1111vh;
+    height: 1.1111vh;
+    stroke: #949494;
+}
+
+.aquagas .headgas .righthead .infotank {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.aquagas .headgas .righthead .infotank h1 {
+    color: rgb(178, 178, 178);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-top: 1.5741vh;
+}
+
+.aquagas .headgas .righthead .infotank p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aquagas .headgas .righthead .infotank p svg {
+    width: 1.1111vh;
+    height: 1.1111vh;
+    margin-left: 0.6481vh;
+}
+
+.aquagas .buygas .listtoplivo {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    margin-top: 2.7778vh;
+    gap: 0.9259vh;
+}
+
+.aquagas .buygas .oplatagas {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2.7778vh;
+}
+
+.aquagas .buygas .bglinegas {
+    width: 89.8148vh;
+    height: 0.0926vh;
+    background: rgba(255, 255, 255, 0.08);
+    margin: 2.7778vh 0vh;
+}
+
+.aquagas .buygas .itemsbuygas {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9259vh;
+    margin-bottom: 3.7037vh;
+}
+
+.aquagas .buygas .listtoplivo .block {
+    width: 17.2222vh;
+    height: 7.963vh;
+    display: flex;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.0185vh;
+    background: rgba(255, 255, 255, 0.04);
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.aquagas .buygas .listtoplivo .block svg {
+    width: 2.4074vh;
+    height: 2.4074vh;
+    margin-top: 0.0926vh;
+    margin-left: auto;
+    margin-right: 0.0926vh;
+}
+
+.aquagas .buygas .listtoplivo .block h1 {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-left: 1.7593vh;
+    margin-top: -1.2037vh;
+}
+
+.aquagas .buygas .listtoplivo .block .price {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 0.9259vh;
+    background: rgba(255, 255, 255, 0.08);
+    margin-top: 1.1111vh;
+    margin-left: 1.7593vh;
+    height: 2.037vh;
+}
+
+.aquagas .buygas .listtoplivo .block .price svg {
+    width: 1.9444vh;
+    height: 1.9444vh;
+    margin-left: 0.0926vh;
+    margin-top: 0vh;
+    margin-right: 0.5556vh;
+    fill: #1772D9;
+}
+
+.aquagas .buygas .listtoplivo .block .price p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    text-align: center;
+    margin-right: 1.4815vh;
+}
+
+.aquagas .buygas .oplatagas .bginputgas {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 39.8148vh;
+    height: 5.5556vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.7407vh 0vh 0vh 0.7407vh;
+}
+
+.aquagas .buygas .oplatagas .fullgas {
+    width: 6.2037vh;
+    height: 5.5556vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border-bottom: 0.0926vh solid rgba(255, 255, 255, 0.04);
+    border-right: 0.0926vh solid rgba(255, 255, 255, 0.04);
+    border-top: 0.0926vh solid rgba(255, 255, 255, 0.04);
+    border-radius: 0vh 0.7407vh 0.7407vh 0vh;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquagas .buygas .oplatagas .buygasnal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 21.0185vh;
+    height: 5.5556vh;
+    border-radius: 0.7407vh;
+    background: rgba(255, 255, 255, 0.04);
+    margin-left: 0.9259vh;
+}
+
+.aquagas .buygas .oplatagas .buygascar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 21.0185vh;
+    height: 5.5556vh;
+    border-radius: 0.7407vh;
+    background: rgba(255, 255, 255, 0.04);
+    margin-left: 0.9259vh;
+}
+
+.aquagas .buygas .oplatagas .bginputgas .pricegas {
+    width: 10vh;
+    height: 5.3704vh;
+    border-radius: 0.6481vh;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.aquagas .buygas .oplatagas .bginputgas .inputgas {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.aquagas .buygas .oplatagas .bginputgas .litrgas {
+    width: 10vh;
+    height: 5.3704vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    border-radius: 0.6481vh 0vh 0vh 0.6481vh;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquagas .buygas .oplatagas .bginputgas .pricegas svg {
+    width: 1.6667vh;
+    height: 1.6667vh;
+    margin-left: 1.1111vh;
+}
+
+.aquagas .buygas .oplatagas .bginputgas .pricegas p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.7593vh;
+    font-weight: 600;
+    line-height: 2.1296vh;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-left: 0.5556vh;
+}
+
+.aquagas .buygas .oplatagas .bginputgas .inputgas input[type="range"] {
+}
+
+.aquagas .buygas .oplatagas .bginputgas .litrgas p {
+    margin-right: 1.1111vh;
+    font-family: Proxima Nova;
+    font-size: 1.7593vh;
+    font-weight: 600;
+    line-height: 2.1296vh;
+    letter-spacing: 0%;
+    text-align: right;
+    color: rgb(255, 255, 255);
+}
+
+.aquagas .buygas .oplatagas .bginputgas .litrgas p b {
+    font-family: Proxima Nova;
+    font-size: 1.7593vh;
+    font-weight: 600;
+    line-height: 2.1296vh;
+    letter-spacing: 0%;
+    text-align: right;
+    color: rgba(178, 178, 178, 0.6);
+}
+
+.aquagas .buygas .oplatagas .fullgas p {
+    color: rgba(178, 178, 178, 0.62);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.aquagas .buygas .oplatagas .buygasnal svg {
+    width: 1.6667vh;
+    height: 1.6667vh;
+    margin-right: 1.1111vh;
+    opacity: 0.25;
+}
+
+.aquagas .buygas .oplatagas .buygasnal p {
+    color: rgba(178, 178, 178, 0.6);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.aquagas .buygas .oplatagas .buygascar svg {
+    width: 1.6667vh;
+    height: 1.6667vh;
+    margin-right: 1.1111vh;
+    opacity: 0.25;
+}
+
+.aquagas .buygas .oplatagas .buygascar p {
+    color: rgba(178, 178, 178, 0.6);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.aquagas .buygas .itemsbuygas .block {
+    width: 21.7593vh;
+    height: 19.4444vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.0185vh;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.aquagas .buygas .itemsbuygas .block h1 {
+    margin-top: 1.5741vh;
+    margin-left: 1.6667vh;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquagas .buygas .itemsbuygas .block img {
+    height: 8.1481vh;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2.2222vh;
+}
+
+.aquagas .buygas .itemsbuygas .block .price {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 1.8519vh;
+    margin-left: 1.6667vh;
+    height: 2.2222vh;
+    border-radius: 0.9259vh;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.aquagas .buygas .itemsbuygas .block .price svg {
+    width: 2.1296vh;
+    height: 2.1296vh;
+    margin-left: 0.0926vh;
+    margin-right: 0.5556vh;
+    fill: #1772D9;
+}
+
+.aquagas .buygas .itemsbuygas .block .price p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-right: 0.6481vh;
+}
+
+.aquagas .headgas .righthead .closed:hover {
+    background: #1772D9;
+    border: none;
+}
+
+.aquagas .headgas .righthead .closed:hover svg {
+    stroke: #fff !important;
+}
+
+.aquagas .buygas .oplatagas .fullgas:hover {
+    background: #1772D9;
+}
+
+.aquagas .buygas .oplatagas .fullgas:hover p {
+    color: #fff;
+}
+
+.aquagas .buygas .oplatagas .buygasnal:hover {
+    background: #1772D9;
+}
+
+.aquagas .buygas .oplatagas .buygasnal:hover svg {
+    opacity: 1;
+}
+
+.aquagas .buygas .oplatagas .buygasnal:hover p {
+    color: #fff;
+}
+
+.aquagas .buygas .oplatagas .buygascar:hover {
+    background: #1772D9;
+}
+
+.aquagas .buygas .oplatagas .buygascar:hover svg {
+    opacity: 1;
+}
+
+.aquagas .buygas .oplatagas .buygascar:hover p {
+    color: #fff;
+}
+
+.aquagas .buygas .listtoplivo .block:hover {
+    background: #1772D9;
+}
+
+.aquagas .buygas .listtoplivo .block:hover .price svg {
+    fill: #fff;
+}
+
+.aquagas .buygas .itemsbuygas .block:hover {
+    background: #1772D9;
+}
+
+.aquagas .buygas .itemsbuygas .block:hover .price svg {
+    fill: #fff;
+}
+
+.aquagas .headgas .fueltankcar .dopinfo h1 svg {
+    width: 1.1111vh;
+    height: 1.1111vh;
+    margin-right: 0.6481vh;
+}
+
+.aquagas .buygas .listtoplivo .block.active {
+    background: #1772D9;
+}
+
+.aquagas .buygas .listtoplivo .block.active .price svg {
+    fill: #fff;
+}
+
+.aquagas .buygas .oplatagas.none {
+    opacity: 0.5;
+}
+
+.aquagas .buygas .oplatagas.none .buygasnal:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquagas .buygas .oplatagas.none .buygasnal:hover svg {
+    opacity: 0.25;
+}
+
+.aquagas .buygas .oplatagas.none .buygasnal:hover p {
+    color: rgba(178, 178, 178, 0.6);
+}
+
+.aquagas .buygas .oplatagas.none .buygascar:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquagas .buygas .oplatagas.none .buygascar:hover svg {
+    opacity: 0.25;
+}
+
+.aquagas .buygas .oplatagas.none .buygascar:hover p {
+    color: rgba(178, 178, 178, 0.6);
+}
+
+.aquagas .buygas .oplatagas.none .fullgas:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquagas .buygas .oplatagas.none .fullgas:hover p {
+    color: rgba(178, 178, 178, 0.62);
+}

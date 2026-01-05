@@ -1,0 +1,175 @@
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+/* font-family: "Gilroy-Heavy", sans-serif; */
+
+.exodeathaqua {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left: 0vh;
+	top: 0vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: row;
+}
+.exo-death-aqua {
+	width: 100vw;
+	height: 100vh;
+	background-image: url(./assets/deathbg.png);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	position: relative;
+	/* gap: 0.5vw; */
+}
+
+.exo-death-aqua-killer {
+	width: 100%;
+	height: 20%;
+	/* background-color: red; */
+	position: absolute;
+	bottom: 5%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5vw;
+	flex-direction: column;
+}
+
+.exo-death-aqua-killer > h1 {
+	color: #e0e0e0;
+	font-size: 1.3vw;
+	font-family: 'Gilroy-Heavy', sans-serif;
+}
+.exo-death-aqua-killer > h1 > span {
+	color: #009efe;
+	text-shadow: 0 0 35px #009dfebd;
+	font-size: 1.3vw;
+	font-family: 'Gilroy-Heavy', sans-serif;
+}
+.exo-death-aqua-killer > h3 {
+	color: #e0e0e0;
+	font-size: 1vw;
+	font-family: 'Gilroy-Bold', sans-serif;
+}
+.exo-death-aqua > h1 {
+	font-size: 2vw;
+	color: white;
+	font-family: 'Gilroy-Bold', sans-serif;
+}
+.exo-death-aqua > h1 > span {
+	color: #009efe;
+	text-shadow: 0 0 25px #009efe;
+}
+.exo-death-aqua > p {
+	font-size: 0.8vw;
+	color: white;
+	width: 20%;
+	text-align: center;
+}
+
+.exo-death-aqua-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+
+	/* background-color: red; */
+}
+.pulse {
+	height: 100px;
+	width: 200px;
+	overflow: hidden;
+	filter: drop-shadow(0 0 15px #009efe);
+	/* position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	margin: auto; */
+}
+
+.pulse:after {
+	content: '';
+	display: block;
+	background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200px 100px"><polyline fill="none" stroke-width="1.3px" stroke="%23009efe" points="2.4,58.7 70.8,58.7 76.1,46.2 81.1,58.7 89.9,58.7 93.8,66.5 102.8,22.7 110.6,78.7 115.3,58.7 126.4,58.7 134.4,54.7 142.4,58.7 197.8,58.7 "/></svg>')
+		0 0 no-repeat;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+
+	animation: 2s pulse infinite linear;
+}
+
+.pulse:before {
+	content: '';
+	/* background: #e60000; */
+	position: absolute;
+	z-index: -1;
+	left: 2px;
+	right: 2px;
+	bottom: 0;
+	top: 16px;
+	margin: auto;
+	height: 3px;
+}
+
+@keyframes pulse {
+	0% {
+		clip: rect(0, 0, 100px, 0);
+	}
+	10% {
+		clip: rect(0, 66.66px, 100px, 0);
+	}
+	38% {
+		clip: rect(0, 133.33px, 100px, 0);
+	}
+	48% {
+		clip: rect(0, 200px, 100px, 0);
+	}
+	52% {
+		clip: rect(0, 200px, 100px, 0);
+	}
+	62% {
+		clip: rect(0, 200px, 100px, 66.66px);
+	}
+	90% {
+		clip: rect(0, 200px, 100px, 133.33px);
+	}
+	100% {
+		clip: rect(0, 200px, 100px, 200px);
+	}
+}
+
+.exo-death-aqua-btns {
+	width: 30%;
+	/* background-color: red; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1vw;
+	padding: 1vw;
+}
+
+.exo-death-aqua-btns2 {
+	padding: 1vw 2vw;
+	background-color: #e0e0e0;
+	font-family: 'Gilroy-Bold', sans-serif;
+	color: #1d2125;
+	border-radius: 0.3vw;
+	box-shadow: 2.5px 2.5px 0 #808080;
+	cursor: pointer;
+}
+.exo-death-aqua-btns1 {
+	padding: 1vw 2vw;
+	background-color: #009efe;
+	font-family: 'Gilroy-Bold', sans-serif;
+	color: #e0e0e0;
+	border-radius: 0.3vw;
+	box-shadow: 2.5px 2.5px 0 #004f80;
+	cursor: pointer;
+}

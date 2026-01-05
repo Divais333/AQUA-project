@@ -1,0 +1,629 @@
+.gta5devuse {
+    width: 26.5741vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: auto;
+    margin-bottom: 2vh;
+}
+
+.gta5devuse .headuse {
+    width: 26.5741vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.gta5devuse .lineuse {
+    width: 26.5741vh;
+    height: 0.1852vh;
+    background: rgba(255, 255, 255, 0.25);
+    margin: 1.7593vh 0vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gta5devuse .btnsuse {
+    width: 26.5741vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gta5devuse .headuse .infouse {width: 20.6481vh;margin-left: 1.0185vh;}
+
+.gta5devuse .headuse .iconuse {
+    width: 4.537vh;
+    height: 4.537vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.6481vh;
+    background: rgb(255, 255, 255);
+}
+
+.gta5devuse .headuse .iconuse svg {
+    width: 2.963vh;
+    height: 2.963vh;
+}
+
+.gta5devuse .headuse .infouse h1 {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 1.4815vh;
+    font-weight: 500;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.gta5devuse .headuse .infouse p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 1.0185vh;
+    font-weight: 500;
+    line-height: 1.2037vh;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.gta5devuse .lineuse .linus {
+    width: 19.2593vh;
+    height: 0.1852vh;
+    background: rgb(0, 158, 255);
+}
+
+.gta5devuse .btnsuse .btnus {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0vh 0.9259vh;
+}
+
+.gta5devuse .btnsuse .btnus span {
+    width: 2.5926vh;
+    height: 2.5926vh;
+    box-sizing: border-box;
+    border-bottom: 0.1389vh solid rgba(0, 0, 0, 0.35);
+    border-radius: 0.3704vh;
+    background: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(30, 30, 30, 0.8);
+    font-family: SF Pro Display;
+    font-size: 1.2963vh;
+    font-weight: 500;
+    line-height: 1.5741vh;
+    letter-spacing: 1%;
+    text-align: center;
+}
+
+.gta5devuse .btnsuse .btnus p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 1.4815vh;
+    font-weight: 500;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-left: 0.7407vh;
+}
+
+.gta5devuse p, h1 {
+    margin: 0;
+}
+
+.gta5dev_level {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.gta5dev_level .lvl_info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.gta5dev_level p {
+    color: rgb(255, 255, 255);
+    font-size: 2.3148vh;
+    line-height: 2.2222vh;
+    font-family: 'Chalet', sans-serif;
+    letter-spacing: 0vh;
+    text-align: left;
+    text-shadow: -0   -0.1852vh 0   #000000,
+   0   -0.1852vh 0   #000000,
+  -0    0.1852vh 0   #000000,
+   0    0.1852vh 0   #000000,
+  -0.1852vh -0   0   #000000,
+   0.1852vh -0   0   #000000,
+  -0.1852vh  0   0   #000000,
+   0.1852vh  0   0   #000000,
+  -0.0926vh -0.1852vh 0   #000000,
+   0.0926vh -0.1852vh 0   #000000,
+  -0.0926vh  0.1852vh 0   #000000,
+   0.0926vh  0.1852vh 0   #000000,
+  -0.1852vh -0.0926vh 0   #000000,
+   0.1852vh -0.0926vh 0   #000000,
+  -0.1852vh  0.0926vh 0   #000000,
+   0.1852vh  0.0926vh 0   #000000,
+  -0.1852vh -0.1852vh 0   #000000,
+   0.1852vh -0.1852vh 0   #000000,
+  -0.1852vh  0.1852vh 0   #000000,
+   0.1852vh  0.1852vh 0   #000000,
+  -0.1852vh -0.1852vh 0   #000000,
+   0.1852vh -0.1852vh 0   #000000,
+  -0.1852vh  0.1852vh 0   #000000,
+   0.1852vh  0.1852vh 0   #000000;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.gta5dev_level .lvl_info .leftlvl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.gta5dev_level .lvl_info .barlvl {
+    width: 38.7037vh;
+    height: 0.7407vh;
+    background: url(https://i.imgur.com/6kp10JX.png);
+    background-size: cover;
+    margin: 0vh 1.4815vh;
+}
+
+.gta5dev_level .lvl_info .rightlvl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.gta5dev_level .lvl_info .leftlvl svg {
+    width: 4.6296vh;
+    height: 4.6296vh;
+}
+
+.gta5dev_level .lvl_info .leftlvl p {
+    color: rgb(255, 255, 255);
+    font-family: 'Chalet', sans-serif;
+    font-size: 2.5926vh;
+    font-weight: revert-layer;
+    line-height: 4.6296vh;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin: 0;
+    position: absolute;
+    text-shadow: none;
+}
+
+.gta5dev_level .lvl_info .barlvl .proglvl {
+    max-width: 38.7037vh;
+    width: 0%;
+    height: 0.7407vh;
+    background: url(https://imgur.com/zYlH3mP.png);
+    background-size: cover;
+}
+
+.gta5dev_level .lvl_info .rightlvl svg {
+    width: 4.6296vh;
+    height: 4.6296vh;
+}
+
+.gta5dev_level .lvl_info .rightlvl p {
+    color: rgb(255, 255, 255);
+    font-family: 'Chalet', sans-serif;
+    font-size: 2.4074vh;
+    line-height: 4.537vh;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin: 0;
+    position: absolute;
+    text-shadow: none;
+}
+
+.jaildemaqua {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 28.7vh;
+    height: 21.8519vh;
+    /* background: url(https://imgur.com/QoT9Uwp.png); */
+    background-size: cover;
+    padding: 0vh 1.8519vh;
+    position: absolute;
+    z-index: 1;
+    right: 1.7593vh;
+    bottom: 6.4815vh;
+}
+
+.jaildemaqua h1 {
+    color: rgb(254, 213, 65);
+    font-family: Proxima Nova;
+    font-size: 1.3889vh;
+    font-weight: 600;
+    line-height: 1.6667vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-bottom: 0vh;
+    margin-top: 1.3889vh !important;
+}
+
+.jaildemaqua p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.3889vh;
+    font-weight: 600;
+    line-height: 1.6667vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-bottom: 0.3704vh !important;
+    margin-top: 0.1852vh !important;
+}
+
+.jaildemaqua .timerjail {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3704vh;
+    margin: 1.1111vh auto 1.5741vh auto;
+}
+
+.jaildemaqua .timerjail .blocktimer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 5.9259vh;
+    height: 4.2593vh;
+    border-radius: 0.3704vh;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.jaildemaqua .timerjail .blocktimer p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.3889vh;
+    font-weight: 600;
+    line-height: 1.6667vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 0vh;
+    margin-bottom: -0.1852vh !important;
+}
+
+.jaildemaqua .timerjail .blocktimer span {
+    color: rgba(255, 255, 255, 0.4);
+    font-family: Proxima Nova;
+    font-size: 1.3889vh;
+    font-weight: 600;
+    line-height: 1.6667vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+
+
+
+
+
+.centerhud .capt .leftnameband {
+    width: 32.963vh;
+    height: 4.4444vh;
+    border-radius: 0.3704vh;
+    background: rgb(187, 151, 141);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.centerhud .capt .infoband {
+    margin-left: 1.6667vh;
+    margin-right: 1.6667vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background: rgba(14, 13, 13, 0.7);
+    border-radius: 0.3704vh;
+}
+
+.centerhud .capt .rightnameband {
+    width: 32.963vh;
+    height: 4.4444vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.3704vh;
+    background: rgb(111, 135, 175);
+}
+
+.centerhud .capt .leftnameband p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 2.1296vh;
+    font-weight: 600;
+    line-height: 2.5vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+.centerhud .capt .rightnameband p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 2.1296vh;
+    font-weight: 600;
+    line-height: 2.5vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+.centerhud .capt .infoband .team1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 6.4815vh;
+    height: 4.4444vh;
+    border-radius: 0.3704vh 0vh 0vh 0.3704vh;
+    background: rgb(187, 151, 141);
+}
+
+.centerhud .capt .infoband .killplayer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 9.2593vh;
+    height: 4.4444vh;
+}
+
+.centerhud .capt .infoband .timecapt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 14.4444vh;
+    height: 4.4444vh;
+    background: rgba(14, 13, 13, 0.2);
+}
+
+.centerhud .capt .infoband .team2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 6.4815vh;
+    height: 4.4444vh;
+    border-radius: 0vh 0.3704vh 0.3704vh 0vh;
+    background: rgb(111, 135, 175);
+}
+
+.centerhud .capt .infoband .team1 span {
+    width: 3.3333vh;
+    height: 2.4074vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.2778vh;
+    background: rgb(255, 255, 255);
+    color: rgb(187, 151, 141);
+    font-family: SF Pro Display;
+    font-size: 1.5741vh;
+    font-weight: 600;
+    line-height: 1.8519vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+.centerhud .capt .infoband .team1 p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 1.0185vh;
+    font-weight: 600;
+    line-height: 1.2037vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+.centerhud .capt .infoband .killplayer p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 2.3148vh;
+    font-weight: 600;
+    line-height: 2.7778vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+.centerhud .capt .infoband .timecapt p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 2.3148vh;
+    font-weight: 600;
+    line-height: 2.7778vh;
+    letter-spacing: 0vh;
+    text-align: left;
+}
+
+.centerhud .capt .infoband .team2 span {
+    width: 3.3333vh;
+    height: 2.4074vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.2778vh;
+    background: rgb(255, 255, 255);
+    color: rgb(111, 135, 175);
+    font-family: SF Pro Display;
+    font-size: 1.5741vh;
+    font-weight: 600;
+    line-height: 1.8519vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+.centerhud .capt .infoband .team2 p {
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 1.0185vh;
+    font-weight: 600;
+    line-height: 1.2037vh;
+    letter-spacing: 0vh;
+    text-align: center;
+}
+
+
+.hudaquatimeruse {
+    position: absolute;
+    bottom: 17vh;
+    left: 40vh;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hudaquatimeruse .blockused {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hudaquatimeruse .blockused .bground {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hudaquatimeruse .blockused .icontimeruse {
+    position: absolute;
+}
+
+.hudaquatimeruse .blockused .bground svg circle {
+    r: 4.4444vh;
+    cx: 4.6296vh;
+    cy: 4.6296vh;
+    stroke-width: 0.3704vh;
+}
+
+.hudaquatimeruse .blockused .bground svg {
+    width: 9.2593vh;
+    height: 9.2593vh;
+    position: absolute;
+    rotate: 270deg;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hudaquatimeruse .blockused .icontimeruse svg {
+    width: 2.963vh;
+    height: 2.963vh;
+}
+
+@keyframes fill {
+  0% {
+    stroke-dashoffset: 302;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+/* Quest Mission Container Styles */
+.missions-container {
+    position: fixed;
+    top: 12vh;
+    right: 2vh;
+    z-index: 100;
+}
+
+.missions-container .mission {
+    width: fit-content;
+    min-width: 25vh;
+    background: transparent;
+    border-radius: 1.5vh;
+    padding: 1.5vh 2vh;
+    backdrop-filter: none;
+    margin-bottom: 1vh;
+}
+
+.missions-container .active-mission {
+    width: 100%;
+}
+
+.missions-container .main-mission {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.missions-container .column-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.missions-container .main-mission header {
+    margin-bottom: 1vh;
+}
+
+.missions-container .header-info {
+    margin-bottom: 0.8vh;
+}
+
+.missions-container .header-info__title {
+    color: rgb(255, 255, 255);
+    font-family: 'SF Pro Display', sans-serif;
+    font-size: 1.6vh;
+    font-weight: 700;
+    line-height: 1.9vh;
+    margin-bottom: 0.3vh;
+}
+
+.missions-container .header-info__text {
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'SF Pro Display', sans-serif;
+    font-size: 1.1vh;
+    font-weight: 500;
+    line-height: 1.3vh;
+    text-transform: uppercase;
+}
+
+.missions-container .progress {
+    width: 100%;
+    height: 0.4vh;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 0.2vh;
+    overflow: hidden;
+}
+
+.missions-container .progress__line {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #00BFFF, #1E90FF);
+    border-radius: 0.2vh;
+}
+
+.missions-container .main-content__text {
+    color: rgb(255, 255, 255);
+    font-family: 'SF Pro Display', sans-serif;
+    font-size: 1.3vh;
+    font-weight: 500;
+    line-height: 1.6vh;
+}

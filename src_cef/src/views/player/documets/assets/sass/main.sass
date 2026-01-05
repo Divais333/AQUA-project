@@ -1,0 +1,45 @@
+@import @styles/mixins.sass
+
+#documents
+	display: flex
+	align-items: center
+	justify-content: center
+	height: 100%
+	width: 100%
+
+	background: linear-gradient(252.44deg, rgba(9, 9, 9, 0.14) 0%, rgba(9, 9, 9, 0) 0.01%, rgba(10, 10, 10, 0.5) 100%)
+
+	.documents__exit
+		position: fixed
+		@include fluid("bottom", 20)
+		@include fluid("left", 35)
+
+		display: flex
+		align-items: center
+		@include fluid("height", 48)
+		width: auto
+		background: rgba(121, 121, 121, 0.19)
+		font-weight: 500
+		@include fluid("border-radius", 12)
+		@include fluid("font-size", 16)
+		@include fluid("line-height", 20)
+		color: white
+		transition: background 0.5s ease
+
+		&:hover
+			background: rgba(121, 121, 121, 0.29)
+			transition: background 0.5s ease
+
+		&_button
+			@include fluid("margin-left", 16)
+			@include fluid("margin-right", 16)
+
+		&_text
+			@include fluid("height", 48)
+			background: rgba(147, 147, 147, 0.19)
+			@include fluid("border-radius", 12)
+
+			@include fluid("padding-left", 16)
+			@include fluid("padding-right", 16)
+			@include fluid("padding-top", 14)
+			@include fluid("padding-bottom", 14)

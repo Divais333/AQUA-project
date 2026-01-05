@@ -1,0 +1,1017 @@
+@use "sass:math"
+
+$base: 1920
+
+@function pxToVw($px)
+  @return math.div($px, $base) * 100vw
+
+.Crush
+  width: 100%
+  height: 100%
+  background: rgb(30, 30, 30)
+  display: flex
+  align-items: center
+  justify-content: flex-end
+  user-select: none
+  background: rgba(20, 16, 39, 1)
+
+  > .wrapperCrush
+    width: pxToVw(1829)
+    height: pxToVw(982)
+    display: flex
+    align-items: flex-start
+    gap: pxToVw(40)
+    flex-direction: column
+
+    > .header
+      width: pxToVw(1774)
+      height: pxToVw(43)
+      display: flex
+      justify-content: space-between
+      align-items: center
+
+      > .title
+        height: 100%
+        display: flex
+        align-items: center
+        justify-content: flex-start
+        gap: pxToVw(3)
+
+        > span
+          font-family: "Ethnocentric"
+          font-size: pxToVw(36)
+          font-weight: 400
+          text-transform: uppercase
+
+        #purple
+          color: rgb(135, 81, 219)
+
+        #white
+          color: rgb(255, 255, 255)
+
+      > .blocks
+        height: 100%
+        display: flex
+        align-items: center
+        justify-content: flex-end
+        gap: pxToVw(35)
+
+        > .sounds
+          height: pxToVw(40)
+          display: flex
+          align-items: center
+          justify-content: center
+          gap: pxToVw(6)
+
+          > .separator
+            width: pxToVw(2)
+            height: pxToVw(20)
+            background: rgb(36, 29, 71)
+
+          > .block
+            height: pxToVw(40)
+            width: pxToVw(40)
+            border-radius: pxToVw(8)
+            background: rgb(36, 29, 71)
+            display: flex
+            align-items: center
+            justify-content: center
+            gap: pxToVw(10)
+
+            #sound
+              width: pxToVw(19)
+              aspect-ratio: 1/1
+
+            #music
+              width: pxToVw(24)
+              aspect-ratio: 1/1
+
+        > .info
+          height: pxToVw(40)
+          display: flex
+          align-items: center
+          justify-content: center
+          gap: pxToVw(6)
+
+          > .separator
+            width: pxToVw(2)
+            height: pxToVw(20)
+            background: rgb(36, 29, 71)
+
+          > .block
+            height: pxToVw(40)
+            box-sizing: border-box
+            padding: pxToVw(12)
+            border-radius: pxToVw(8)
+            background: rgb(36, 29, 71)
+            display: flex
+            align-items: center
+            justify-content: center
+            gap: pxToVw(10)
+
+            #howToPlay
+              width: pxToVw(21)
+              aspect-ratio: 1/1
+
+            #balance
+              width: pxToVw(18.75)
+              aspect-ratio: 1/1
+
+            > span
+              font-family: "GothamPro", sans-serif
+              font-size: pxToVw(16)
+              font-weight: 400
+              color: rgb(255, 255, 255)
+
+        > .switch
+          width: pxToVw(40)
+          height: pxToVw(40)
+          border-radius: pxToVw(8)
+          background: rgb(36, 29, 71)
+          display: flex
+          align-items: center
+          justify-content: center
+          cursor: pointer
+
+          img
+            width: pxToVw(18)
+            height: pxToVw(18)
+
+    > .body
+      width: 100%
+      height: pxToVw(899)
+      display: flex
+      gap: pxToVw(45)
+
+      > .leftBlock
+        width: pxToVw(520)
+        height: 100%
+        display: flex
+        align-items: center
+        justify-content: center
+
+        > .chat
+          height: 100%
+          width: pxToVw(520)
+          display: flex
+          align-items: flex-end
+
+          > .chatBlock
+            width: 100%
+            height: pxToVw(837)
+            display: flex
+            background: rgb(31, 24, 65)
+            border-radius: pxToVw(45)
+            flex-direction: column
+
+            > .chatHeader
+              height: pxToVw(89)
+              border-radius: pxToVw(45) pxToVw(45) 0 0
+              background: rgb(27, 21, 59)
+              padding: pxToVw(24) 0 pxToVw(11) pxToVw(31)
+              display: flex
+              align-items: center
+              justify-content: flex-start
+              box-sizing: border-box
+              gap: pxToVw(9)
+              position: relative
+              overflow: visible
+
+              > .chatIcon
+                height: pxToVw(54)
+                aspect-ratio: 1/1
+                position: relative
+                display: flex
+                align-items: center
+                justify-content: center
+                overflow: visible
+
+                > #main
+                  height: pxToVw(54)
+                  aspect-ratio: 1/1
+                  position: absolute
+
+                > #blur
+                  height: pxToVw(54)
+                  aspect-ratio: 1/1
+                  filter: blur(pxToVw(20))
+
+              > .chatImage
+                width: pxToVw(204.89)
+                height: pxToVw(147.47)
+                position: absolute
+                bottom: 0
+                right: pxToVw(40)
+                display: flex
+                align-items: center
+                justify-content: center
+                overflow: visible
+
+                > #main
+                  width: pxToVw(204.89)
+                  height: pxToVw(147.47)
+                  position: absolute
+                  z-index: 2
+
+              > .chatInfo
+                height: pxToVw(40)
+                display: flex
+                align-items: flex-start
+                justify-content: space-between
+                flex-direction: column
+
+                > span
+                  color: rgb(255, 255, 255)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(16)
+                  font-weight: 700
+
+                > .blockInfo
+                  height: pxToVw(19)
+                  display: flex
+                  align-items: center
+                  justify-content: flex-start
+                  gap: pxToVw(4)
+
+                  > .avatarsBLock
+                    height: 100%
+                    display: flex
+                    align-items: center
+                    justify-content: flex-start
+                    position: relative
+
+                    > .avatarBlock
+                      width: pxToVw(19)
+                      height: pxToVw(19)
+                      border-radius: 50%
+                      overflow: hidden
+                      display: flex
+                      align-items: center
+                      justify-content: center
+                      position: absolute
+
+                      &:nth-child(1)
+                        left: 0
+                        z-index: 3
+
+                      &:nth-child(2)
+                        left: pxToVw(14)
+                        z-index: 2
+
+                      &:nth-child(3)
+                        left: pxToVw(26)
+                        z-index: 1
+
+                      > img
+                        width: 100%
+                        height: 100%
+                        object-fit: cover
+
+                  > .onlineBlock
+                    height: pxToVw(11)
+                    width: auto
+                    display: flex
+                    gap: pxToVw(3)
+                    align-items: center
+                    justify-content: flex-start
+                    margin-left: pxToVw(50)
+
+                    > #text
+                      color: rgba(255, 255, 255, 0.2)
+                      font-family: "GothamProBlack", sans-serif
+                      font-size: pxToVw(11)
+                      font-weight: 400
+                      line-height: pxToVw(11)
+
+                    > .onlineMark
+                      height: pxToVw(10)
+                      aspect-ratio: 1/1
+                      border-radius: 50%
+                      display: flex
+                      align-items: center
+                      justify-content: center
+                      background: rgb(91, 183, 111)
+
+                      > .onlideInsideMark
+                        height: pxToVw(6)
+                        aspect-ratio: 1/1
+                        border-radius: 50%
+                        background: rgb(140, 255, 165)
+
+                    > #value
+                      color: rgba(255, 255, 255)
+                      font-family: "GothamProBlack", sans-serif
+                      font-size: pxToVw(12)
+                      font-weight: 700
+                      line-height: pxToVw(11)
+
+            > .chatMessages
+              width: 100%
+              height: pxToVw(659)
+              background: rgb(31, 24, 65)
+              box-sizing: border-box
+              padding: pxToVw(15) pxToVw(30)
+              overflow-y: auto
+              display: flex
+              flex-direction: column
+              gap: pxToVw(15)
+
+              &::-webkit-scrollbar
+                width: pxToVw(0)
+
+              > .chatMessage
+                width: pxToVw(395)
+                border-radius: pxToVw(18)
+                background: rgb(27, 21, 59)
+                display: flex
+                align-items: flex-start
+                justify-content: flex-start
+                gap: pxToVw(10)
+                box-sizing: border-box
+                padding: pxToVw(15) pxToVw(10) pxToVw(10) pxToVw(18)
+
+                > .profileBlock
+                  height: pxToVw(43)
+                  display: flex
+                  align-items: center
+                  justify-content: space-between
+                  flex-direction: column
+
+                  > .avatarCell
+                    width: pxToVw(37)
+                    height: pxToVw(34)
+                    box-sizing: border-box
+                    border: pxToVw(1) solid rgb(115, 97, 255)
+                    border-radius: pxToVw(8)
+                    transform: skew(-3deg)
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    overflow: hidden
+
+                    > img
+                      width: 100%
+                      height: auto
+
+                  > .onlineCell
+                    width: pxToVw(30)
+                    height: pxToVw(4)
+                    box-sizing: border-box
+                    border: pxToVw(1) solid rgb(255, 98, 98)
+                    border-radius: pxToVw(3)
+                    background: rgba(255, 98, 98, 0.3)
+
+                    &.isOnline
+                      border: pxToVw(1) solid rgb(116, 255, 98)
+                      background: rgba(8, 105, 73, 0.3)
+
+                > .messageBlock
+                  width: pxToVw(308)
+                  display: flex
+                  align-items: flex-start
+                  flex-direction: column
+
+                  > #sender
+                    color: rgb(255, 188, 65)
+                    font-family: "GothamPro", sans-serif
+                    font-size: pxToVw(12)
+                    font-weight: 700
+
+                  > #message
+                    margin-top: pxToVw(10)
+                    color: rgba(255, 255, 255, 0.4)
+                    font-family: "GothamPro", sans-serif
+                    font-size: pxToVw(10)
+                    font-weight: 400
+
+                  > .clockBlock
+                    margin-top: pxToVw(5)
+                    height: pxToVw(10)
+                    display: flex
+                    align-items: center
+                    justify-content: flex-start
+                    gap: pxToVw(5)
+                    align-self: flex-end
+
+                    > img
+                      width: pxToVw(10)
+                      height: pxToVw(10)
+
+                    > span
+                      color: rgba(255, 255, 255, 0.2)
+                      font-family: "GothamPro", sans-serif
+                      font-size: pxToVw(10)
+                      font-weight: 400
+
+            > .chatSend
+              width: 100%
+              height: pxToVw(89)
+              border-radius: 0 0 pxToVw(45) pxToVw(45)
+              background: rgb(27, 21, 59)
+              display: flex
+              align-items: center
+              justify-content: center
+              gap: pxToVw(8)
+
+              > .sendInput
+                width: pxToVw(399)
+                height: pxToVw(43)
+                border-radius: pxToVw(10)
+                background: rgba(42, 32, 82, 0.4)
+                box-sizing: border-box
+                padding: 0 pxToVw(18)
+                display: flex
+                align-items: center
+
+                > input
+                  all: unset
+                  width: 100%
+                  height: 100%
+                  color: rgb(255, 255, 255)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(12)
+                  font-weight: 400
+
+                  &::placeholder
+                    color: rgba(255, 255, 255, 0.3)
+
+              > .sendButton
+                width: pxToVw(43)
+                height: pxToVw(43)
+                border-radius: pxToVw(10)
+                background: rgb(42, 32, 82)
+                display: flex
+                align-items: center
+                justify-content: center
+
+                > img
+                  width: pxToVw(19)
+                  height: pxToVw(19)
+
+        > .bets
+          height: 100%
+          width: 100%
+          display: flex
+          align-items: flex-start
+          justify-content: flex-start
+          flex-direction: column
+          gap: pxToVw(20)
+
+          > .headerBets
+            width: 100%
+            height: pxToVw(36)
+            display: flex
+            flex-direction: column
+            align-items: flex-start
+            justify-content: space-between
+
+            #text
+              color: rgba(255, 255, 255, 0.3)
+              font-family: "GothamPro", sans-serif
+              font-size: pxToVw(12)
+              font-weight: 400
+
+            #value
+              color: rgb(255, 255, 255)
+              font-family: "GothamPro", sans-serif
+              font-size: pxToVw(16)
+              font-weight: 700
+
+          > .rosterBets
+            width: 100%
+            height: pxToVw(843)
+            display: flex
+            align-items: center
+            justify-content: flex-start
+            flex-direction: column
+            gap: pxToVw(12)
+            overflow-y: auto
+
+            &::-webkit-scrollbar
+              width: pxToVw(0)
+
+            > .rosterCell
+              width: 100%
+              height: pxToVw(45)
+              display: flex
+              align-items: center
+              justify-content: center
+              gap: pxToVw(15)
+              border-radius: pxToVw(10)
+              background: linear-gradient(90.00deg, rgba(30, 26, 61, 0), rgba(80, 69, 163, 0.3) 100%)
+              padding-right: pxToVw(15)
+              box-sizing: border-box
+
+              &.inGame
+                border: pxToVw(1) pxToVw(1) pxToVw(1) 0 solid rgb(109, 96, 210)
+                border-radius: pxToVw(10)
+                background: rgb(92, 80, 182)
+
+                > .nameCell
+                  > span
+                    color: rgb(205, 199, 255)
+
+              > .imgCell
+                width: pxToVw(45)
+                height: pxToVw(45)
+                border-radius: pxToVw(10)
+                display: flex
+                align-items: center
+                justify-content: center 
+                overflow: hidden
+
+                > img
+                  width: auto
+                  height: 100%
+                  object-fit: cover
+
+              > .nameCell
+                width: pxToVw(110)
+                height: pxToVw(45)
+                display: flex
+                align-items: center
+                justify-content: flex-start   
+
+                > span
+                  color: rgba(205, 199, 255, 0.5)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(12)
+                  font-weight: 400
+
+              > .betCell
+                width: pxToVw(110)
+                height: pxToVw(45)
+                display: flex
+                align-items: center
+                justify-content: flex-start   
+
+                > span
+                  color: rgb(205, 199, 255)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(12)
+                  font-weight: 400
+
+              > .ratioCell
+                width: pxToVw(70)
+                height: pxToVw(25)
+                display: flex
+                align-items: center
+                justify-content: center
+                border-radius: pxToVw(5)
+
+                > .rect
+                  width: pxToVw(17)
+                  height: pxToVw(2)
+                  border-radius: pxToVw(2)
+                  background: rgb(205, 199, 255)
+
+                > span
+                  color: rgb(255, 255, 255)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(12)
+                  font-weight: 400
+              
+              > .resultCell
+                width: pxToVw(110)
+                height: pxToVw(45)
+                display: flex
+                align-items: center
+                justify-content: flex-end
+                align-self: flex-end
+
+                > .rect
+                  width: pxToVw(17)
+                  height: pxToVw(2)
+                  border-radius: pxToVw(2)
+                  background: rgb(205, 199, 255)
+
+                > span
+                  color: rgb(255, 203, 107)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(12)
+                  font-weight: 700
+
+      > .rightBlock
+        width: pxToVw(1285)
+        height: 100%
+        display: flex
+        align-items: flex-start
+        justify-content: flex-end
+        flex-direction: column
+        gap: pxToVw(20)
+
+        > .lastRatio
+          width: pxToVw(1200)
+          height: pxToVw(44)
+          display: flex
+          align-items: center
+          justify-content: flex-start
+          gap: pxToVw(10)
+          position: relative
+
+          > .shadow
+            width: pxToVw(883)
+            height: pxToVw(44)
+            position: absolute
+            top: 0
+            right: 0
+            background: linear-gradient(268.70deg, rgb(20, 16, 39) 5.779%,rgba(38, 33, 74, 0) 49.943%)
+
+          > .cellRatio
+            width: pxToVw(85)
+            height: pxToVw(35)
+            display: flex
+            align-items: center
+            justify-content: center
+            border-radius: pxToVw(8)
+            background: rgb(76, 188, 132)
+
+            > span
+              color: rgb(255, 255, 255)
+              font-family: "GothamPro", sans-serif
+              font-size: pxToVw(12)
+              font-weight: 400
+
+        > .game
+          width: pxToVw(1210)
+          height: pxToVw(570)
+          display: flex
+          align-items: center
+          justify-content: center
+          overflow: hidden
+          position: relative
+
+          > img
+            width: 100%
+            height: 100%
+            object-fit: cover
+
+          > .gameWindow
+            width: pxToVw(1180)
+            height: pxToVw(500)
+            position: absolute
+            bottom: 8%
+            left: 4%
+            box-sizing: border-box
+            border-left: pxToVw(2) solid rgba(56, 51, 94, 0.3)
+            border-bottom: pxToVw(2) solid rgba(56, 51, 94, 0.3)
+
+            > .currentRatio
+              width: auto
+              height: pxToVw(75)
+              display: flex
+              align-items: center
+              justify-content: flex-start
+              gap: pxToVw(10)
+              position: absolute
+              top: 35%
+              left: 50%
+              transform: translateX(-50%)
+
+              > .xBlock
+                width: pxToVw(66)
+                height: pxToVw(66)
+                display: flex
+                align-items: center
+                justify-content: center
+                border-radius: pxToVw(15)
+                background: rgb(148, 74, 245)
+                margin-top: pxToVw(10)
+                text-align: center
+
+                > span
+                  color: rgb(255, 255, 255)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(64)
+                  font-weight: 800
+                  text-transform: uppercase
+
+              > span
+                color: rgb(148, 74, 245)
+                font-family: "GothamPro", sans-serif
+                font-size: pxToVw(96)
+                font-weight: 900  
+
+            > .gameProcess
+              width: 100%
+              height: 100%
+              position: relative
+              
+              .trajectoryCanvas
+                position: absolute
+                width: 100%
+                height: 100%
+                left: 0
+                top: 0
+                z-index: 1
+              
+              .playerCharacter
+                width: pxToVw(250)
+                height: pxToVw(250)
+                position: absolute
+                bottom: 0
+                left: 0
+                z-index: 2
+                will-change: transform
+                transform: translate(0, 0)
+
+        > .makingBets
+          width: pxToVw(1188)
+          height: pxToVw(196)
+          display: flex
+          align-items: center
+          justify-content: space-between
+
+          > .makingBet
+            width: pxToVw(587)
+            height: pxToVw(196)
+            display: flex
+            align-items: flex-start
+            justify-content: center
+            border-radius: pxToVw(25)
+            background: rgb(31, 24, 65)
+            position: relative
+            box-sizing: border-box
+            padding: pxToVw(11) pxToVw(25) 0
+
+            > .autoStroke
+              width: 100%
+              height: pxToVw(37)
+              display: flex
+              align-items: center
+              justify-content: space-between
+
+              > .autoStrokeBlock
+                height: 100%
+                display: flex
+                align-items: center
+                justify-content: center
+                gap: pxToVw(28)
+
+                > .autoStrokeCell
+                  height: 100%
+                  display: flex
+                  align-items: center
+                  justify-content: flex-start
+                  gap: pxToVw(8)
+
+                  &.active
+                    > .autoStrokeMarkBlock
+                      > .autoStrokeMark
+                        opacity: 1
+                    > span
+                      color: rgb(255, 255, 255)
+
+                  > .autoStrokeMarkBlock
+                    width: pxToVw(33)
+                    height: pxToVw(33)
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    border-radius: pxToVw(10)
+                    background: rgb(28, 22, 58)
+                    cursor: pointer
+
+                    > .autoStrokeMark
+                      width: pxToVw(25.46)
+                      height: pxToVw(25.46)
+                      border-radius: pxToVw(10)
+                      background: rgb(38, 30, 77)
+                      opacity: 0
+                      transition: opacity 0.2s ease
+
+                  > span
+                    color: rgba(255, 255, 255, 0.3)
+                    font-family: "GothamPro", sans-serif
+                    font-size: pxToVw(12)
+                    font-weight: 400
+                    transition: color 0.2s ease
+
+              > .inputRatio
+                width: pxToVw(224)
+                height: pxToVw(37)
+                display: flex
+                align-items: center
+                justify-content: center
+                border-radius: pxToVw(15)
+                background: rgb(27, 21, 55)
+
+                > input
+                  all: unset
+                  width: 100%
+                  height: 100%
+                  color: rgb(255, 255, 255)
+                  font-family: "GothamPro", sans-serif
+                  font-size: pxToVw(14)
+                  font-weight: 400
+                  text-align: center
+
+                  &::-webkit-outer-spin-button,
+                  &::-webkit-inner-spin-button
+                    -webkit-appearance: none
+                    margin: 0
+
+                  &::placeholder
+                    color: rgba(255, 255, 255, 0.3)
+
+            > .betBlock
+              width: 100%
+              height: pxToVw(139)
+              display: flex
+              align-items: center
+              justify-content: flex-start
+              position: absolute
+              bottom: 0
+              left: 0
+              z-index: 2
+              border-radius: pxToVw(20) pxToVw(20) pxToVw(25) pxToVw(25)
+              background: rgb(42, 32, 82)
+              box-sizing: border-box
+              padding-left: pxToVw(15)
+              gap: pxToVw(17)
+
+              > .betRegular
+                width: pxToVw(283)
+                height: pxToVw(109)
+                display: flex
+                flex-direction: column
+                gap: pxToVw(2)
+
+                > .topRegular
+                  width: pxToVw(283)
+                  height: pxToVw(46)
+                  display: flex
+                  align-items: center
+                  justify-content: center
+                  border-radius: pxToVw(15) pxToVw(15) 0 0
+                  background: rgb(27, 21, 59)
+                  gap: pxToVw(5)
+
+                  > .valueBlock
+                    width: pxToVw(191)
+                    height: pxToVw(26)
+                    display: flex
+                    align-items: center
+                    justify-content: flex-end
+                    border-radius: pxToVw(8)
+                    background: rgb(31, 24, 65) 
+                    gap: pxToVw(10)
+
+                    > input
+                      all: unset
+                      width: 50%
+                      height: 100%
+                      color: rgb(255, 255, 255)
+                      font-family: "GothamPro", sans-serif
+                      font-size: pxToVw(12)
+                      font-weight: 700
+
+                      &::-webkit-outer-spin-button,
+                      &::-webkit-inner-spin-button
+                        -webkit-appearance: none
+                        margin: 0
+
+                      &::placeholder
+                        color: rgba(255, 255, 255, 0.3)
+
+                    > .coinsBlock
+                      width: pxToVw(74)
+                      height: pxToVw(26)
+                      display: flex
+                      align-items: center
+                      justify-content: center
+                      border-radius: pxToVw(8)
+                      background: rgb(34, 30, 66)
+
+                      > span
+                        color: rgba(255, 255, 255, 0.3)
+                        font-family: "GothamPro", sans-serif
+                        font-size: pxToVw(12)
+                        font-weight: 700
+
+                  > .changeBlock
+                    width: pxToVw(26)
+                    height: pxToVw(26)
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    border-radius: pxToVw(8)
+                    background: rgb(36, 28, 75)
+
+                    > span
+                      color: rgb(205, 199, 255)
+                      font-family: "GothamPro", sans-serif
+                      font-size: pxToVw(12)
+                      font-weight: 700
+
+                > .bottomRegular
+                  width: 100%
+                  height: pxToVw(61)
+                  display: flex
+                  align-items: center
+                  justify-content: center
+                  border-radius: 0 0 pxToVw(15) pxToVw(15)
+                  background: rgb(27, 21, 59)
+                  gap: pxToVw(5)
+
+                  > .plusCell
+                    width: pxToVw(60)
+                    height: pxToVw(33)
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    border-radius: pxToVw(8)
+                    background: rgb(36, 28, 75)
+                    transition: background 0.2s ease
+                    cursor: pointer
+
+                    &:hover
+                      background: rgb(36, 28, 75, 0.5)
+
+                    &:active
+                      background: rgb(36, 28, 75, 0.8)
+
+                    > span
+                      color: rgb(205, 199, 255)
+                      font-family: "GothamPro", sans-serif
+                      font-size: pxToVw(12)
+                      font-weight: 700
+
+              > .betButtonBlock
+                width: pxToVw(242)
+                display: flex
+                align-items: center
+                justify-content: flex-end
+                align-self: flex-end
+                flex-direction: column
+                gap: pxToVw(10)
+
+                > .betButton
+                  width: pxToVw(242)
+                  height: pxToVw(109)
+                  display: flex
+                  align-items: center
+                  justify-content: center
+                  border-radius: pxToVw(15)
+                  background: rgb(27, 21, 59)
+
+                  > .betButtonWrapper
+                    width: pxToVw(232)
+                    height: pxToVw(99)
+                    cursor: pointer
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    box-sizing: border-box
+                    border: pxToVw(1) solid rgba(255, 255, 255, 0.16)
+                    border-radius: pxToVw(13)
+                    background: linear-gradient(208.21deg, rgb(109, 47, 195) 17.686%,rgb(164, 72, 245) 116.356%)
+                    position: relative
+                    overflow: hidden
+
+                    &::before
+                      content: ""
+                      position: absolute
+                      top: 0
+                      left: 0
+                      right: 0
+                      bottom: 0
+                      border-radius: inherit
+                      background: linear-gradient(90.00deg, rgb(109, 47, 195),rgb(164, 72, 245) 100%)
+                      opacity: 0
+                      transition: opacity 0.4s ease
+                      z-index: 1
+
+                    &:hover::before
+                      opacity: 1
+
+                    &::after
+                      content: ""
+                      position: absolute
+                      top: 0
+                      left: 0
+                      right: 0
+                      bottom: 0
+                      border-radius: inherit
+                      background: linear-gradient(160.00deg, rgb(109, 47, 195),rgb(164, 72, 245) 100%)
+                      opacity: 0
+                      transition: opacity 0.4s ease
+                      z-index: 2
+
+                    &:active::after
+                      opacity: 1
+
+                    > span
+                      color: rgb(255, 255, 255)
+                      font-family: "GothamPro", sans-serif
+                      font-size: pxToVw(18)
+                      font-weight: 700
+                      z-index: 3
+
+                > .rect
+                  width: pxToVw(139)
+                  height: pxToVw(5)
+                  background: rgb(255, 255, 255)
+                  border-radius: pxToVw(10) pxToVw(10) 0 0
+                  background: linear-gradient(90.00deg, rgb(109, 47, 195),rgb(164, 72, 245) 100%)
+                  

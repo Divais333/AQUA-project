@@ -1,0 +1,69 @@
+@import @styles/mixins.sass
+
+#documents
+	.fib
+		background-image: url('../images/badge.png')
+		background-repeat: no-repeat
+		background-size: contain
+		background-position: center
+
+		@include fluid("width", 1017)
+		@include fluid("height", 474)
+		@include fluid("padding-right", 34)
+		@include fluid("padding-left", 534)
+		@include fluid("padding-top", 133)
+		@include fluid("padding-bottom", 57)
+
+		display: flex
+		flex-direction: column
+		justify-content: flex-start
+		align-items: flex-start
+
+		&-photocard
+			@include fluid("max-width", 442)
+
+			display: flex
+			flex-direction: row
+			justify-content: flex-start
+			align-items: center
+
+			&-image
+				background-repeat: no-repeat
+				background-size: contain
+				background-position: center
+
+				@include fluid("width", 126)
+				@include fluid("height", 140)
+				@include fluid("border-radius", 6)
+			&-name
+				@include fluid("margin-left", 12)
+
+				.fib-text-title
+					@include fluid("inline-size", 296)
+					overflow: hidden
+
+				.fib-text-subtitle
+					@include fluid("inline-size", 296)
+					overflow: hidden
+
+		&-text
+			display: flex
+			flex-direction: column
+			justify-content: center
+			align-items: flex-start
+
+			@include fluid("margin-top", 16)
+			&-title
+				font-weight: 500
+				@include fluid("font-size", 16)
+				@include fluid("line-height", 18)
+				letter-spacing: 0.15em
+				color: rgba(43, 43, 43, 0.5)
+			&-subtitle
+				font-weight: 600
+				@include fluid("font-size", 24)
+				@include fluid("line-height", 29)
+				letter-spacing: 0.105em
+				color: #343434
+		&-text:first-of-type
+			margin-top: 0

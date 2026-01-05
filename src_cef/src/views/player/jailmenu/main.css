@@ -1,0 +1,318 @@
+.jailmenuaqua {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 44.4444vh;
+    border-radius: 0.9259vh;
+    background: rgb(240, 238, 240);
+}
+
+.jailmenuaqua .jailhead {
+    width: 38.8889vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 2.8704vh;
+}
+
+.jailmenuaqua .bginfouser {
+    width: 38.8889vh;
+    height: 10.3704vh;
+    margin-top: 2.8704vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 0.9259vh;
+    background: rgb(231, 227, 229);
+}
+
+.jailmenuaqua h1 {
+    width: 38.8889vh;
+    color: rgba(8, 14, 24, 0.4);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 1.9444vh;
+}
+
+.jailmenuaqua .bginput {
+    width: 38.8889vh;
+    height: 4.4444vh;
+    margin-top: 1.2037vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgb(215, 212, 214);
+    border-radius: 0.5556vh;
+    background: rgb(231, 227, 229);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.jailmenuaqua .bginput1 {
+    width: 38.8889vh;
+    height: 4.4444vh;
+    margin-top: 1.2037vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgb(215, 212, 214);
+    border-radius: 0.5556vh;
+    background: rgb(231, 227, 229);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.jailmenuaqua .btns {
+    width: 38.8889vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2.5926vh;
+    margin-bottom: 2.7778vh;
+}
+
+.jailmenuaqua .jailhead img {
+    width: 5vh;
+    height: 5vh;
+    margin-right: 1.9444vh;
+}
+
+.jailmenuaqua .jailhead .jhname {
+    margin-right: auto;
+}
+
+.jailmenuaqua .jailhead .closed {
+    position: absolute;
+    width: 2.2222vh;
+    height: 2.2222vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(8, 14, 24, 0.2);
+    border-radius: 0.3704vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 2.7778vh;
+    right: 2.7778vh;
+}
+
+.jailmenuaqua .jailhead .jhname h1 {
+    width: auto;
+    color: rgb(8, 14, 24);
+    font-family: Proxima Nova;
+    font-size: 1.6852vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin: 0;
+}
+
+.jailmenuaqua .jailhead .jhname p {
+    color: rgba(8, 14, 24, 0.4);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 0.6481vh;
+}
+
+.jailmenuaqua .jailhead .closed p {
+    color: rgba(8, 14, 24, 0.2);
+    font-family: SF Pro Display;
+    font-size: 1.3889vh;
+    font-weight: 400;
+    line-height: 1.6667vh;
+    letter-spacing: 0.0463vh;
+    text-align: center;
+}
+
+.jailmenuaqua .bginfouser img {
+    margin-left: 1.8519vh;
+    margin-right: 1.8519vh;
+    width: 6.6667vh;
+    height: 6.6667vh;
+}
+
+.jailmenuaqua .bginfouser .iuser {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.jailmenuaqua .bginfouser .iuser h1 {
+    color: rgb(8, 14, 24);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    width: auto;
+    margin: 0;
+}
+
+.jailmenuaqua .bginfouser .iuser .dopinfo {
+    margin-top: 0.6481vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.jailmenuaqua .bginfouser .iuser .dopinfo p {
+    margin-top: 0.5556vh;
+    width: 14.2593vh;
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    color: rgba(8, 14, 24, 0.4);
+}
+
+.jailmenuaqua .bginfouser .iuser .dopinfo p b {
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    color: rgb(8, 14, 24);
+}
+
+.jailmenuaqua .bginput input {
+    color: rgb(8, 14, 24);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+    background: none;
+    border: none;
+    outline: none;
+    margin-left: 1.5741vh;
+    margin-right: auto;
+}
+
+.jailmenuaqua .bginput p {
+    margin-right: 1.5741vh;
+    color: rgba(8, 14, 24, 0.4);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: right;
+}
+
+.jailmenuaqua .bginput1 input {
+    width: 35.1852vh;
+    color: rgb(8, 14, 24);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    background: none;
+    border: none;
+    outline: none;
+    margin-left: 1.5741vh;
+    margin-right: auto;
+}
+
+.jailmenuaqua .btns .btnj {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18.7963vh;
+    height: 3.8889vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgb(215, 212, 214);
+    border-radius: 0.5556vh;
+    background: rgb(231, 227, 229);
+}
+
+.jailmenuaqua .btns .btnj p {
+    color: rgba(8, 14, 24, 0.4);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.jailmenuaqua p,h1 {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.jailmenuaqua .btns .btnj:hover {
+    background: #1772D9;
+}
+
+.jailmenuaqua .btns .btnj:hover p {
+    color: #fff;
+}
+
+.jailmenuaqua .rangeusejail {
+    display: flex;
+    width: 38.8889vh;
+    margin-top: 1.9444vh;
+}
+
+.jailmenuaqua .rangeusejail p {
+    font-family: 'Proxima Nova';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1.2963vh;
+    line-height: 1.5741vh;
+    color: #080E18;
+}
+
+.jailmenuaqua .rangeusejail svg {
+    width: 3.4259vh;
+    height: 1.8519vh;
+    margin-left: auto;
+}
+
+.jailmenuaqua input.range[type="range"] {
+    -webkit-appearance: none;
+}
+  
+.jailmenuaqua .bginput input.range {
+    position: absolute;
+    margin-top: 4.537vh;
+    width: 38.8889vh;
+    margin-left: 0;
+}
+
+.jailmenuaqua .bginput input.range[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 1.6667vh;
+    width: 1.6667vh;
+    border-radius: 50%;
+    border: 0.0926vh solid #1772D9;
+    background: #fff;
+    box-shadow: 0 0 0.1852vh 0 #555;
+    transition: background .3s ease-in-out;
+  }

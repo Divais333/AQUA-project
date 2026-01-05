@@ -1,0 +1,2202 @@
+﻿{
+  "1": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 361,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 3000
+  },
+  "2": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 322,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1500
+  },
+  "3": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 360,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 3000
+  },
+  "4": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 359,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 3000
+  },
+  "5": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 358,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 3100
+  },
+  "6": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 352,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 2500
+  },
+  "7": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 351,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "8": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 350,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "9": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 349,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "10": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 348,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "14": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 344,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "15": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 343,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "16": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 342,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "18": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 340,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "19": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 339,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "20": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 338,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "21": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 337,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "27": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 331,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "28": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 330,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "30": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 328,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "31": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 327,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "32": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 326,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "33": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 325,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "34": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 324,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "37": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 321,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "38": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 320,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "39": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 319,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "40": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 318,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "41": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 317,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "42": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 316,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "43": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 315,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "44": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 314,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "45": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 313,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "47": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 311,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "48": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 310,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "49": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 309,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "54": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 304,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "55": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 303,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "56": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 302,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "60": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 298,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "62": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 296,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "64": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 294,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "65": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 293,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "68": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 290,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "69": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 289,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "71": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 287,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "72": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 286,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "75": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 283,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "76": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 282,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "77": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 281,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "78": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 280,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "80": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 278,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "82": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 276,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "84": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 274,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "85": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 273,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "86": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 272,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "87": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 271,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "92": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 266,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "96": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 262,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "97": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 261,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "98": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 260,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "99": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 259,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "101": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 257,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "102": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 256,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "105": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 253,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "113": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 245,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "114": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 244,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "115": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 243,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "120": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 238,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "121": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 237,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "122": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 236,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "124": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 234,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "125": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 233,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "130": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 228,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "131": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 227,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "132": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 226,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "133": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 225,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "134": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 224,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "135": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 223,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "136": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 222,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "137": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 221,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "138": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 220,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "139": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -1,
+    "Name": "Маска",
+    "Description": "Донатная маска",
+    "Variation": 219,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "140": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -5,
+    "Name": "Рюкзак",
+    "Description": "Донатный рюкзак",
+    "Variation": 126,
+    "Textures": [
+      0,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 1500
+  },
+  "141": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -5,
+    "Name": "Рюкзак",
+    "Description": "Донатный рюкзак",
+    "Variation": 128,
+    "Textures": [
+      0,
+      1,
+      2
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "142": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 243,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "143": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 191,
+    "Textures": [
+      0,
+      1,
+      2
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "144": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 197,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "145": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 198,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "146": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 199,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "147": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 200,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "148": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 227,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "150": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 236,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "151": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 237,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "152": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 238,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "153": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 239,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "154": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 240,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "155": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 242,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "156": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 245,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "157": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 290,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "158": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 291,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "159": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 292,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "160": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 293,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "161": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 294,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "162": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 295,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "163": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 296,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "164": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 297,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "165": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 298,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "166": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 299,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "167": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 300,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "168": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 301,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "169": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 302,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "170": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 303,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "171": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 304,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "172": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 305,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "173": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 306,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "174": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 307,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "175": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 308,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "176": {
+    "Rarity": 2,
+    "RarityName": "Pink",
+    "ItemId": -7,
+    "Name": "Акссесуар",
+    "Description": "Донатный акссесуар",
+    "Variation": 309,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "182": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная неоная одежда",
+    "Variation": 696,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "183": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 469,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "184": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 557,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "185": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -4,
+    "Name": "Низ",
+    "Description": "Донатная нижняя одежда",
+    "Variation": 265,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "186": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -4,
+    "Name": "Низ",
+    "Description": "Донатная нижняя одежда",
+    "Variation": 295,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "Gender": true,
+    "Price": 1000
+  },
+  "187": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 638,
+    "Textures": [
+      0
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "188": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 631,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "189": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 486,
+    "Textures": [
+      0,
+      1
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "190": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 657,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "Gender": true,
+    "Price": 200
+  },
+  "191": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 498,
+    "Textures": [
+      0,
+      1,
+      2
+    ],
+    "Gender": true,
+    "Price": 400
+  },
+  "192": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -11,
+    "Name": "Верх",
+    "Description": "Донатная верхняя одежда",
+    "Variation": 473,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "Gender": true,
+    "Price": 400
+  },
+  "193": {
+    "Rarity": 3,
+    "RarityName": "Yellow",
+    "ItemId": -4,
+    "Name": "Низ",
+    "Description": "Донатная нижняя одежда",
+    "Variation": 176,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "Gender": true,
+    "Price": 500
+  },
+  "194": {
+    "Rarity": 4,
+    "RarityName": "Red",
+    "ItemId": -6,
+    "Name": "Обувь",
+    "Description": "Донатная обувь",
+    "Variation": 184,
+    "Textures": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Gender": true,
+    "Price": 500
+  }
+}

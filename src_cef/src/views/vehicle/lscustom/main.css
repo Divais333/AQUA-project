@@ -1,0 +1,344 @@
+.lscpika {
+    position: absolute;
+    left: 0vh;
+    top: 0vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+}
+
+.lscpika .lscpclosed {
+    position: absolute;
+    top: 3.2407vh;
+    right: 3.7037vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.lscpika .lscpdesc {
+    position: absolute;
+    top: 8.1481vh;
+    right: 3.7037vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.lscpika .lscpleft {
+    position: absolute;
+    top: 6.0185vh;
+    left: 4.4444vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 35.1852vh;
+    border-radius: 0.9259vh;
+    background: #1B1B1B;
+}
+
+.lscpika .lscpright {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: 24.2593vh;
+    right: 3.7037vh;
+    top: 20.8333vh;
+}
+
+.lscpika .listitemlsc {
+    position: absolute;
+    bottom: -35vh;
+    left: 86vh;
+    display: flex;
+    flex-direction: column;
+    height: 98.537vh;
+    max-height: 98.537vh;
+    width: 17.8148vh;
+    overflow: auto;
+    transform: rotate(270deg);
+}
+
+.lscpika .listitemlsc::-webkit-scrollbar {
+  width: 0.5vh; /* в основном для вертикальных полос прокрутки */
+}
+.lscpika .listitemlsc::-webkit-scrollbar-thumb { /* плашка-бегунок */
+  background: #FF9900;
+  border-radius: 0.5vh;
+}
+.lscpika .listitemlsc::-webkit-scrollbar-track { /* фон */
+  background: #33333300;
+}
+
+.lscpika .lscpclosed p {
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0vh 0vh 0.6481vh rgba(255, 255, 255, 0.25);
+    font-family: Gilroy;
+    font-size: 1.1111vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.3889vh; /* 125% */
+    letter-spacing: 0.0667vh;
+}
+
+.lscpika .lscpclosed b {
+    color: #FFF;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 1.3889vh; /* 107.143% */
+    letter-spacing: 0.0778vh;
+    border-radius: 0.2778vh;
+    background: #C92A2A;
+    padding: 0.7407vh 0.9259vh;
+    box-shadow: 0vh 0.5556vh 2.037vh 0vh rgba(201, 42, 42, 0.50);
+    margin-left: 0.8333vh;
+}
+
+.lscpika .lscpdesc p {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0vh 0vh 0.6481vh rgba(255, 255, 255, 0.25);
+    font-family: Gilroy;
+    font-size: 1.1111vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0556vh;
+    margin-bottom: 1.3889vh;
+}
+
+.lscpika .lscpdesc p svg {
+    width: 1.2963vh;
+    height: 1.7593vh;
+    margin-left: 0.8333vh;
+}
+
+.lscpika .lscpleft .lscplhead {
+    display: flex;
+    width: 100%;
+    height: 14.4444vh;
+    border-bottom: 0.0926vh solid rgba(255, 255, 255, 0.05);
+    background: rgba(255, 255, 255, 0.02);
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.8519vh;
+}
+
+.lscpika .lscpleft h1 {
+    color: #FFF;
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.1037vh;
+    margin-left: 3.8889vh;
+    margin-right: auto;
+}
+
+.lscpika .lscpleft span {
+    color: rgba(255, 255, 255, 0.50);
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-left: 3.8889vh;
+    margin-right: auto;
+    margin-top: 0.7407vh;
+}
+
+.lscpika .lscpleft .lscplist {
+    margin-top: 1.8519vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 2.3148vh;
+    max-height: 55vh;
+    overflow: auto;
+    width: 31.5556vh;
+}
+
+.lscpika .lscpleft .lscplist::-webkit-scrollbar {
+    width: 0.2vh; /* в основном для вертикальных полос прокрутки */
+    height: 0vh;
+  }
+  .lscpika .lscpleft .lscplist::-webkit-scrollbar-thumb { /* плашка-бегунок */
+    background: #FF9900;
+  }
+  .lscpika .lscpleft .lscplist::-webkit-scrollbar-track { /* фон */
+    background: #33333300;
+  }
+
+
+    
+
+
+.lscpika .lscpleft .lscplist .lscprblock {
+    max-width: 30.5556vh;
+    max-height: 4.537vh;
+    min-width: 30.5556vh;
+    min-height: 4.537vh;
+    border-radius: 0.5556vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.lscpika .lscpleft .lscplist .lscprblock p {
+    color: #FFF;
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.1037vh;
+    margin-left: 1.2037vh;
+}
+
+.lscpika .lscpright .infocar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.lscpika .lscpright .infocar .infocarblock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 0.6vh;
+}
+
+.lscpika .lscpright .infocar .infocarblock p {
+    color: #FFF;
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 95.5%; /* 1.238vh */
+    margin-left: 0.463vh;
+}
+
+.lscpika .lscpright .infocar .infocarblock .icbbar {
+    margin-top: 0.1852vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.lscpika .lscpright .infocar .infocarblock .icbbar svg {
+    width: 1.4815vh;
+    height: 1.2963vh;
+    margin-left: -0.3704vh;
+    fill: #fff;
+    opacity: 0.1;
+}
+
+.lscpika .listitemlsc .itemlsc {
+    transform: rotate(90deg);
+    width: 14.8148vh;
+    min-height: 14.9069vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 0.5556vh;
+    background-color: rgba(27, 27, 27, 0.70) !important;
+    background: url();
+    background-size: cover;
+    margin-bottom: 1.6667vh;
+}
+
+.lscpika .listitemlsc .itemlsc p {
+    color: #FFF;
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.1111vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+    margin-top: 0.6481vh;
+}
+
+.lscpika .listitemlsc .itemlsc img.itemlsc1 {
+    width: 7.4074vh;
+    height: 7.4074vh;
+    top: 3.5vh;
+    position: absolute;
+}
+
+.lscpika .listitemlsc .itemlsc span {
+    width: 6.3889vh;
+    height: 3.2407vh;
+    border-radius: 0.2778vh;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.1111vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+    position: absolute;
+    top: 10.4741vh;
+    left: 9.3vh;
+}
+
+.lscpika p, h1 {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.lscpika .lscpleft .lscplist .lscprblock:hover {
+    background: #FF9900;
+}
+
+.lscpika .lscpleft .lscplist .lscprblock.active {
+    background: #FF9900;
+}
+
+.lscpika .lscpright .infocar .infocarblock .icbbar svg.\31 00 {
+    fill: #FF9900;
+    filter: drop-shadow(0vh 0vh 0.9259vh rgba(255, 88, 10, 0.55));
+    opacity: 1;
+}
+
+.lscpika .listitemlsc .itemlsc:hover {
+    background-color: rgba(27, 27, 27, 1) !important;
+}
+
+.lscpika .listitemlsc .itemlsc:hover span {
+    color: #fff;
+    background: #FF9900;
+}
+
+.lscpika .listitemlsc .itemlsc.active span {
+    color: #fff;
+    background: #FF9900;
+}
+
+.lscpika .listitemlsc .itemlsc.active {
+    background-color: rgba(27, 27, 27, 1) !important;
+}

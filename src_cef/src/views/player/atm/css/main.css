@@ -1,0 +1,518 @@
+@keyframes rightmenu1 {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+
+.atmaqua {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 86.5741vh;
+    height: 54.537vh;
+    border-radius: 1.3889vh;
+    background: rgb(13, 16, 21);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.atmaqua h1,b,p,span {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.atmaqua .headmenu {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 1.8519vh;
+}
+
+.atmaqua .menuatm {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.atmaqua .headmenu img {
+    width: 20.3704vh;
+    height: 4.9074vh;
+}
+
+.atmaqua .headmenu .infouser {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 4.4444vh;
+    margin-left: auto;
+}
+
+.atmaqua .headmenu .infouser .info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.atmaqua .headmenu .infouser img {
+    margin-left: 1.2963vh;
+    width: 3.8889vh;
+    height: 3.8889vh;
+}
+
+.atmaqua .headmenu .infouser .info .name {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.atmaqua .headmenu .infouser .info .moneynal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.atmaqua .headmenu .infouser .info .name p {
+    color: rgb(130, 130, 130);
+    font-family: Proxima Nova;
+    font-size: 1.2037vh;
+    font-weight: 600;
+    line-height: 1.4815vh;
+    text-align: right;
+}
+
+.atmaqua .headmenu .infouser .info .moneynal span {
+    font-family: Proxima Nova;
+    font-size: 1.2037vh;
+    font-weight: 600;
+    line-height: 1.4815vh;
+    text-align: right;
+    color: rgb(2, 206, 255);
+    margin-right: 0.463vh;
+}
+
+.atmaqua .headmenu .infouser .info .moneynal p {
+    font-family: Proxima Nova;
+    font-size: 1.2037vh;
+    font-weight: 600;
+    line-height: 1.4815vh;
+    text-align: right;
+    color: rgb(255, 255, 255);
+}
+
+.atmaqua .menuatm .leftmenu {
+    margin-left: 4.7222vh;
+    width: 48.3333vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.atmaqua .menuatm .rightmenu {width: 28.7963vh;margin-right: 4.7222vh;display: flex;flex-direction: column;justify-content: flex-start;align-items: center;}
+
+.atmaqua .menuatm .leftmenu .imgatm {
+    margin-top: 7.3148vh;
+    animation: rightmenu1 0.6s ease-in-out;
+}
+
+.atmaqua .menuatm .leftmenu .imgatm svg {width: 27.7778vh;height: 27.7778vh;}
+
+.atmaqua .menuatm .rightmenu h1 {
+    width: 100%;
+    color: rgb(162, 162, 162);
+    font-family: Proxima Nova;
+    font-size: 1.0185vh;
+    font-weight: 600;
+    line-height: 1.2037vh;
+    letter-spacing: 0%;
+    text-align: left;
+    padding-left: 0.8333vh;
+    margin-top: 1.8519vh;
+    margin-bottom: 0.6481vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser {
+    width: 28.7963vh;
+    height: 14.9287vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 1.0537vh;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.atmaqua .menuatm .rightmenu .atmlistbtn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 1.6667vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .balanccard {width: 100%;display: flex;flex-direction: row;align-items: center;justify-content: flex-start;margin-top: auto;margin-bottom: auto;}
+
+.atmaqua .menuatm .rightmenu .carduser .infocard {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 1.0185vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard .logocard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1.5741vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard .typecard {
+    margin-right: 1.5741vh;
+    margin-left: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard .logocard p {
+    font-family: Proxima Nova;
+    font-size: 1.5639vh;
+    font-weight: 600;
+    line-height: 1.9444vh;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-style: italic;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard .logocard p b {
+    font-family: Proxima Nova;
+    font-size: 1.5639vh;
+    font-weight: 600;
+    line-height: 1.9444vh;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgb(2, 206, 255);
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard .typecard p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.2074vh;
+    font-weight: 600;
+    line-height: 1.4815vh;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-right: 0.6481vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .headcard .typecard svg {
+    width: 2.6852vh;
+    height: 1.7593vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .balanccard span {
+    margin-left: 1.5741vh;
+    font-family: Proxima Nova;
+    font-size: 2.5472vh;
+    font-weight: 600;
+    line-height: 3.1481vh;
+    letter-spacing: 0%;
+    text-align: left;
+    color: rgb(2, 206, 255);
+}
+
+.atmaqua .menuatm .rightmenu .carduser .balanccard p {
+    font-family: Proxima Nova;
+    font-size: 2.5472vh;
+    font-weight: 600;
+    line-height: 3.1481vh;
+    letter-spacing: 0%;
+    text-align: left;
+    color: rgb(255, 255, 255);
+    margin-left: 0.9259vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .infocard .usercard {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-left: 1.5741vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .infocard .codecard {
+    margin-left: auto;
+    margin-right: 1.5741vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .infocard .usercard p {
+    color: rgb(139, 139, 139);
+    font-family: Proxima Nova;
+    font-size: 0.8333vh;
+    font-weight: 600;
+    line-height: 0.8333vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .infocard .usercard span {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.0546vh;
+    font-weight: 600;
+    line-height: 1.2963vh;
+    text-align: left;
+    margin-top: 0.2778vh;
+}
+
+.atmaqua .menuatm .rightmenu .carduser .infocard .codecard p {
+    color: rgb(64, 64, 64);
+    font-family: Proxima Nova;
+    font-size: 1.0546vh;
+    font-weight: 600;
+    line-height: 1.2963vh;
+    letter-spacing: 0%;
+    text-align: right;
+}
+
+.atmaqua .menuatm .rightmenu .atmlistbtn .blockbtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28.7963vh;
+    height: 3.5185vh;
+    border-radius: 0.463vh;
+    background: rgba(255, 255, 255, 0.02);
+    margin-bottom: 0.5556vh;
+}
+
+.atmaqua .menuatm .rightmenu .atmlistbtn .blockbtn p {
+    color: rgb(124, 124, 127);
+    font-family: Proxima Nova;
+    font-size: 1.2037vh;
+    font-weight: 600;
+    line-height: 1.2037vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.atmaqua .headline {
+    margin-top: 1.0185vh;
+    width: 82.1296vh;
+    height: 0.0926vh;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.15) 49.35%, rgba(255, 255, 255, 0) 101.75%);
+    margin-bottom: 0.9259vh;
+}
+
+.atmaqua .menuatm .rightmenu .atmlistbtn .blockbtn:hover {
+    border-radius: 0.463vh;
+    background: linear-gradient(96.47deg, rgb(2, 206, 255) -20.666%,rgb(31, 170, 203) 112.101%);
+}
+
+.atmaqua .menuatm .rightmenu .atmlistbtn .blockbtn:hover p {
+    color: #fff;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 6.6667vh;
+    animation: rightmenu1 0.6s ease-in-out;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 h1 {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 2.2222vh;
+    font-weight: 600;
+    line-height: 2.6852vh;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balance {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balancedop {
+    margin-top: 0.9259vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 31.6667vh;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm {
+    margin-top: 1.8519vh;
+    width: 31.6667vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balance h1 {
+    margin-top: 1.5741vh;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.3889vh;
+    font-weight: 600;
+    line-height: 1.6667vh;
+    letter-spacing: 3%;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balance p {
+    margin-top: 1.0185vh;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 2.2222vh;
+    font-weight: 600;
+    line-height: 2.6852vh;
+    letter-spacing: 3%;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balance span {
+    margin-top: 1.5741vh;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 3%;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balance input {
+    margin-top: 0.9259vh;
+    width: 31.6667vh;
+    height: 5vh;
+    border-radius: 0.7407vh;
+    background: rgba(255, 255, 255, 0.03);
+    border: none;
+    outline: none;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 3%;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balancedop p {
+    width: 100%;
+    color: rgb(124, 124, 127);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 3%;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.0185vh;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .balancedop p span {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 3%;
+    text-align: right;
+    margin-left: auto;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtny {
+    width: 15.7407vh;
+    height: 4.537vh;
+    border-radius: 0.2778vh;
+    background: rgba(255, 255, 255, 0.03);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtnn {
+    width: 15.7407vh;
+    height: 4.537vh;
+    border-radius: 0.2778vh;
+    background: rgba(255, 255, 255, 0.03);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtnn p {
+    color: rgb(124, 124, 127);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 3%;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtny p {
+    color: rgb(124, 124, 127);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 3%;
+    text-align: center;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtny:hover {
+    background: linear-gradient(180.00deg, rgb(130, 196, 78),rgb(118, 184, 66) 100%);
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtny:hover p {
+    color: #fff;
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtnn:hover {
+    background: rgb(255, 110, 110);
+}
+
+.atmaqua .menuatm .leftmenu .inputmenu2 .btnatm .blockbtnn:hover p {
+    color: #fff;
+}

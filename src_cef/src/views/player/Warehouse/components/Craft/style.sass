@@ -1,0 +1,220 @@
+@use "sass:math"
+
+$base: 1080
+
+@function pxToVh($px)
+  @return math.div($px, $base) * 100vh
+
+.Craft
+  width: 100%
+  height: 100%
+  display: flex
+  align-items: center
+  justify-content: flex-start
+  user-select: none
+  flex-direction: column
+  gap: pxToVh(36)
+
+  > .title
+    display: flex
+    flex-direction: column
+    gap: pxToVh(8)
+    align-self: flex-start
+
+    > .category
+      color: rgba(255, 255, 255, 0.38)
+      font-family: "ProximaNova"
+      font-size: pxToVh(14)
+      font-weight: 400
+
+    > .name
+      color: rgb(255, 255, 255)
+      font-family: "ProximaNova"
+      font-size: pxToVh(20)
+      font-weight: 700
+
+  > .info
+    width: 100%
+    height: pxToVh(28)
+    display: flex
+    align-items: center
+    gap: pxToVh(30)
+
+    > .cell
+      flex: 1
+      height: 100%
+      display: flex
+      align-items: center
+      justify-content: flex-start
+      gap: pxToVh(8)
+
+      > .icon
+        width: pxToVh(21)
+        height: pxToVh(21)
+
+      > .textInfo
+        display: flex
+        flex-direction: column
+        justify-content: space-between
+        align-items: flex-start
+
+        > .name
+          color: rgba(255, 255, 255, 0.38)
+          font-family: "ProximaNova"
+          font-size: pxToVh(11)
+          font-weight: 400
+
+        > .value
+          color: rgb(255, 255, 255)
+          font-family: "ProximaNova"
+          font-size: pxToVh(12)
+          font-weight: 700
+
+  > .buttons
+    width: 100%
+    height: pxToVh(45)
+    display: flex
+    align-items: center
+    justify-content: flex-start
+    gap: pxToVh(11)
+
+    > .button
+      flex: 1
+      height: 100%
+      display: flex
+      align-items: center
+      justify-content: center
+      box-sizing: border-box
+      border: pxToVh(1) solid rgba(45, 45, 45, 0.99)
+      border-radius: pxToVh(6)
+      background: rgb(36, 36, 36)
+      cursor: pointer
+      transition: all 0.2s ease
+
+      &:hover
+        background: rgb(48, 48, 48)
+
+      &:active
+        border: pxToVh(1) solid rgba(255, 255, 255, 0.11)
+        background: rgb(72, 86, 249)
+
+        > span
+          color: rgb(255, 255, 255)
+      > span
+        color: rgba(255, 255, 255, 0.38)
+        font-family: "ProximaNova"
+        font-size: pxToVh(12)
+        font-weight: 600
+  
+  > .scrollBarBlock
+    width: 100%
+    display: flex
+    flex-direction: column
+    gap: pxToVh(8)
+
+    > .description
+      display: flex
+      align-items: center
+      gap: pxToVh(8)
+      height: pxToVh(21)
+
+      > .title
+        color: rgba(255, 255, 255, 0.38)
+        font-family: "ProximaNova"
+        font-size: pxToVh(14)
+        font-weight: 600
+
+      > .value
+        color: rgb(255, 255, 255)
+        font-family: "ProximaNova"
+        font-size: pxToVh(14)
+        font-weight: 600
+
+      > .icon
+        margin-left: pxToVh(6)
+        width: pxToVh(21)
+        height: pxToVh(21)
+
+    > .scrollBar
+      width: 100%
+      height: pxToVh(29)
+      border-radius: pxToVh(6)
+      display: flex
+      align-items: center
+      justify-content: space-between
+
+      > .slider
+        width: pxToVh(263)
+        height: pxToVh(9)
+        border-radius: pxToVh(7)
+        background: rgb(44, 44, 44)
+        display: flex
+        align-items: center
+        justify-content: flex-start
+        cursor: pointer
+
+        > .activeSlider
+          width: pxToVh(100)
+          height: pxToVh(5)
+          border-radius: pxToVh(7)
+          background: rgb(255, 255, 255)
+          display: flex
+          align-items: center
+          justify-content: flex-end
+          gap: pxToVh(10)
+
+          > .slider
+            width: pxToVh(13)
+            height: pxToVh(13)
+            border-radius: 50%
+            border: pxToVh(3) solid rgb(255, 255, 255)
+            background: rgb(26, 26, 26)
+            position: absolute
+            transform: translateX(50%)
+
+      > .inputBlock
+        height: 100%
+        width: pxToVh(37)
+        display: flex
+        align-items: center
+        justify-content: center
+        box-sizing: border-box
+        padding: 0 pxToVh(7)
+        border-radius: pxToVh(6)
+        background: rgb(44, 44, 44)
+
+        > input
+          all: unset
+          width: 100%
+          height: 100%
+          text-align: center
+          color: rgba(255, 255, 255, 0.55)
+          font-family: "ProximaNova"
+          font-size: pxToVh(12)
+          font-weight: 600
+
+  > .accept
+    margin-top: auto
+    width: 100%
+    height: pxToVh(45)
+    display: flex
+    align-items: center
+    justify-content: center
+    box-sizing: border-box
+    border: pxToVh(1) solid rgba(255, 255, 255, 0.1)
+    border-radius: pxToVh(6)
+    background: rgb(72, 86, 249)
+    cursor: pointer
+    transition: all 0.2s ease
+
+    &:hover
+      background: rgb(60, 72, 207)
+
+    &:active
+      background: rgb(48, 60, 189)
+
+    > span
+      color: rgb(255, 255, 255)
+      font-family: "ProximaNova"
+      font-size: pxToVh(12)
+      font-weight: 600

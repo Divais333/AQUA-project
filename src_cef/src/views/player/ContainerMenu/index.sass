@@ -1,0 +1,1018 @@
+@import @styles/mixins.sass
+.containers
+    position: absolute
+    width: 100%
+    height: 100%
+    top: 0
+    left: 0
+    font-family: ProximaNova
+    display: flex
+    justify-content: center
+    align-items: center
+    color: #000
+    .containers-main 
+        @include fluid("width", 1200)
+        @include fluid("height", 800)
+        @include fluid("border-radius", 15)
+        background-color: #f5f5f5
+        display: flex
+        flex-direction: row
+        .container-info
+            @include fluid("width", 720)
+            @include fluid("max-width", 45)
+            @include fluid("min-width", 720)
+            @include fluid("border-width", 1)
+            border-right: solid #dadada
+            display: flex
+            flex-direction: column
+            .container-image
+                @include fluid("height", 240)
+                background-image: url(https://cdn.majestic-files.com/public/master/static/img/containers/background.png)
+                background-size: cover
+                background-position: bottom
+                background-repeat: no-repeat
+                display: flex
+                justify-content: center
+                align-items: center
+                .container-image__picture
+                    @include fluid("width", 394)
+                    @include fluid("height", 160)
+                    pointer-events: none
+            .container-metadata
+                @include fluid("padding-left", 30)
+                @include fluid("padding-right", 30)
+                @include fluid("padding-top", 25)
+                @include fluid("padding-bottom", 30)
+                @include fluid("border-width", 1)
+                border-bottom: solid var(--main-border, #dadada)
+                .bet-fields
+                    @include fluid("margin-top", 14)
+                    width: 100%
+                    display: flex
+                    justify-content: space-between
+                    flex-direction: row
+                    .row-block
+                        display: flex
+                        flex-direction: row
+                        .bet-fields__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: #060606
+                            opacity: .5
+                            margin-right: .375rem
+                        .bet-fields__value
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                .title-data
+                    width: 100%
+                    display: flex
+                    align-items: center
+                    justify-content: space-between
+                    flex-direction: row
+                    .title-data__title
+                        font-weight: 700
+                        font-style: normal
+                        @include fluid("font-size", 18)
+                        color: #060606
+                        text-transform: uppercase
+                    .title-data-info
+                        @include fluid("padding-left", 8)
+                        @include fluid("padding-right", 8)
+                        @include fluid("padding-top", 6)
+                        @include fluid("padding-bottom", 6)
+                        @include fluid("gap", 8)
+                        @include fluid("border-width", 1)
+                        border: solid var(--main-border, #dadada)
+                        @include fluid("border-radius", 6)
+                        display: flex
+                        align-items: center
+                        flex-direction: row
+                        .title-data-info__image
+                            @include fluid("width", 16)
+                            @include fluid("height", 16)
+                            pointer-events: none
+                        .title-data-info__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: #060606
+            .container-content
+                @include fluid("max-height", 449)
+                @include fluid("height", 449)
+                @include fluid("padding-left", 30)
+                @include fluid("padding-right", 0)
+                @include fluid("padding-top", 30)
+                @include fluid("padding-bottom", 30)
+                flex-wrap: wrap
+                overflow-y: overlay
+                &::-webkit-scrollbar
+                    @include fluid("width", 4)
+                    background-color: #dadada
+                &::-webkit-scrollbar-thumb
+                    background-color: #1d6fc0
+                .container-content__title
+                    font-weight: 500
+                    font-style: normal
+                    @include fluid("font-size", 14)
+                    color: #060606
+                    opacity: .5
+                .prizes-list
+                    flex-wrap: wrap
+                    @include fluid("margin-top", 20)
+                    display: flex
+                    flex-direction: row
+
+                .prize-container
+                    @include fluid("margin-right", 10)
+                    @include fluid("margin-bottom", 10)
+                    @include fluid("width", 213.33)
+                    @include fluid("max-width", 213.33)
+                    @include fluid("height", 146)
+                    @include fluid("border-width", 1)
+                    border: solid #dadada
+                    @include fluid("border-radius", 6)
+                    background-color: #fff
+                    position: relative
+                    overflow: hidden
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    flex-direction: column
+                    transition: transform 0.3s ease, box-shadow 0.3s ease // Smooth transition for the whole container
+
+                    &.gold
+                        .color-indicator
+                            background-color: #feb336
+                            box-shadow: 0 0 8rem 4rem rgba(254, 179, 54, .25)
+                    &.red
+                        .color-indicator
+                            background-color: #e81c3f
+                            box-shadow: 0 0 8rem 4rem rgba(232, 28, 63, .25)
+                    &.purple
+                        .color-indicator
+                            background-color: #5e47ff
+                            box-shadow: 0 0 8rem 4rem rgba(94, 71, 255, .25)
+                    &.blue
+                        .color-indicator
+                            background-color: #77b5fe
+                            box-shadow: 0 0 8rem 4rem rgba(119, 181, 254, .25)
+                    &.gray
+                        .color-indicator
+                            background-color: #d6d6d6
+                            box-shadow: 0 0 8rem 4rem hsla(0, 0%, 84%, .25)
+
+                    &:hover
+                        .prize-container__picture
+                            transform: scale(1.1) // Zoom in image on hover
+
+                    .color-indicator
+                        position: absolute
+                        @include fluid("top", 14)
+                        @include fluid("left", 14)
+                        @include fluid("width", 18)
+                        @include fluid("height", 4)
+                        @include fluid("border-radius", 100)
+
+                    .prize-container__picture
+                        @include fluid("width", 146)
+                        @include fluid("height", 72)
+                        -o-object-fit: cover
+                        object-fit: cover
+                        -o-object-position: center
+                        object-position: center
+                        pointer-events: none
+                        transition: transform 0.3s ease // Smooth transition for scaling effect
+                        display: block // Prevents spacing issues below image
+
+                    .prize-container__title
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: rgba(6, 6, 6, .75)
+                        @include fluid("margin-top", 20)
+                        white-space: nowrap
+                        width: 75%
+                        text-overflow: ellipsis
+                        overflow: hidden
+                        text-align: center
+
+        .trades
+            @include fluid("width", 480)
+            @include fluid("max-width", 480)
+            @include fluid("min-width", 480)
+            height: 100%
+            display: flex
+            flex-direction: column
+            .trades-header
+                @include fluid("padding-left", 30)
+                @include fluid("padding-right", 30)
+                @include fluid("padding-top", 30)
+                @include fluid("padding-bottom", 30)
+                @include fluid("min-height", 122)
+                width: 100%
+                .header-title
+                    width: 100%
+                    display: flex
+                    justify-content: space-between
+                    flex-direction: row
+                    .row-block
+                        display: flex
+                        align-items: center
+                        flex-direction: row
+                        .header-title__title
+                            font-weight: 900
+                            font-style: normal
+                            @include fluid("font-size", 18)
+                            color: #060606
+                            text-transform: uppercase
+                            @include fluid("margin-right", 14)
+                    .close-block
+                        @include fluid("gap", 12)
+                        cursor: pointer
+                        display: flex
+                        align-items: center
+                        flex-direction: row
+                        .close-block__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: #060606
+                        .close-block__key
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: #fff
+                            background-color: #1d6fc0
+                            padding: 0 .5rem
+                            @include fluid("border-radius", 3)
+                            @include fluid("height", 30)
+                            @include fluid("border-width", 1)
+                            border: solid #1d6fc0
+                            transition: .2s ease
+                            transition-property: background-color, colors
+                            display: flex
+                            justify-content: center
+                            align-items: center
+                            &:hover
+                                background: none
+                                color: #1d6fc0
+                .bet-data
+                    @include fluid("margin-top", 14)
+                    width: 100%
+                    display: flex
+                    justify-content: space-between
+                    flex-direction: row
+                    .bet-data__title
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: #060606
+                        opacity: .5
+                    .bet-data__value
+                        font-weight: 700
+                        font-style: normal
+                        @include fluid("font-size", 18)
+                        color: #1d6fc0
+        .trades-body
+            height: 100%
+            @include fluid("border-width", 1)
+            border-top: solid #dadada
+            border-bottom: solid #dadada
+            @include fluid("max-height", 574)
+            padding: 1.875rem
+            @include fluid("gap", 20)
+            overflow: overlay
+            @include fluid("min-width", 420)
+            width: 100%
+            display: flex
+            flex-direction: column
+            .chat-element
+                display: flex
+                align-items: center
+                flex-direction: row
+                &.people .chat-cell
+                    padding: .875rem
+                    @include fluid("width", 360)
+                    background-color: #fff
+                    @include fluid("border-radius", 6)
+                    @include fluid("border-width", 1)
+                    border: solid #dadada
+                    .cell-header
+                        width: 100%
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        flex-direction: row
+                        .row-block
+                            display: flex
+                            flex-direction: row
+                            .cell-header__title-name
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: #060606
+                            .cell-header__title-id
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: #060606
+                                opacity: .5
+                                @include fluid("margin-left", 6)
+                        .cell-header__title-date
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 12)
+                            color: #060606
+                            opacity: .35
+                    .cell-body
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        @include fluid("margin-top", 10)
+                        display: flex
+                        flex-direction: row
+                        .highlighted
+                            @include fluid("margin-left", 5)
+                            color: #1d6fc0
+                &.you 
+                    justify-content: flex-end
+                    .chat-cell
+                        justify-content: flex-end
+                        border-left: .25rem solid #1d6fc0
+                        padding: .875rem
+                        @include fluid("width", 360)
+                        background-color: #fff
+                        @include fluid("border-radius", 6)
+                        border: .0625rem solid #dadada
+                        display: flex
+                        flex-direction: column
+                        .cell-header
+                            width: 100%
+                            display: flex
+                            align-items: center
+                            justify-content: space-between
+                            flex-direction: row
+                            .row-block
+                                display: flex
+                                flex-direction: row
+                                .cell-header__title-name
+                                    font-weight: 500
+                                    font-style: normal
+                                    @include fluid("font-size", 14)
+                                    color: #060606
+                            .cell-header__title-date
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 12)
+                                color: #060606
+                                opacity: .35
+                        .cell-body
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            @include fluid("margin-top", 10)
+                            display: flex
+                            flex-direction: row
+                            .highlighted
+                                @include fluid("margin-left", 5)
+                                color: #1d6fc0
+                &.timeadd
+                    .line
+                        @include fluid("height", 1)
+                        background-color: #060606
+                        opacity: .15
+                        width: 100%
+                    .time-container
+                        margin: 0 .875rem
+                        @include fluid("gap", 6)
+                        @include fluid("min-width", 227)
+                        display: flex
+                        align-items: center
+                        flex-direction: row
+                        .time-container__icon
+                            @include fluid("width", 16)
+                            @include fluid("height", 16)
+                            pointer-events: none
+                        .time-container__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("height", 14)
+                            color: rgba(6, 6, 6, .35)
+                            white-space: nowrap
+                            display: flex
+                            .highlighted
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                white-space: nowrap
+                                color: rgba(6, 6, 6, .5)
+                                margin-left: .2vw
+        .trades-footer
+            @include fluid("min-height", 104)
+            padding: 1.875rem
+            @include fluid("gap", 14)
+            width: 100%
+            display: flex
+            flex-direction: row
+            .footer-button-place-bet
+                background-color: #1a6fc4
+                @include fluid("border-radius", 6)
+                @include fluid("gap", 10)
+                cursor: pointer
+                transition: background-color .2s ease
+                height: 100%
+                width: 100%
+                display: flex
+                align-items: center
+                justify-content: center
+                flex-direction: row
+                &:hover
+                    background-color: #1860a9
+                .footer-button__picture
+                    @include fluid("width", 16)
+                    @include fluid("height", 16)
+                    pointer-events: none
+                .footer-button__title
+                    color: #fff
+                    font-weight: 500
+                    font-style: normal
+                    @include fluid("font-size", 14)
+            .footer-button-leave
+                @include fluid("width", 128)
+                @include fluid("border-radius", 6)
+                background-color: #eaeaea
+                @include fluid("border-width", 1)
+                border: solid #dadada
+                @include fluid("gap", 10)
+                cursor: pointer
+                transition: background-color .2s ease
+                height: 100%
+                display: flex
+                align-items: center
+                justify-content: center
+                flex-direction: row
+                &:hover
+                    background-color: #fff
+                .footer-button__picture
+                    @include fluid("width", 16)
+                    @include fluid("height", 16)
+                    pointer-events: none
+                .footer-button__title
+                    color: #060606
+                    opacity: .5
+                    font-weight: 500
+                    font-style: normal
+                    @include fluid("font-size", 14)
+    .modal-window
+        background-color: rgba(0, 0, 0, .4)
+        position: absolute
+        left: 0
+        top: 0
+        display: flex
+        justify-content: center
+        align-items: center
+        width: 100%
+        height: 100%
+        .modal-container
+            @include fluid("width", 540)
+            height: -moz-fit-content
+            height: fit-content
+            padding: 1.875rem
+            @include fluid("border-radius", 15)
+            background-color: #f5f5f5
+            display: flex
+            flex-direction: column
+            .modal-header
+                display: flex
+                align-items: center
+                justify-content: space-between
+                flex-direction: row
+                .modal-header__title
+                    font-weight: 700
+                    font-style: normal
+                    @include fluid("font-size", 16)
+                    text-transform: uppercase
+                .close-modal-block
+                    @include fluid("width", 24)
+                    @include fluid("height", 24)
+                    @include fluid("border-radius", 5)
+                    @include fluid("border-width", 1)
+                    border: solid #dadada
+                    cursor: pointer
+                    transition: background-color .2s ease
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    &:hover
+                        background-color: #1a6fc4
+                        svg 
+                            g
+                                path
+                                    stroke: #f5f5f5
+                    svg
+                        @include fluid("width", 11)
+                        @include fluid("height", 11)
+                        g 
+                            path
+                                stroke: rgba(33, 33, 33, .5)
+                                transition: stroke .2s ease
+            .modal-body
+                @include fluid("margin-top", 30)
+                width: 100%
+                display: flex
+                flex-direction: column
+                .data-blocks
+                    @include fluid("gap", 14)
+                    width: 100%
+                    display: flex
+                    flex-direction: column
+                    .container-data
+                        width: 100%
+                        display: flex
+                        justify-content: space-between
+                        flex-direction: row
+                        .container-data__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: rgba(6, 6, 6, .5)
+                        .container-data__value
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: #060606
+                            &.red
+                                color: #df6565
+                .bet-size
+                    @include fluid("margin-top", 30)
+                    display: flex
+                    flex-direction: column
+                    .bet-input-container
+                        margin-top: .875rem
+                        height: 3.25rem
+                        border: .0625rem solid #dadada
+                        background-color: #efefef
+                        border-radius: .375rem
+                        padding: 0 1rem
+                        position: relative
+                        width: 100%
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        flex-direction: row
+                        .bet-block
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 16)
+                            display: flex
+                            .bet-block__sign
+                                color: rgba(6, 6, 6, .5)
+                            .bet-block__value
+                                color: #060606
+                                @include fluid("margin-left", 6)
+                        .bet-step
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: rgba(6, 6, 6, .5)
+                            display: flex
+                            flex-direction: row
+                        .rangeSlider
+                            position: absolute
+                            @include fluid("bottom", -18.2)
+                            @include fluid("left", -12.8)
+                            width: 100% !important
+                            padding: 0 !important
+                            @include fluid("height", 4)
+                            user-select: none
+                            display: block
+                            -webkit-tap-highlight-color: rgba(0, 0, 0, 0)
+                            background: none
+                            .rangeHandle
+                                @include fluid("width", 18)
+                                @include fluid("height", 18)
+                                border-radius: 50%
+                                background-color: #fff
+                                @include fluid("border-width", 2)
+                                border: solid #1d6fc0 !important
+                                cursor: pointer
+                                box-shadow: 0 .125rem .75rem 0 rgba(0, 0, 0, .1)
+                                top: .1vw
+                                &::before
+                                    border-radius: none
+                                    box-shadow: none !important
+                                .rangeNub
+                                    border-radius: none
+                                    background: none !important
+                            .rangeBar
+                                height: .1vw
+                                background: #1d6fc0
+                    .bet-size__title
+                        font-weight: 500
+                        font-style: normal
+                        @include fluid("font-size", 14)
+                        color: rgba(6, 6, 6, .5)
+                    .pay-sum
+                        @include fluid("margin-top", 30)
+                        display: flex
+                        justify-content: space-between
+                        flex-direction: row
+                        .pay-sum__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: rgba(6, 6, 6, .5)
+                        .pay-sum__value
+                            font-weight: 900
+                            font-style: normal
+                            @include fluid("font-size", 18)
+                            color: #1a6fc4
+                    .payment-buttons
+                        @include fluid("margin-top", 22)
+                        @include fluid("gap", 14)
+                        width: 100%
+                        display: flex
+                        justify-content: space-between
+                        flex-direction: row
+                        .payment-button
+                            @include fluid("border-radius", 6)
+                            background-color: #1a6fc4
+                            @include fluid("height", 44)
+                            @include fluid("gap", 10)
+                            cursor: pointer
+                            transition: background-color .2s ease
+                            display: flex
+                            justify-content: center
+                            align-items: center
+                            width: 100%
+                            flex-direction: row
+                            &:hover
+                                background-color: #1860a9
+                            .payment-button__image
+                                @include fluid("width", 16)
+                                @include fluid("height", 16)
+                                pointer-events: none
+                            .payment-button__title
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: #fff
+                    .warning
+                        @include fluid("margin-top", 30)
+                        @include fluid("border-width", 30)
+                        background-color: #efefef
+                        padding: 1rem
+                        @include fluid("border-radius", 12)
+                        display: flex
+                        flex-direction: column
+                        .warning-header
+                            @include fluid("gap", 6)
+                            display: flex
+                            align-items: center
+                            flex-direction: row
+                            .warning-header__picture
+                                @include fluid("width", 16)
+                                @include fluid("height", 16)
+                                pointer-events: none
+                            .warning-header__title
+                                font-weight: 900
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                text-transform: uppercase
+                                color: #1d6fc0
+                        .warning__text
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 12)
+                            @include fluid("margin-top", 15)
+                            color: rgba(6, 6, 6, .5)
+
+    .modal-window_winer
+            background-color: rgba(0, 0, 0, .4)
+            position: absolute
+            left: 0
+            top: 0
+            display: flex
+            justify-content: center
+            align-items: center
+            width: 100%
+            height: 100%
+            .modal-container
+                @include fluid("width", 540)
+                height: -moz-fit-content
+                height: fit-content
+                padding: 1.875rem
+                @include fluid("border-radius", 15)
+                background-color: #f5f5f5
+                display: flex
+                flex-direction: column
+                .modal-header
+                    display: flex
+                    align-items: center
+                    justify-content: space-between
+                    flex-direction: row
+                    .modal-header__title
+                        font-weight: 700
+                        font-style: normal
+                        @include fluid("font-size", 16)
+                        text-transform: uppercase
+                    .close-modal-block
+                        @include fluid("width", 24)
+                        @include fluid("height", 24)
+                        @include fluid("border-radius", 5)
+                        @include fluid("border-width", 1)
+                        border: solid #dadada
+                        cursor: pointer
+                        transition: background-color .2s ease
+                        display: flex
+                        justify-content: center
+                        align-items: center
+                        &:hover
+                            background-color: #1a6fc4
+                            svg 
+                                g
+                                    path
+                                        stroke: #f5f5f5
+                        svg
+                            @include fluid("width", 11)
+                            @include fluid("height", 11)
+                            g 
+                                path
+                                    stroke: rgba(33, 33, 33, .5)
+                                    transition: stroke .2s ease
+                .modal-body
+                    @include fluid("margin-top", 30)
+                    width: 100%
+                    display: flex
+                    flex-direction: column
+                    .data-blocks
+                        @include fluid("gap", 14)
+                        width: 100%
+                        display: flex
+                        flex-direction: column
+                        .container-data
+                            width: 100%
+                            display: flex
+                            justify-content: space-between
+                            flex-direction: row
+                            .container-data__title
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: rgba(6, 6, 6, .5)
+                            .container-data__value
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: #060606
+                                &.red
+                                    color: #df6565
+                    .bet-size
+                        @include fluid("margin-top", 30)
+                        display: flex
+                        flex-direction: column
+                        .bet-input-container
+                            margin-top: .875rem
+                            height: 3.25rem
+                            border: .0625rem solid #dadada
+                            background-color: #efefef
+                            border-radius: .375rem
+                            padding: 0 1rem
+                            position: relative
+                            width: 100%
+                            display: flex
+                            align-items: center
+                            justify-content: space-between
+                            flex-direction: row
+                            .bet-block
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 16)
+                                display: flex
+                                .bet-block__sign
+                                    color: rgba(6, 6, 6, .5)
+                                .bet-block__value
+                                    color: #060606
+                                    @include fluid("margin-left", 6)
+                            .bet-step
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: rgba(6, 6, 6, .5)
+                                display: flex
+                                flex-direction: row
+                            .rangeSlider
+                                position: absolute
+                                @include fluid("bottom", -18.2)
+                                @include fluid("left", -12.8)
+                                width: 100% !important
+                                padding: 0 !important
+                                @include fluid("height", 4)
+                                user-select: none
+                                display: block
+                                -webkit-tap-highlight-color: rgba(0, 0, 0, 0)
+                                background: none
+                                .rangeHandle
+                                    @include fluid("width", 18)
+                                    @include fluid("height", 18)
+                                    border-radius: 50%
+                                    background-color: #fff
+                                    @include fluid("border-width", 2)
+                                    border: solid #1d6fc0 !important
+                                    cursor: pointer
+                                    box-shadow: 0 .125rem .75rem 0 rgba(0, 0, 0, .1)
+                                    top: .1vw
+                                    &::before
+                                        border-radius: none
+                                        box-shadow: none !important
+                                    .rangeNub
+                                        border-radius: none
+                                        background: none !important
+                                .rangeBar
+                                    height: .1vw
+                                    background: #1d6fc0
+                        .bet-size__title
+                            font-weight: 500
+                            font-style: normal
+                            @include fluid("font-size", 14)
+                            color: rgba(6, 6, 6, .5)
+                        .pay-sum
+                            @include fluid("margin-top", 30)
+                            display: flex
+                            justify-content: space-between
+                            flex-direction: row
+                            .pay-sum__title
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 14)
+                                color: rgba(6, 6, 6, .5)
+                            .pay-sum__value
+                                font-weight: 900
+                                font-style: normal
+                                @include fluid("font-size", 18)
+                                color: #1a6fc4
+                        .payment-buttons
+                            @include fluid("margin-top", 22)
+                            @include fluid("gap", 14)
+                            width: 100%
+                            display: flex
+                            justify-content: space-between
+                            flex-direction: row
+                            .payment-button
+                                @include fluid("border-radius", 6)
+                                background-color: #1a6fc4
+                                @include fluid("height", 44)
+                                @include fluid("gap", 10)
+                                cursor: pointer
+                                transition: background-color .2s ease
+                                display: flex
+                                justify-content: center
+                                align-items: center
+                                width: 100%
+                                flex-direction: row
+                                &:hover
+                                    background-color: #1860a9
+                                .payment-button__image
+                                    @include fluid("width", 16)
+                                    @include fluid("height", 16)
+                                    pointer-events: none
+                                .payment-button__title
+                                    font-weight: 500
+                                    font-style: normal
+                                    @include fluid("font-size", 14)
+                                    color: #fff
+                        .warning
+                            @include fluid("margin-top", 30)
+                            @include fluid("border-width", 30)
+                            background-color: #efefef
+                            padding: 1rem
+                            @include fluid("border-radius", 12)
+                            display: flex
+                            flex-direction: column
+                            .warning-header
+                                @include fluid("gap", 6)
+                                display: flex
+                                align-items: center
+                                flex-direction: row
+                                .warning-header__picture
+                                    @include fluid("width", 16)
+                                    @include fluid("height", 16)
+                                    pointer-events: none
+                                .warning-header__title
+                                    font-weight: 900
+                                    font-style: normal
+                                    @include fluid("font-size", 14)
+                                    text-transform: uppercase
+                                    color: #1d6fc0
+                            .warning__text
+                                font-weight: 500
+                                font-style: normal
+                                @include fluid("font-size", 12)
+                                @include fluid("margin-top", 15)
+                                color: rgba(6, 6, 6, .5)                            
+
+
+
+
+
+.prizes-list-wrapper
+    flex-wrap: wrap
+    @include fluid("margin-top", 20)
+    display: flex
+    flex-direction: row
+    justify-content: center
+    align-items: center
+
+.prizes-item
+    @include fluid("margin-right", 10)
+    @include fluid("margin-bottom", 10)
+    @include fluid("width", 213.33)
+    @include fluid("max-width", 213.33)
+    @include fluid("height", 146)
+    @include fluid("border-width", 1)
+    border: solid #dadada
+    @include fluid("border-radius", 6)
+    background-color: #fff
+    position: relative
+    overflow: hidden
+    display: flex
+    justify-content: center
+    align-items: center
+    flex-direction: column
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1)
+    transition: transform 0.3s, box-shadow 0.3s
+
+    &:hover
+        transform: scale(1.05)
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15)
+
+    &.gold
+        .color-indicator
+            background-color: #feb336
+            box-shadow: 0 0 8rem 4rem rgba(254, 179, 54, 0.25)
+    
+    &.red
+        .color-indicator
+            background-color: #e81c3f
+            box-shadow: 0 0 8rem 4rem rgba(232, 28, 63, 0.25)
+    
+    &.purple
+        .color-indicator
+            background-color: #5e47ff
+            box-shadow: 0 0 8rem 4rem rgba(94, 71, 255, 0.25)
+    
+    &.blue
+        .color-indicator
+            background-color: #77b5fe
+            box-shadow: 0 0 8rem 4rem rgba(119, 181, 254, 0.25)
+    
+    &.gray
+        .color-indicator
+            background-color: #d6d6d6
+            box-shadow: 0 0 8rem 4rem hsla(0, 0%, 84%, 0.25)
+
+    .color-indicator
+        position: absolute
+        @include fluid("top", 14)
+        @include fluid("left", 14)
+        @include fluid("width", 18)
+        @include fluid("height", 4)
+        @include fluid("border-radius", 100)
+        border: 1px solid rgba(0, 0, 0, 0.2)
+
+.prizes-item__img-container
+    position: relative
+    overflow: hidden
+    display: flex
+    justify-content: center
+    align-items: center
+    flex-direction: column
+    padding: 0 // Removed padding around the image to avoid extra space
+
+.prizes-item__img
+    @include fluid("width", 146)
+    @include fluid("height", 72)
+    -o-object-fit: cover
+    object-fit: cover
+    -o-object-position: center
+    object-position: center
+    pointer-events: none
+    border-radius: 5px
+    display: block // Remove potential line-height issues from inline images
+    margin: 0 // Ensure no margin around the image
+
+.prizes-item__title
+    font-weight: 500
+    font-style: normal
+    @include fluid("font-size", 14)
+    color: rgba(6, 6, 6, 0.75)
+    @include fluid("margin-top", 20)
+    white-space: nowrap
+    width: 75%
+    text-overflow: ellipsis
+    overflow: hidden
+    text-align: center
+    border-top: 1px solid #dadada
+    padding-top: 10px

@@ -1,0 +1,509 @@
+.gta5devgun {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0vh;
+    left: 0vh;
+    background: url(https://gta5ghost.eu/cdn/cdn/cloud/cloud/business/gunshop/gunimg/bg.png);
+    background-size: cover;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.gta5devgun .headgun {
+    width: 100%;
+    height: 9.4444vh;
+    background: #131312;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.gta5devgun .menugun .leftlistgun {width: 37.037vh;height: 90.5556vh;background: #111;display: flex;justify-content: flex-start;align-items: center;flex-direction: column;padding-top: 1.9444vh;}
+
+.gta5devgun .menugun .rightitemgun {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 87.9vh;
+    height: 90.5556vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gta5devgun .headgun img.logogun {
+    width: 30.0926vh;
+    height: 3.9815vh;
+    margin-left: 3.5185vh;
+}
+
+.gta5devgun .headgun .categorgun {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 8.1481vh;
+}
+
+.gta5devgun .headgun .closedgun {display: flex;flex-direction: row;align-items: center;justify-content: flex-end;margin-right: 4.6296vh;}
+
+.gta5devgun .headgun .categorgun .blockgun {
+    width: 11.8519vh;
+    height: 3.7037vh;
+    border-radius: 1.8519vh;
+    background: #2A2A2A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.1111vh;
+}
+
+.gta5devgun .headgun .categorgun .blockgun p {
+    color: #C1C1C1;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.gta5devgun .headgun .closedgun p {
+    color: #FFF;
+    text-align: right;
+    font-family: "SF Pro Display";
+    font-size: 1.3889vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0833vh;
+    margin-right: 0.8333vh;
+}
+
+.gta5devgun .headgun .closedgun b {
+    color: #FFF;
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.2037vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.0722vh;
+    border-radius: 0.1852vh;
+    background: #E44532;
+    padding: 0.5556vh 0.6481vh;
+}
+
+.gta5devgun .menugun .leftlistgun .blockitem {
+    width: 31.6667vh;
+    height: 17.963vh;
+    border-radius: 0.7407vh;
+    background: #1B1B1B;
+    margin-bottom: 1.2963vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.gta5devgun .menugun .leftlistgun .blockitem h1 {
+    color: #FFF;
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0648vh;
+    margin-top: 1.3889vh;
+    margin-left: 1.3889vh;
+    margin-right: auto;
+}
+
+.gta5devgun .menugun .leftlistgun .blockitem img.itemgun {
+    width: 27.7778vh;
+    height: 10.5994vh;
+    margin-top: 0.7407vh;
+}
+
+.gta5devgun .menugun .leftlistgun .blockitem span {
+    color: #FFF;
+    text-shadow: 0vh 0vh 0.3704vh rgba(255, 255, 255, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.6667vh;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.1vh;
+    margin-top: 0.3241vh;
+    margin-left: auto;
+    margin-right: 1.3889vh;
+}
+
+.gta5devgun .menugun .rightitemgun h1 {color: #FFF;text-shadow: 0vh 0.3704vh 0.3704vh rgba(0, 0, 0, 0.25);font-family: "SF Pro Display";font-size: 1.8519vh;font-style: normal;font-weight: 600;line-height: normal;letter-spacing: 0.0926vh;margin-top: 2.7778vh;}
+
+.gta5devgun .menugun .rightitemgun img.itemgunselect {
+    width: 60.6641vh;
+    height: 23.1481vh;
+    margin-top: 23.5185vh;
+}
+
+.gta5devgun .menugun .rightitemgun p {
+    margin-top: 9.3519vh;
+    color: #FFF;
+    text-align: center;
+    text-shadow: 0vh 0.3704vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: Gilroy;
+    font-size: 1.6667vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.gta5devgun .menugun .rightitemgun span {
+    color: rgba(255, 255, 255, 0.30);
+    text-align: center;
+    text-shadow: 0vh 0.3704vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+    margin-top: 0.6481vh;
+}
+
+.gta5devgun .menugun .rightitemgun .price {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    margin-top: 2.5vh;
+    margin-left: auto;
+    margin-right: 3.6111vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 87.9vh;
+    margin-top: 2.1296vh;
+}
+
+.gta5devgun .menugun .rightitemgun .price p {
+    margin-top: 0vh;
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0vh 0.3704vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 159.5%; /* 2.363vh */
+    letter-spacing: 0.0889vh;
+}
+
+.gta5devgun .menugun .rightitemgun .price b {
+    color: #FFF;
+    font-family: "SF Pro Display";
+    font-size: 1.8519vh;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 159.5%;
+    letter-spacing: 0.1111vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .leftig {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-around;
+    width: 54.4444vh;
+    margin-right: auto;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-end;
+    margin-right: 3.6111vh;
+}
+
+
+.gta5devgun .menugun .rightitemgun .infogun .leftig .blockstatgun p {
+    color: #FFF;
+    text-align: center;
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 95.5%; /* 1.238vh */
+    margin-top: 0vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .leftig .blockstatgun .statgunbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: nowrap;
+    margin-right: -0.2778vh;
+    margin-top: 0.3704vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .leftig .blockstatgun .statgunbar svg {
+    width: 4.4259vh;
+    height: 2.2037vh;
+    position: relative;
+    margin-left: -1.5778vh;
+    fill: #fff;
+    opacity: 0.1;
+}
+
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buygun {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    margin-left: 1.1111vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buygun .btnbuygun {
+    width: 22.963vh;
+    height: 4.6296vh;
+    border-radius: 0.463vh;
+    background: #2B2B2B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.1111vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buygun .btnbuygun p {
+    margin-top: 0vh;
+    color: #C1C1C1;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo svg {
+    width: 4.6296vh;
+    height: 4.6296vh;
+    margin-right: 1.0185vh;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo input {
+    width: 9.3419vh;
+    height: 4.6296vh;
+    border-radius: 0.5556vh;
+    background: rgba(27, 27, 27, 0.50);
+    border: none;
+    color: #FFF;
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.8519vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.1111vh;
+    outline: none;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .ammo-total {
+    margin-left: 1.0185vh;
+    color: #C1C1C1;
+    font-family: Gilroy;
+    font-size: 1.1111vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .ammo-price {
+    margin-left: 1.0185vh;
+    color: rgba(193, 193, 193, 0.65);
+    font-family: Gilroy;
+    font-size: 0.9259vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .btnbuy {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1.0185vh;
+    width: 10.2513vh;
+    height: 4.6296vh;
+    border-radius: 0.463vh;
+    background: #2B2B2B;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .btnbuy p {
+    margin-top: 0vh;
+    color: #C1C1C1;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .btnbuy.disabled {
+    pointer-events: none;
+    opacity: 0.35;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .btnbuy.disabled p {
+    color: rgba(193, 193, 193, 0.45);
+}
+
+.gta5devgun p,h1 {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.gta5devgun .headgun .categorgun .blockgun:hover {
+    border-radius: 1.8519vh;
+    background: #009EFF;
+    box-shadow: 0vh 0vh 0.9259vh 0vh rgba(0, 158, 255, 0.50);
+}
+
+.gta5devgun .headgun .categorgun .blockgun:hover p {
+    color: #FFF;
+}
+
+.gta5devgun .headgun .categorgun .blockgun.active {
+    border-radius: 1.8519vh;
+    background: #009EFF;
+    box-shadow: 0vh 0vh 0.9259vh 0vh rgba(0, 158, 255, 0.50);
+}
+
+.gta5devgun .headgun .categorgun .blockgun.active p {
+    color: #fff;
+}
+
+.menugun {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.gta5devgun .menugun .leftlistgun .blockitem:hover {
+    border-radius: 0.7407vh;
+    background: #009EFF;
+    box-shadow: 0vh 0vh 0.9259vh 0vh rgba(0, 158, 255, 0.50);
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .btnbuy:hover p {
+    color: #fff;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buyammo .btnbuy:hover {background: #009EFF;}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buygun .btnbuygun:hover {
+    background: #009EFF;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .rightig .buygun .btnbuygun:hover p {
+    color: #fff;
+}
+
+.gta5devgun .menugun .leftlistgun .blockitem p {
+    color: #FFF;
+    text-shadow: 0vh 0.3704vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 2.8519vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.0926vh;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.gta5devgun .menugun .rightitemgun .infogun .leftig .blockstatgun .statgunbar svg.active {
+    fill: #009EFF;
+    filter: drop-shadow(0vh 0vh 0.9259vh rgba(0, 158, 255, 0.55));
+    opacity: 1;
+}
+
+.gta5devgun .headgun .money {
+    margin-left: auto;
+    margin-right: 2.8704vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.gta5devgun .headgun .money .nal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.gta5devgun .headgun .money .bank {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 0.463vh;
+}
+
+.gta5devgun .headgun .money .nal p {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: SF Pro Display;
+    font-size: 1.2037vh;
+    font-weight: 500;
+    line-height: 1.4815vh;
+    letter-spacing: 6%;
+    text-align: right;
+}
+
+.gta5devgun .headgun .money .nal svg {
+    margin-left: 0.7407vh;
+    width: 1.2963vh;
+    height: 1.2963vh;
+}
+
+.gta5devgun .headgun .money .bank p {
+    color: rgba(255, 255, 255, 0.3);
+    font-family: SF Pro Display;
+    font-size: 1.2037vh;
+    font-weight: 500;
+    line-height: 1.4815vh;
+    letter-spacing: 6%;
+    text-align: right;
+}
+
+.gta5devgun .headgun .money .bank svg {
+    margin-left: 0.7407vh;
+    width: 1.2963vh;
+    height: 1.2963vh;
+}

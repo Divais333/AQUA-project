@@ -1,0 +1,201 @@
+@import @styles/mixins.sass
+$coef: 0.85
+#questsnewdialog
+	width: 100%
+	height: 100%
+	display: flex
+	align-items: flex-end
+	justify-content: center
+	font-weight: bold
+	@include fluid("font-size", 18)
+	@include fluid("line-height", 24)
+	color: #097394
+
+	letter-spacing: 0.02em
+	background: radial-gradient(70% 85% at 50% 50%, rgba(36, 36, 36, 0) 0%, rgba(14, 14, 14, 0.72) 100%)
+	.questsnewdialog
+		@include fluid("padding", 50)
+		width: 100%
+		height: 100%
+		background: linear-gradient(180deg, rgba(20, 20, 20, 0) 40%, rgba(14, 14, 14, 0.9) 135%)
+	.questsnewdialog__main
+		height: 100%
+		display: flex
+		justify-content: center
+		align-items: flex-end
+
+		&_exit
+			position: fixed
+			@include fluid("bottom", 20)
+			@include fluid("right", 35)
+
+			display: flex
+			align-items: center
+			@include fluid("height", 48)
+			width: auto
+			background: rgba(121, 121, 121, 0.19)
+			@include fluid("border-radius", 12)
+			@include fluid("font-size", 16)
+			@include fluid("line-height", 20)
+			transition: background 0.5s ease
+
+			&:hover
+				background: rgba(121, 121, 121, 0.29)
+				transition: background 0.5s ease
+
+			&_button
+				@include fluid("margin-left", 16)
+				@include fluid("margin-right", 16)
+
+			&_text
+				@include fluid("height", 48)
+				color: white
+				background: rgba(147, 147, 147, 0.19)
+				@include fluid("border-radius", 12)
+
+				@include fluid("padding-left", 16)
+				@include fluid("padding-right", 16)
+				@include fluid("padding-top", 14)
+				@include fluid("padding-bottom", 14)
+
+	.questsnewdialog-slideblock
+		@include fluid("width", 600)
+		display: flex
+		flex-direction: column
+		position: relative
+		height: fit-content
+	.questsnewdialog-title
+		font-weight: 700
+		@include fluid("font-size", 30)
+		@include fluid("line-height", 38)
+		@include fluid("max-width", 454)
+		@include fluid("margin-bottom", 12)
+
+	.questsnewdialog-answers
+		display: flex
+		flex-direction: column
+		@include fluid("width", 820 * $coef)
+		.questsnewdialog-box-answer
+			@include fluid("width", 820 * $coef)
+			display: grid
+			grid-template-columns: repeat(2, 1fr)
+			@include fluid("gap", 10)
+
+		.questsnewdialog-answer-header
+			display: flex
+			justify-content: space-between
+			align-items: center
+			background: rgba(101, 101, 101, 0.15)
+			box-shadow: 0px 0px 22px rgba(0, 0, 0, 0)
+			@include fluid("border-radius", 6)
+			width: 100%
+			@include fluid("padding-left", 30)
+			@include fluid("padding-top", 24)
+			@include fluid("padding-bottom", 24)
+			@include fluid("padding-right", 30)
+			color: #DFDFDF
+			@include fluid("font-size", 14)
+			font-weight: 500
+			transition: background 0.5s ease
+
+			&.answer-title
+				@include fluid("margin-bottom", 12)
+
+		.questsnewdialog-answer
+			display: flex
+			justify-content: space-between
+			align-items: center
+			background: rgba(101, 101, 101, 0.15)
+			box-shadow: 0px 0px 22px rgba(0, 0, 0, 0)
+			@include fluid("border-radius", 6)
+			width: 100%
+			@include fluid("padding-left", 30)
+			@include fluid("padding-top", 24)
+			@include fluid("padding-bottom", 24)
+			@include fluid("padding-right", 30)
+			color: #DFDFDF
+			@include fluid("font-size", 14)
+			font-weight: 500
+			transition: background 0.5s ease, box-shadow 0.5s ease
+
+			&.answer-title
+				@include fluid("margin-bottom", 12)
+
+			&:hover
+				background: #199ac2
+				box-shadow: 0px 0px 22px rgba(201, 20, 42, 0.51)
+				transition: background 0.5s ease, box-shadow 0.5s ease
+
+			&.big
+				width: 100%
+				margin-right: 0
+				grid-column-start: 1
+				grid-column-end: 3
+				@include fluid("height", 60)
+				cursor: pointer
+
+				&.active
+					background: linear-gradient(270deg, #199ac2 0%, #0d6480 50%, #199ac2 100%)
+					box-shadow: 0px 0px 22px rgba(201, 20, 42, 0)
+					transition: background-position 0.5s ease, box-shadow 0.5s ease
+					background-size: 200% 200%
+					background-position: 0% 0%
+
+				&:hover
+					box-shadow: 0px 0px 22px rgba(201, 20, 42, 0.51)
+					background-position: 100% 100%
+					transition: background-position 0.5s ease
+
+			&.medium
+				@include fluid("width", 520 * $coef)
+				@include fluid("height", 60)
+				display: flex
+				justify-content: center
+				align-items: center
+
+				&.active
+					background: linear-gradient(270deg, #199ac2 0%, #0d6480 50%, #199ac2 100%)
+					box-shadow: 0px 0px 22px rgba(201, 20, 42, 0)
+					transition: background-position 0.5s ease, box-shadow 0.5s ease
+					background-size: 200% 200%
+					background-position: 0% 0%
+
+				&:hover
+					box-shadow: 0px 0px 22px rgba(201, 20, 42, 0.51)
+					background-position: 100% 100%
+					transition: background-position 0.5s ease
+
+			&.min
+				@include fluid("width", 290 * $coef)
+				@include fluid("height", 60)
+				display: flex
+				justify-content: center
+				align-items: center
+
+				&.active
+					background: linear-gradient(270deg, #199ac2 0%, #0d6480 50%, #199ac2 100%)
+					box-shadow: 0px 0px 22px rgba(201, 20, 42, 0)
+					transition: background-position 0.5s ease, box-shadow 0.5s ease
+					background-size: 200% 200%
+					background-position: 0% 0%
+
+				&:hover
+					box-shadow: 0px 0px 22px rgba(201, 20, 42, 0.51)
+					background-position: 100% 100%
+					transition: background-position 0.5s ease
+			&.exit
+				background: rgba(231,29,54,.9)
+			.icon-condition
+				color: #FF9F1C
+				@include fluid("margin-right", 8)
+				@include fluid("font-size", 18)
+			.questsnewdialog-condition
+				color: #DFDFDF
+				@include fluid("font-size", 14)
+				font-weight: 300
+				display: flex
+				align-items: center
+			.icon-answer
+				color: #FDFFFC
+				@include fluid("font-size", 44)
+				opacity: 0.4

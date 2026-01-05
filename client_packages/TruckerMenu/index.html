@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/rentcars.css">
+    <link rel="stylesheet" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" href="../../assets/fonts/fonts/stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" />
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <title>RentCars</title>
+    <script src="./libs/RealCarNames.js"></script>
+    <script src="./libs/RealCarPrices.js"></script>
+</head>
+
+<body>
+    <div v-cloak id="app" v-if="active" v-cloak>
+        <!-- <div class="container">
+            <div class="topblock">
+                <img src="./img/logo.png" alt="">
+                <div class="btnexit" @click="closePanel()">Выход</div>
+            </div>
+
+            <div class="main pageBuys">
+                <div class="items">
+                    <div class="item" v-for="(item, index) in vehicles">
+                        <img :src="'./img/' + item.Model + '.png'">
+                        <p>
+                            <div class="nameblock">{{RealCarNames[item.Model.toLowerCase()]}}</div>
+                        </p>
+                        <p2>
+                            <b>${{item.Price}} / час</b>
+                        </p2>
+                        <div class="btnselect" @click="selectModel(item.Model, index)">Арендовать</div>
+                    </div>
+                </div>
+            </div>
+
+
+            <transition name="modal">
+                <div class="modal-window" v-if="isModalOpen">
+                    <div class="arendatext">Вы уверены что хотите арендовать авто?</div>
+                    <img :src="'./img/' + vehicle + '.png'">
+                    <div style="margin-top: 17vw; margin-left: 1vw; font-weight: 500; font-size: 1vw;">
+                        <p>
+                            Название: <a style="color: black; font-weight: 500; margin-left: 1vh;">{{RealCarNames[vehicle.toLowerCase()]}}</a>
+                        </p>
+                        <p>
+                            Скорость: <a style="color: black; font-weight: 500; margin-left: 1vh;">{{maxSpeed}} км/ч</a>
+                        </p>
+                        <p>
+                            Цена за час: <a style="color: black; font-weight: 500; margin-left: 1vh;">{{RealCarPrices[vehicle.toLowerCase()]}}$</a>
+                        </p>
+                    </div>
+                    <div style="margin-top: 1vw;">
+                        <div class="btntime" @click="set1hour()">1 час</div>
+                        <div class="btntime1" @click="set3hour()">3 часа</div>
+                        <div class="btntime2" @click="set12hour()">12 часов</div>
+                    </div>
+                    <footer>
+                        <a :class="{btnDisable: needMoney}" class="btnModal mg-center btnGps" @click="rentVehicle()">Арендовать</a>
+                        <a class="btnModal mg-center btnCancel" @click="modalClose()">Отмена</a>
+                    </footer>
+                </div>
+            </transition>
+
+            <transition name="fade">
+                <div class="fade" v-if="isModalOpen"></div>
+            </transition>
+
+        </div> -->
+        <div data-v-ef912ed0="" class="main_car_rent full-width full-height router-view">
+            <div data-v-ef912ed0="" class="main_block_content column-block escalera">
+                <div data-v-ef912ed0="" class="nav_panel full-width column-block align-start justify-start">
+                    <div data-v-ef912ed0="" class="block_nav_container align-center justify-start">
+                        <div data-v-ef912ed0="" class="nav_panel-picture">
+                            <div data-v-ef912ed0=""
+                                style="background-image: url(&quot;https://cdn2.majestic-files.com/img/rentcar/logotypes/escalera.svg&quot;);">
+                            </div>
+                        </div>
+                        <div data-v-ef912ed0="" class="categories row-block full-width">
+                            <div data-v-ef912ed0="" class="category row-block selected"><svg data-v-ef912ed0=""
+                                    xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16"
+                                    height="16" viewBox="0 0 16 16">
+                                    <path
+                                        d="M10.566,7.223a.742.742,0,0,1-.736-.736V1.839a.742.742,0,0,1,.736-.736h4.748a.742.742,0,0,1,.736.736V6.487a.742.742,0,0,1-.736.736Z">
+                                    </path>
+                                    <path
+                                        d="M12.606,9.964,9.864,12.94a.465.465,0,0,0,0,.635l2.742,2.976a.447.447,0,0,0,.669,0l2.742-2.976a.465.465,0,0,0,0-.635L13.275,9.964A.446.446,0,0,0,12.606,9.964Z">
+                                    </path>
+                                    <circle cx="3.11" cy="3.11" r="3.11" transform="translate(1.237 10.065)"></circle>
+                                    <path
+                                        d="M1.605,2.173,4.013.8a.664.664,0,0,1,.7,0L7.089,2.173a.717.717,0,0,1,.368.635V5.551a.717.717,0,0,1-.368.635L4.715,7.557a.664.664,0,0,1-.7,0L1.605,6.186a.717.717,0,0,1-.368-.635V2.809A.717.717,0,0,1,1.605,2.173Z">
+                                    </path>
+                                </svg><span data-v-ef912ed0="">Весь транспорт</span></div>
+                        </div>
+                    </div><!---->
+                    <div data-v-ef912ed0="" class="money column-block">
+                        <div data-v-ef912ed0="" class="money-block row-block align-center justify-end cash_hud"><span
+                                data-v-ef912ed0="" class="money-block__value">${{cash}}</span><span data-v-ef912ed0=""
+                                class="money-block__value cents">,00</span><svg data-v-ef912ed0=""
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 12.981">
+                                <g transform="translate(-1 -1.019)">
+                                    <path
+                                        d="M13.5,5H3A1,1,0,0,1,3,3H5a.472.472,0,0,0,.5-.5A.472.472,0,0,0,5,2H3A2.006,2.006,0,0,0,1,4v8a2.006,2.006,0,0,0,2,2H13.5A1.473,1.473,0,0,0,15,12.5v-6A1.473,1.473,0,0,0,13.5,5ZM14,7.9v3.2a1.479,1.479,0,0,0-.5-.1h-2a1.5,1.5,0,0,1,0-3h2A1.479,1.479,0,0,0,14,7.9Z"
+                                        fill="#429b6e"></path>
+                                    <path
+                                        d="M3.5,3.5A.472.472,0,0,0,3,4a.472.472,0,0,0,.5.5H13a.617.617,0,0,0,.4-.2.486.486,0,0,0,.05-.45l-1-2.5a.52.52,0,0,0-.65-.3L5.4,3.5Z"
+                                        fill="#429b6e"></path>
+                                    <path d="M12.5,9h-1a.5.5,0,0,0,0,1h1a.5.5,0,0,0,0-1Z" fill="#429b6e"></path>
+                                </g>
+                            </svg></div>
+                            <div data-v-ef912ed0="" class="money-block row-block align-center justify-end cash_hud"><span
+                                data-v-ef912ed0="" class="money-block__value">${{card}}</span><span data-v-ef912ed0=""
+                                class="money-block__value cents">,00</span><svg style="width: 1.5vh; margin-left: .5vh" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 12">
+                                    <g id="credit-card" transform="translate(0 -54.821)">
+                                      <g id="Group_477" data-name="Group 477" transform="translate(0 54.821)">
+                                        <path xmlns="http://www.w3.org/2000/svg" id="Path_8530" data-name="Path 8530" d="M14.633,55.188a1.2,1.2,0,0,0-.883-.367H1.25a1.2,1.2,0,0,0-.883.367A1.2,1.2,0,0,0,0,56.071v9.5a1.2,1.2,0,0,0,.367.883,1.2,1.2,0,0,0,.883.367h12.5A1.254,1.254,0,0,0,15,65.571v-9.5A1.2,1.2,0,0,0,14.633,55.188ZM14,65.571a.253.253,0,0,1-.25.25H1.25a.253.253,0,0,1-.25-.25v-4.75H14v4.75Zm0-7.75H1v-1.75a.253.253,0,0,1,.25-.25h12.5a.253.253,0,0,1,.25.25v1.75Z" transform="translate(0 -54.821)" fill="#212121"/>
+                                        <rect id="Rectangle_1187" data-name="Rectangle 1187" width="2" height="1" transform="translate(2 9)" fill="#429b6e"/>
+                                        <rect id="Rectangle_1188" data-name="Rectangle 1188" width="3" height="1" transform="translate(5 9)" fill="#429b6e"/>
+                                      </g>
+                                    </g>
+                                  </svg></div>
+                    </div>
+                    <div data-v-ef912ed0="" @click="closePanel()" class="close_car_rent__text row-block align-center justify-end"><!---->
+                        <div @click="closePanel()" data-v-ef912ed0="">ESC</div>
+                    </div>
+                </div>
+                <div data-v-ef912ed0="" class="main_block_cars full-width full-height row-block">
+                    <div data-v-ef912ed0="" class="tile_block impounded">
+                        <div data-v-ef912ed0="" class="impounded column-block align-center justify-center"><svg
+                                data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                viewBox="0 0 46 46">
+                                <g id="Группа_масок_417" data-name="Группа масок 417" transform="translate(-1145 -466)">
+                                    <g id="forbidden" transform="translate(1145 466)">
+                                        <rect id="Прямоугольник_5916" data-name="Прямоугольник 5916" width="46" height="46"
+                                            rx="23" fill="#fff"></rect>
+                                        <path id="Контур_15546" data-name="Контур 15546"
+                                            d="M19.115,29.611a7.668,7.668,0,0,0,10.5-10.5Z" fill="#212121"></path>
+                                        <path id="Контур_15547" data-name="Контур 15547"
+                                            d="M16.4,26.9A7.668,7.668,0,0,1,26.9,16.4Z" fill="#212121"></path>
+                                        <path id="Контур_15548" data-name="Контур 15548"
+                                            d="M0,23C0,41.94,4.059,46,23,46s23-4.059,23-23S41.941,0,23,0,0,4.059,0,23ZM23,11.5A11.5,11.5,0,1,0,34.5,23,11.5,11.5,0,0,0,23,11.5Z"
+                                            fill="#212121" fill-rule="evenodd"></path>
+                                    </g>
+                                </g>
+                            </svg>
+                            <div data-v-ef912ed0="" class="impounded__text">Недоступно</div>
+                        </div>
+                        <div data-v-ef912ed0="" class="tile_block-title">Pegassi Faggio Sport</div><!---->
+                        <div data-v-ef912ed0="" class="tile_content_block"
+                            style="background-image: url(&quot;https://cdn2.majestic-files.com/img/vehicles/faggio.png&quot;);">
+                        </div>
+                        <div data-v-ef912ed0="" class="cost-content row-block align-center justify-between">
+                            <div data-v-ef912ed0="" class="column-block align-start justify-start"><span data-v-ef912ed0=""
+                                    class="cost-content__text">Цена</span><span data-v-ef912ed0=""
+                                    class="cost-content__value">$80 <span data-v-ef912ed0=""
+                                        class="cost-content__text">/ час</span></span></div>
+                            <div data-v-ef912ed0="" class="column-block align-end justify-start"><span data-v-ef912ed0=""
+                                    class="cost-content__text">Тип топлива</span><span data-v-ef912ed0=""
+                                    class="cost-content__value">Regular</span></div>
+                        </div>
+                    </div>
+                    <div data-v-ef912ed0="" v-for="(veh, index) in vehicles" @click="openModalMenu(veh.Model)" class="tile_block"><!---->
+                        <div data-v-ef912ed0="" class="tile_block-title">{{getModelName(veh.Model)}}</div>
+                        <div data-v-ef912ed0="" class="tile_block-time row-block align-center justify-start"><svg
+                                data-v-ef912ed0="" id="time" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                viewBox="0 0 14 14" class="tile_block-time__icon">
+                                <g id="Сгруппировать_3512" data-name="Сгруппировать 3512">
+                                    <path id="Контур_12567" data-name="Контур 12567"
+                                        d="M7,14A7,7,0,1,0,0,7,7,7,0,0,0,7,14ZM6.5,3a.5.5,0,1,1,1,0V6.76L9.813,8.61A.5.5,0,0,1,9.5,9.5a.492.492,0,0,1-.312-.11l-2.5-2A.5.5,0,0,1,6.5,7V3Z"
+                                        fill="#3d82d5"></path>
+                                </g>
+                            </svg><!----></div>
+                        <div data-v-ef912ed0="" class="tile_content_block"
+                            :style="'background-image: url(&quot;https://cdn2.majestic-files.com/img/vehicles/' + veh.Model + '.png&quot;);'">
+                        </div>
+                        <div data-v-ef912ed0="" class="cost-content row-block align-center justify-between">
+                            <div data-v-ef912ed0="" class="column-block align-start justify-start"><span data-v-ef912ed0=""
+                                    class="cost-content__text">Цена</span><span data-v-ef912ed0=""
+                                    class="cost-content__value">${{veh.Price}} <span data-v-ef912ed0=""
+                                        class="cost-content__text">/ час</span></span></div>
+                            <div data-v-ef912ed0="" class="column-block align-end justify-start"><span data-v-ef912ed0=""
+                                    class="cost-content__text">Тип топлива</span><span data-v-ef912ed0=""
+                                    class="cost-content__value">Diesel</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div data-v-ef912ed0="" v-if="isModalOpen" class="background_car_selected_cover escalera">
+                    <div data-v-ef912ed0="" class="content_block_main_selected">
+                        <div @click="modalClose()" data-v-ef912ed0="" class="close-block flex-block"><svg data-v-ef912ed0=""
+                                xmlns="http://www.w3.org/2000/svg" width="17.122" height="17.121" viewBox="0 0 17.122 17.121">
+                                <g transform="translate(1.061 1.061)" stroke="#fff">
+                                    <path d="M0,0,15,15" fill="none" stroke-linecap="square" stroke-miterlimit="10" stroke-width="2">
+                                    </path>
+                                    <path d="M6.929,0l-15,15" transform="translate(8.071)" stroke-linecap="square"
+                                        stroke-miterlimit="10" stroke-width="2"></path>
+                                </g>
+                            </svg></div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-title">Аренда транспорта:</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-text">Название транспорта:</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-value">{{getModelName(vehicle)}}</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-text">Стоимость аренды:</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-value">${{RealCarPrices[vehicle]}} <span data-v-ef912ed0=""
+                                class="content_block_main_selected__text-text per-hour">/ час</span></div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-text">Выберите кол-во часов:</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__hours-wrapper row-block align-center justify-start">
+                            <div data-v-ef912ed0=""
+                                class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(1)" :class="{ selected: hours === 1 }"><span
+                                    data-v-ef912ed0="">1</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(2)" :class="{ selected: hours === 2 }">
+                                <span data-v-ef912ed0="">2</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(3)" :class="{ selected: hours === 3 }">
+                                <span data-v-ef912ed0="">3</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(4)" :class="{ selected: hours === 4 }">
+                                <span data-v-ef912ed0="">4</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(5)" :class="{ selected: hours === 5 }">
+                                <span data-v-ef912ed0="">5</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(6)" :class="{ selected: hours === 6 }">
+                                <span data-v-ef912ed0="">6</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(7)" :class="{ selected: hours === 7 }">
+                                <span data-v-ef912ed0="">7</span></div>
+                            <div data-v-ef912ed0="" class="content_block_main_selected__hours row-block align-center justify-start" @click="setHour(8)" :class="{ selected: hours === 8 }">
+                                <span data-v-ef912ed0="">8</span></div>
+                        </div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-text">Выберите цвет:</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected-colors">
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center selected">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(0, 0, 0);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(255, 255, 255);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(255, 255, 255);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(33, 33, 33);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(175, 34, 41);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(255, 255, 255);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(62, 62, 62);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(255, 255, 255);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(170, 170, 170);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(33, 33, 33);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(23, 46, 139);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(255, 255, 255);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(44, 87, 44);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(255, 255, 255);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(214, 143, 51);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(33, 33, 33);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(233, 199, 61);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(33, 33, 33);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                            <div data-v-ef912ed0="" class="color-block row-block align-center justify-center">
+                                <div data-v-ef912ed0="" class="color-block__back" style="background: rgb(67, 27, 27);"></div><svg
+                                    data-v-ef912ed0="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.414 8.534"
+                                    style="stroke: rgb(255, 255, 255);">
+                                    <path data-v-ef912ed0="" d="M5.864,7.815,9.452,11.4,15.864,4.99"
+                                        transform="translate(-5.157 -4.283)" fill="none" stroke-width="2"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-text">К оплате:</div>
+                        <div data-v-ef912ed0="" class="content_block_main_selected__text-value to-be-paid">${{RealCarPrices[vehicle] * hours}}</div>
+                        <div data-v-ef912ed0="" class="buttons_panel row-block justify-between">
+                            <div data-v-ef912ed0="" class="panel_button" @click="rentVehicle('cash')">Наличными</div>
+                            <div data-v-ef912ed0="" class="panel_button" @click="rentVehicle('card')">Картой</div>
+                        </div>
+                    </div>
+                </div>
+            </div><!---->
+        </div>
+    </div>
+
+    <script src="js/rentcars.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,265 @@
+@import @styles/mixins.sass
+
+.wedding__blackout
+	position: absolute
+	width: 100vw
+	height: 100vh
+	background: linear-gradient(269.66deg, rgba(17, 17, 17, 0.138) 0.29%, rgba(15, 15, 15, 0.92) 80.26%)
+
+#wedding
+	z-index: 1000
+	position: absolute
+	width: 100%
+	height: 100%
+	display: fixed
+	@include fluid("padding-left", 50)
+	@include fluid("padding-top", 50)
+	background: linear-gradient(136.32deg, rgba(145, 46, 154, 0.1666) -5.9%, rgba(5, 5, 5, 0.1224) 30.11%, rgba(15, 15, 15, 0) 58.97%)
+
+	font-weight: 500
+	color: white
+	@include fluid("font-size", 16)
+	@include fluid("line-height", 19)
+	&.divorce
+		background-repeat: no-repeat
+		background-position: center
+		background-size: cover
+	.wedding__header
+		font-style: normal
+		@include fluid("font-size", 60)
+		@include fluid("line-height", 74)
+		text-transform: uppercase
+		@include fluid("margin-bottom", 10)
+		.wedding__subtitle
+
+			font-weight: 700
+			@include fluid("font-size", 60)
+			@include fluid("line-height", 74)
+			text-transform: uppercase
+	.wedding__subheader
+
+		font-weight: 500
+		@include fluid("font-size", 25)
+		@include fluid("line-height", 30)
+		color: rgba(255,255,255,0.5)
+		@include fluid("margin-bottom", 75)
+	.wedding__text
+
+		font-weight: 500
+		@include fluid("font-size", 20)
+		@include fluid("line-height", 24)
+		color: rgba(255,255,255,0.5)
+		@include fluid("margin-bottom", 24)
+	.wedding__type_buttons
+		display: flex
+		flex-direction: row
+
+		font-weight: 600
+		@include fluid("font-size", 16)
+		@include fluid("margin-bottom", 45)
+
+	.wedding__type_buttons_buy
+		display: flex
+		flex-direction: row
+		align-items: center
+
+	.wedding__button_wedding
+		@include fluid("width", 170)
+		@include fluid("height", 60)
+		display: flex
+		justify-content: center
+		align-items: center
+		background: rgba(255, 255, 255, 0.8)
+		color: black
+		@include fluid("border-radius", 10)
+		@include fluid("margin-right", 14)
+
+		&.active
+			background: #E24CCA
+			color: white
+
+	.wedding__button_male
+		@include fluid("width", 170)
+		@include fluid("height", 60)
+		display: flex
+		justify-content: center
+		align-items: center
+		background: #FFF
+		color: #4C6DE2
+		transition: background 0.5s ease
+		transition: color 0.5s ease
+		@include fluid("border-radius", 10)
+		@include fluid("margin-right", 14)
+
+		&.active
+			background: #4C6DE2
+			color: white
+			transition: background 0.5s ease
+			transition: color 0.5s ease
+
+		&:hover
+			background: #4C6DE2
+			color: white
+			transition: background 0.5s ease
+			transition: color 0.5s ease
+
+	.wedding__button_female
+		@include fluid("width", 170)
+		@include fluid("height", 60)
+		display: flex
+		justify-content: center
+		align-items: center
+		background: #FFF
+		color: #E24CCA
+		transition: background 0.5s ease
+		transition: color 0.5s ease
+		@include fluid("border-radius", 10)
+		@include fluid("margin-right", 14)
+
+		&.active
+			background: #E24CCA
+			color: white
+			transition: background 0.5s ease
+			transition: color 0.5s ease
+
+		&:hover
+			background: #E24CCA
+			color: white
+			transition: background 0.5s ease
+			transition: color 0.5s ease
+
+	.wedding__button_unselect
+		@include fluid("width", 170)
+		@include fluid("height", 60)
+		display: flex
+		justify-content: center
+		align-items: center
+		background: #FFF
+		color: #000
+		transition: background 0.5s ease
+		transition: color 0.5s ease
+		@include fluid("border-radius", 10)
+
+		&.active
+			background: #000
+			color: white
+			transition: background 0.5s ease
+			transition: color 0.5s ease
+
+		&:hover
+			background: #000
+			color: white
+			transition: background 0.5s ease
+			transition: color 0.5s ease
+
+	.wedding__button
+		background: linear-gradient(90deg, #02ceff 0%, #02ceff 50%, #02ceff 100%)
+		@include fluid("width", 250)
+		@include fluid("height", 80)
+		@include fluid("border-radius", 5)
+		font-weight: 600
+		@include fluid("font-size", 18)
+		@include fluid("line-height", 22)
+		display: flex
+		justify-content: center
+		align-items: center
+		cursor: pointer
+		color: white
+		@include fluid("margin-right", 30)
+		background-size: 200% 200%
+		transition: background-position 0.5s ease
+		background-position: 0% 0%
+
+		&:hover
+			transition: background-position 0.5s ease
+			background-position: 100% 100%
+
+		&:last-child
+			margin-right: 0
+
+	.wedding__wedding_icon
+		@include fluid("width", 28)
+		@include fluid("height", 23)
+		background-image: url('../images/wedding.png')
+		background-size: contain
+		background-position: center
+		background-repeat: no-repeat
+		@include fluid("margin-right", 14)
+
+		&.active
+			background-image: url('../images/wedding_active.png')
+
+	.wedding__button_divorce
+		@include fluid("width", 170)
+		@include fluid("height", 60)
+		display: flex
+		justify-content: center
+		align-items: center
+		background: rgba(255, 255, 255, 0.8)
+		color: black
+		@include fluid("border-radius", 10)
+
+		&.active
+			background: #000
+			color: white
+
+	.wedding__divorce_icon
+		@include fluid("width", 19)
+		@include fluid("height", 23)
+		background-image: url('../images/divorce.png')
+		background-size: contain
+		background-position: center
+		background-repeat: no-repeat
+		@include fluid("margin-right", 14)
+
+		&.active
+			background-image: url('../images/divorce_active.png')
+
+	.wedding__price
+		display: flex
+		flex-direction: column
+
+		&_title
+
+			font-weight: 600
+			@include fluid("font-size", 14)
+			@include fluid("line-height", 18)
+			letter-spacing: 0.05em
+			@include fluid("margin-bottom", 4)
+
+		&_subtitle
+			color: #CCFF00
+
+			font-weight: 600
+			font-style: normal
+			@include fluid("font-size", 25)
+			@include fluid("line-height", 30)
+			letter-spacing: 0.165em
+
+	.wedding__exit
+		position: fixed
+		@include fluid("bottom", 75)
+
+		display: flex
+		align-items: center
+		@include fluid("height", 48)
+		width: auto
+		background: rgba(121, 121, 121, 0.14)
+		@include fluid("border-radius", 12)
+		@include fluid("font-size", 16)
+		@include fluid("line-height", 20)
+
+		.wedding__exit_text
+			@include fluid("margin-left", 16)
+			@include fluid("margin-right", 16)
+
+		.wedding__exit_button
+			@include fluid("height", 48)
+			color: white
+			background: rgba(147, 147, 147, 0.14)
+			@include fluid("border-radius", 12)
+
+			@include fluid("padding-left", 16)
+			@include fluid("padding-right", 16)
+			@include fluid("padding-top", 14)
+			@include fluid("padding-bottom", 14)

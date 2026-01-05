@@ -1,0 +1,126 @@
+:root {
+    --ui-color: 57, 110, 255;
+    --ui-light-color: 143, 118, 242;
+    --ui-background-color: 6, 6, 12;
+    --ui-background-color-light: 12, 12, 24;
+
+    --green-color: 149, 240, 57;
+    --orange-color: 248, 142, 45;
+    --blue-color: 45, 163, 248;
+}
+
+[v-cloak] {
+    display: none;
+}
+
+body {
+    position: absolute;
+    overflow: hidden;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+    left: 0; top: 0;
+}
+
+* {
+    font-family: 'DIN Pro', sans-serif;
+    font-size: 1.65vh;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* FADE TRANSITION */
+.fade-enter-active, .fade-leave-active {
+    transition: opacity .35s;
+}
+.fade-enter, .fade-leave-to  {
+    opacity: 0;
+}
+
+.fade_fast-enter-active, .fade_fast-leave-active {
+    transition: opacity .15s;
+}
+.fade_fast-enter, .fade_fast-leave-to  {
+    opacity: 0;
+}
+/* *************** */
+
+.fullscreen {
+    position: absolute;
+    width: 100%; height: 100%;
+    left: 0; top: 0;
+}
+
+.centrized {
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+}
+.centrized-vertical {
+    top: 50%; transform: translate(0%, -50%);
+}
+.centrized-gorizontal {
+    left: 50%; transform: translate(-50%, 0);
+}
+
+.slide-enter-active {
+    animation: slide-Enter .4s forwards ease;
+}
+.slide-leave-active {
+    animation: slide-Leave .4s forwards ease;
+}
+
+@keyframes slide-Enter {
+    from {
+        transform: translate(-50%, 100%);
+        opacity: 0;
+    }
+}
+
+@keyframes slide-Leave {
+    to {
+        transform: translate(-50%, 100%);
+        opacity: 0;
+    }
+}
+
+.slide_from_top_vertical-enter-active {
+    animation: slide_from_top_vertical-Enter 1s forwards ease;
+}
+.slide_from_top_vertical-leave-active {
+    animation: slide_from_top_vertical-Leave 1s forwards ease;
+}
+
+.radial_bg_top-right {
+    top: 0; right: 0;
+    transform: matrix(1,0,0,-1,0,0);
+    position: absolute;
+    background: radial-gradient(100% 100% at 100% 100%,rgba(var(--ui-background-color),.3) 0,rgba(var(--ui-background-color),0) 100%);
+    width: 65%;
+    height: 65%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.radial_bg_top-left {
+    top: 0; left: 0;
+    transform: matrix(-1,0,0,-1,0,0);
+    position: absolute;
+    background: radial-gradient(100% 100% at 100% 100%,rgba(var(--ui-background-color),.3) 0,rgba(var(--ui-background-color),0) 100%);
+    width: 65%;
+    height: 65%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes slide_from_top_vertical-Enter {
+    from {
+        transform: translate(-50%, -200%);
+    }
+}
+
+@keyframes slide_from_top_vertical-Leave {
+    to {
+        transform: translate(-50%, -300%);
+    }
+}

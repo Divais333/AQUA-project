@@ -1,0 +1,179 @@
+.magicgmenu {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 115.0741vh;
+    height: 21.9444vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.3889vh;
+    opacity: 0;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.magicgmenu .gmenuclosed {
+    position: absolute;
+    top: 50%;
+    transform: translate(0vh, -50%);
+    height: 4.8148vh;
+    width: 4.8148vh;
+    background: #1E2124;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.magicgmenu .gmenuhead {
+    width: 115.0741vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2.037vh;
+}
+
+.magicgmenu .gmenucenter {
+    width: 115.0741vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13.3333vh;
+}
+
+.magicgmenu .gmenubottom {
+    width: 115.0741vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2.037vh;
+}
+
+.magicgmenu p {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.magicgmenu .gmenuclosed:hover {
+    background: #383A3B;
+}
+
+.magicgmenu .gmenuclosed svg {
+    width: 2.2222vh;
+    height: 2.2222vh;
+}
+
+.magicgmenu .blockhead {
+    opacity: 0;
+    transform: translate(0, 0); /* Центрирование всех кнопок */
+    width: 50.8333vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.magicgmenu.opened .blockhead {
+    opacity: 1;
+    transform: translate(0, 0);
+    /* Оставляем текущее положение, чтобы двигать кнопки в рамках их блока */
+    animation: moveToPosition 0.5s ease forwards;
+}
+
+/* Ключевые кадры для анимации движения из центра в свои позиции */
+@keyframes moveToPosition {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0); /* Начальное положение всех кнопок — центр */
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0, 0); /* Конечное положение для каждой кнопки */
+    }
+}
+
+/* Анимация для первой кнопки */
+.magicgmenu.opened .blockhead:nth-child(1) {
+    transform: translate(-50vh, -10vh); /* Движение первой кнопки в свою позицию */
+}
+
+/* Анимация для второй кнопки */
+.magicgmenu.opened .blockhead:nth-child(2) {
+    transform: translate(50vh, -10vh); /* Движение второй кнопки в свою позицию */
+}
+
+/* Анимация для третьей кнопки */
+.magicgmenu.opened .blockhead:nth-child(3) {
+    transform: translate(-50vh, 10vh); /* Движение третьей кнопки в свою позицию */
+}
+
+/* Анимация для четвертой кнопки */
+.magicgmenu.opened .blockhead:nth-child(4) {
+    transform: translate(50vh, 10vh); /* Движение четвертой кнопки в свою позицию */
+}
+
+.magicgmenu .gmenuhead .blockhead {
+    width: 56.4815vh;
+}
+
+.magicgmenu .gmenubottom .blockhead {
+    width: 56.4815vh;
+}
+
+.magicgmenu .blockhead .gmenublock {
+    height: 4.4444vh;
+    border-radius: 2.2222vh;
+    background: #1E2124;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    padding: 0vh 4.6296vh;
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Добавляем плавный переход для масштаба и фона */
+}
+.magicgmenu .blockhead .gmenublock p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.9444vh;
+    font-weight: 400;
+    line-height: 2.4074vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.magicgmenu .blockhead:nth-child(1) {
+    justify-content: flex-end;
+}
+
+.magicgmenu .blockhead:nth-child(2) {
+    justify-content: flex-start;
+}
+
+.magicgmenu .blockhead .gmenublock:hover {
+    background: #1985ff;
+    transform: scale(1.1); /* Увеличение кнопки при наведении */
+}
+
+.magicgmenu .blockhead .gmenublock img {
+    width: 1.437vh;
+    height: 1.437vh;
+    margin-right: 0.6481vh;
+}

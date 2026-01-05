@@ -1,0 +1,182 @@
+{
+  "stickers": [
+    {
+      "Id": 1,
+      "Name": "Флаг UK",
+      "Path": "flags/uk.svg",
+      "Cost": 25,
+      "PaymentType": 2
+    },
+    {
+      "Id": 4,
+      "Name": "Sticker №2",
+      "Path": "flags/graffiti_001.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 5,
+      "Name": "Sticker №3",
+      "Path": "flags/graffiti_002.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 6,
+      "Name": "Sticker №4",
+      "Path": "flags/graffiti_003.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 7,
+      "Name": "Sticker №5",
+      "Path": "flags/graffiti_004.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 8,
+      "Name": "Sticker №6",
+      "Path": "flags/graffiti_005.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 9,
+      "Name": "Sticker №7",
+      "Path": "flags/graffiti_006.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 10,
+      "Name": "Sticker №8",
+      "Path": "flags/graffiti_007.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 11,
+      "Name": "Sticker №9",
+      "Path": "flags/graffiti_008.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 12,
+      "Name": "Sticker №10",
+      "Path": "flags/graffiti_009.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 13,
+      "Name": "Sticker №11",
+      "Path": "flags/graffiti_010.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 14,
+      "Name": "Sticker №12",
+      "Path": "flags/graffiti_011.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 15,
+      "Name": "Sticker №13",
+      "Path": "flags/graffiti_012.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 16,
+      "Name": "Sticker №14",
+      "Path": "flags/graffiti_013.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 17,
+      "Name": "Sticker №15",
+      "Path": "flags/graffiti_014.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 18,
+      "Name": "Sticker №16",
+      "Path": "flags/graffiti_015.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 19,
+      "Name": "Sticker №17",
+      "Path": "flags/graffiti_016.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 20,
+      "Name": "Sticker №18",
+      "Path": "flags/graffiti_017.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 21,
+      "Name": "Sticker №19",
+      "Path": "flags/graffiti_018.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 22,
+      "Name": "Sticker №20",
+      "Path": "flags/graffiti_019.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 23,
+      "Name": "Sticker №21",
+      "Path": "flags/graffiti_020.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 24,
+      "Name": "Sticker №22",
+      "Path": "flags/graffiti_021.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 25,
+      "Name": "Sticker №23",
+      "Path": "flags/graffiti_022.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    },
+    {
+      "Id": 26,
+      "Name": "Sticker №24",
+      "Path": "flags/graffiti_023.png",
+      "Cost": 1000,
+      "PaymentType": 2
+    }
+  ],
+  "positions": [
+    {
+      "Position": {
+        "x": -370.04593,
+        "y": -115.19135,
+        "z": 38.74404
+      },
+      "Heading": -160
+    }
+  ]
+}

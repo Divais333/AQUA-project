@@ -1,0 +1,6 @@
+import { writable } from 'svelte/store';
+
+export const charUUID = writable('');
+export const charWanted = writable(0);
+export const charMoney = writable(0);
+export const charBankMoney = writable(0);

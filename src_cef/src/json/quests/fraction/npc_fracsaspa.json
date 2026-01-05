@@ -1,0 +1,17 @@
+{
+    "0": {
+        "buttons":[
+            {"name": "Я хочу оформить задержанного.", "questId": 1},
+            {"name": "Просто гуляю"}
+        ],
+        "text":"Че ходишь здесь?",
+        "sound": "cloud/npc/crime/crime_hi.ogg"
+    },
+    "1": {
+        "buttons":[
+            {"name": "Открыть бланк заполненния ареста", "style": "medium", "type": "perform"}
+        ],
+        "text":"Ну смотри че тут можно намутить",
+        "sound": "cloud/npc/crime/crime_namutit.ogg"
+    }
+}

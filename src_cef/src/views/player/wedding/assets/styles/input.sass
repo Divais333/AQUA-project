@@ -1,0 +1,39 @@
+@import @styles/mixins.sass
+
+#wedding
+	.wedding__input
+		@include fluid("width", 460)
+		@include fluid("height", 80)
+		width: 100%
+		@include fluid("margin-bottom", 40)
+		@include fluid("border-radius", 4)
+		@include fluid("padding", 23)
+
+		font-weight: 500
+		@include fluid("border", 2, "solid rgba(255, 255, 255, 0.8)")
+		background: rgba(182, 182, 182, 0.15)
+		display: flex
+		align-items: center
+		box-sizing: border-box
+
+		transition: background 0.5s ease, border 0.5s ease
+
+		&_text
+			background-color: rgba(0, 0, 0, 0)
+
+			@include fluid("font-size", 18)
+			color: white
+			caret-color: rgba(255, 255, 255, 0.5)
+			width: 100%
+
+		&_text::-webkit-input-placeholder
+
+			font-weight: 400
+			color: rgba(255, 255, 255, 0.5)
+
+		&:hover, &:focus, &.hover
+			background: rgba(182, 182, 182, 0.20)
+			@include fluid("border", 2, "solid rgba(255, 255, 255, 1)")
+			box-sizing: border-box
+
+			transition: background 0.5s ease, border 0.5s ease

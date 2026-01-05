@@ -1,0 +1,452 @@
+.aquaparking {
+    width: 112.7778vh;
+    height: 67.7778vh;
+    border-radius: 1.8519vh;
+    background: url(https://gta5ghost.eu/cdn/cdn/cloud/cloud/img/arrestmenu/bgparking1.png);
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.aquaparking .leftpark {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 3.7037vh;
+    margin-top: 4.537vh;
+}
+
+.aquaparking .rightpark {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-right: 1.8519vh;
+    margin-top: 3.5185vh;
+}
+
+.aquaparking .leftpark h1 {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    text-align: left;
+}
+
+.aquaparking .leftpark .parklist {
+    margin-top: 1.6667vh;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.9259vh;
+    max-height: 55.5556vh;
+    overflow: auto;
+    width: 80.1852vh;
+}
+
+.aquaparking .leftpark .parklist::-webkit-scrollbar {
+  width: 0.1852vh;               /* ширина scrollbar */
+}
+.aquaparking .leftpark .parklist::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);        /* цвет дорожки */
+}
+.aquaparking .leftpark .parklist::-webkit-scrollbar-thumb {
+  border: 0.1852vh solid rgba(255, 255, 255, 0.08);  /* padding вокруг плашки */
+}
+
+.aquaparking .leftpark .parklist .block {
+    width: 25.7407vh;
+    height: 26.8519vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.7407vh;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.aquaparking .leftpark .parklist .blockfree {
+    width: 25.7407vh;
+    height: 26.8519vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    border: 0.0926vh dashed rgba(255, 255, 255, 0.08);
+    border-radius: 0.7407vh;
+}
+
+.aquaparking .leftpark .parklist .blockfree .headblock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    margin-top: 1.6667vh;
+}
+
+.aquaparking .leftpark .parklist .blockfree .infoblock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 4.0741vh;
+}
+
+.aquaparking .leftpark .parklist .blockfree .infoblock svg {
+    width: 7.2222vh;
+    height: 7.2222vh;
+}
+
+.aquaparking .leftpark .parklist .blockfree .infoblock p {
+    margin-left: 1.2963vh;
+    margin-right: 1.2963vh;
+    margin-top: 1.2963vh;
+    color: rgb(117 117 117);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.6667vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquaparking .leftpark .parklist .blockfree .headblock p {
+    margin-left: 1.9444vh;
+    color: rgb(178, 178, 178);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-right: auto;
+}
+
+.aquaparking .leftpark .parklist .blockfree .headblock b {
+    color: rgb(203, 203, 203);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-right: 1.9444vh;
+}
+
+.aquaparking .leftpark .parklist .block .headblock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    margin-top: 1.2963vh;
+}
+
+.aquaparking .leftpark .parklist .block img {
+    height: 10.9259vh;
+    margin-top: 4.6296vh;
+}
+
+.aquaparking .leftpark .parklist .block .namecar {
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: 1.2963vh;
+}
+
+.aquaparking .leftpark .parklist .block .headblock p {
+    margin-left: 1.2963vh;
+    color: rgb(178, 178, 178);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    text-align: left;
+    margin-right: auto;
+}
+
+.aquaparking .leftpark .parklist .block .headblock span {
+    color: rgb(203, 203, 203);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: center;
+    border-radius: 0.3704vh;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 0.3704vh 0.463vh;
+    margin-right: 0.5556vh;
+}
+
+.aquaparking .leftpark .parklist .block .headblock svg {
+    width: 1.4815vh;
+    height: 1.4815vh;
+    margin-right: 1.2963vh;
+}
+
+.aquaparking .leftpark .parklist .block .namecar p {
+    margin-left: 1.2963vh;
+    margin-right: 1.2963vh;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.aquaparking .leftpark .parklist .block .hoverblock {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 25.5556vh;
+    height: 26.8519vh;
+    margin-top: -26.8519vh;
+    border-radius: 0.7407vh;
+    background: linear-gradient(180.00deg, rgba(17, 17, 17, 0.18),rgba(17, 17, 17, 0.9) 100%);
+}
+
+.aquaparking .leftpark .parklist .block .hoverblock .btnblock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 22.037vh;
+    height: 4.8148vh;
+    border-radius: 0.7407vh;
+    background: rgb(27, 121, 230);
+}
+
+.aquaparking .leftpark .parklist .block .hoverblock .btnblock svg {
+    width: 2.5926vh;
+    height: 2.5926vh;
+    margin-right: 0.9259vh;
+}
+
+.aquaparking .leftpark .parklist .block .hoverblock .btnblock p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquaparking .rightpark h1 {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.6667vh;
+    font-weight: 600;
+    line-height: 2.037vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquaparking .rightpark h2 {
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 0.6481vh;
+    color: rgb(178, 178, 178);
+}
+
+.aquaparking .rightpark .inputpark {
+    margin-top: 1.7593vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 25.463vh;
+    height: 3.7037vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.7407vh;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquaparking .rightpark .listcaruser {
+    margin-top: 1.8519vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.9259vh;
+    max-height: 49.6111vh;
+    overflow: auto;
+    width: 25.463vh;
+}
+
+.aquaparking .rightpark .listcaruser::-webkit-scrollbar {
+  width: 0.1852vh;               /* ширина scrollbar */
+}
+.aquaparking .rightpark .listcaruser::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);        /* цвет дорожки */
+}
+.aquaparking .rightpark .listcaruser::-webkit-scrollbar-thumb {
+  border: 0.1852vh solid rgba(255, 255, 255, 0.08);  /* padding вокруг плашки */
+}
+
+.aquaparking .rightpark h2 b {
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    color: rgb(255, 255, 255);
+    margin-left: 0.1852vh;
+}
+
+.aquaparking .rightpark .inputpark svg {
+    width: 1.2963vh;
+    height: 1.2963vh;
+    margin-left: 1.5741vh;
+    margin-right: 1.0185vh;
+}
+
+.aquaparking .rightpark .inputpark input {
+    color: rgb(178, 178, 178);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    background: none;
+    border: none;
+    outline: none;
+}
+
+.aquaparking .rightpark .listcaruser .block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 23.5185vh;
+    height: 18.3333vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.9259vh;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.aquaparking .rightpark .listcaruser .block .headblock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 1.2037vh;
+}
+
+.aquaparking .rightpark .listcaruser .block img {height: 9.0741vh;margin-top: 1.4815vh;}
+
+.aquaparking .rightpark .listcaruser .block .namecar {
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: 1.3889vh;
+}
+
+.aquaparking .rightpark .listcaruser .block .namecar p {
+    margin-left: 1.2037vh;
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquaparking .rightpark .listcaruser .block .headblock span {
+    border-radius: 0.3704vh;
+    background: rgba(255, 255, 255, 0.08);
+    margin-right: 0.5556vh;
+    color: rgb(203, 203, 203);
+    font-family: Proxima Nova;
+    font-size: 1.1111vh;
+    font-weight: 600;
+    line-height: 1.3889vh;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 0.2778vh 0.3704vh;
+}
+
+.aquaparking .rightpark .listcaruser .block .headblock svg {
+    width: 1.4815vh;
+    height: 1.4815vh;
+    margin-right: 1.2963vh;
+}
+
+.aquaparking h1,h2,p {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.aquaparking .leftpark .parklist .block:hover .hoverblock {
+    display: flex;
+}
+
+.aquaparking .leftpark .parklist .blockfree.active {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.aquaparking .leftpark .parklist .block.active {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.aquaparking .leftpark h1 span {
+    margin-left: 1.8519vh;
+    background: rgb(255,255,255,0.05);
+    padding: 0.463vh 1.2037vh;
+    border-radius: 0.3704vh;
+}
+
+.aquaparking .leftpark h1 span:hover {
+    background: #1772D9;
+}
+
+.aquaparking span.close {
+    position: absolute;
+    right: 1.8519vh;
+    top: 1.8519vh;
+    width: 2.7778vh;
+    height: 2.7778vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.463vh;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    stroke: #949494;
+}
+
+.aquaparking span.close:hover {
+    background: #1772D9;
+    stroke: #fff;
+    border: none;
+}

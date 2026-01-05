@@ -1,0 +1,148 @@
+@import @styles/mixins.sass
+
+#documents
+	.passport
+		background-image: url('../images/badge.png')
+		background-repeat: no-repeat
+		background-size: contain
+		background-position: center
+
+		@include fluid("width", 760)
+		@include fluid("height", 446)
+		@include fluid("padding-right", 39)
+		@include fluid("padding-left", 39)
+		@include fluid("padding-top", 38)
+		@include fluid("padding-bottom", 36)
+
+		display: flex
+		flex-direction: column
+		justify-content: flex-start
+		align-items: flex-start
+
+		&-header
+			@include fluid("width", 670)
+			font-weight: 700
+			@include fluid("font-size", 28)
+			@include fluid("line-height", 34)
+			letter-spacing: 0.155em
+			text-transform: uppercase
+			color: #FFF
+			@include fluid("margin-bottom", 72)
+
+			&-no
+				font-weight: 500
+
+		&-photocard
+			@include fluid("max-width", 670)
+
+			display: flex
+			flex-direction: row
+			justify-content: flex-start
+			align-items: center
+
+			&-image
+				background-repeat: no-repeat
+				background-size: contain
+				background-position: center
+
+				@include fluid("width", 160)
+				@include fluid("height", 173)
+				@include fluid("border-radius", 6)
+			&-name
+				@include fluid("margin-left", 30)
+
+				.passport-text-title
+					@include fluid("width", 236)
+					@include fluid("inline-size", 236)
+					overflow: hidden
+
+				.passport-text-subtitle
+					@include fluid("width", 236)
+					@include fluid("inline-size", 236)
+					overflow: hidden
+
+			&-name-two
+				@include fluid("margin-left", 16)
+
+				.passport-text-title
+					@include fluid("width", 236)
+					@include fluid("inline-size", 236)
+					overflow: hidden
+
+				.passport-text-subtitle
+					@include fluid("width", 236)
+					@include fluid("inline-size", 236)
+					overflow: hidden
+
+		&-text
+			display: flex
+			flex-direction: column
+			justify-content: center
+			align-items: flex-start
+			@include fluid("margin-top", 22)
+
+			&-title
+				font-weight: 500
+				@include fluid("font-size", 20)
+				@include fluid("line-height", 24)
+				letter-spacing: 0.15em
+				color: rgba(255, 255, 255, 0.5)
+
+			&-subtitle
+				font-weight: 600
+				@include fluid("font-size", 28)
+				@include fluid("line-height", 34)
+				letter-spacing: 0.105em
+				color: #FFF
+
+		&-text:first-of-type
+			margin-top: 0
+
+		&-licenses
+			display: flex
+			justify-content: center
+			align-items: flex-start
+
+			@include fluid("margin-top", 32)
+			@include fluid("max-height", 40)
+
+			&-box
+				display: flex
+				justify-content: center
+				align-items: center
+				@include fluid("width", 40)
+				@include fluid("height", 40)
+				color: rgba(255, 255, 255, 0.25)
+				background: rgba(255, 255, 255, 0.1)
+				border-radius: 50%
+				@include fluid("font-size", 16)
+
+				@include fluid("margin-right", 16)
+
+				&.active
+					color: #7B87FF
+					background: rgba(61, 67, 122, 0.5)
+				.documents__icons-car
+					@include fluid("margin-right", 14)
+				.documents__icons-moto
+					@include fluid("margin-right", 8)
+				.documents__icons-truck
+					@include fluid("margin-right", 4)
+				.documents__icons-boat
+					@include fluid("margin-right", 6)
+				.documents__icons-helipad
+					@include fluid("margin-right", 2)
+				.documents__icons-plane
+					@include fluid("margin-right", 2)
+				.documents__icons-gun
+					@include fluid("margin-right", 6)
+				.documents__icons-medical
+					@include fluid("margin-left", 2)
+					@include fluid("margin-bottom", 2)
+				.documents__icons-health
+					@include fluid("margin-right", 2)
+				.documents__icons-car, .documents__icons-truck
+					@include fluid("font-size", 14)
+
+			&-box:last-of-type
+				margin-top: 0

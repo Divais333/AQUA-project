@@ -1,0 +1,143 @@
+@import @styles/mixins.sass
+
+#questsprise
+	width: 100%
+	height: 100%
+	font-weight: 600
+	@include fluid("font-size", 18)
+	@include fluid("line-height", 24)
+	color: #0a6682
+
+	background: radial-gradient(70% 85% at 50% 50%, rgba(36, 36, 36, 0) 0%, rgba(14, 14, 14, 0.72) 100%)
+	letter-spacing: 0.02em
+
+	.questsprise_upperblackout
+		background: linear-gradient(180deg, rgba(20, 20, 20, 0) 40%, rgba(14, 14, 14, 0.9) 135%)
+		position: absolute
+		width: 100%
+		height: 100%
+		z-index: 0
+
+	.questsprise
+		width: 100%
+		height: 100%
+		@include fluid("padding", 50)
+		background: radial-gradient(77.41% 77.41% at 50% -24.86%, rgba(242, 1, 44, 0.34) 0%, rgba(16, 16, 16, 0) 100%)
+		z-index: 1
+		display: flex
+		flex-direction: column
+		align-items: center
+		justify-content: center
+
+		.questsprise-wrapper
+			display: flex
+			flex-direction: column
+			align-items: center
+			justify-content: center
+
+		.questsprise-header
+			@include fluid("font-size", 24)
+			@include fluid("line-height", 28)
+			font-weight: 600
+			letter-spacing: 0.15em
+			text-transform: uppercase
+			@include fluid("margin-bottom", 8)
+		.questsprise-questname-text
+			@include fluid("font-size", 64)
+			@include fluid("line-height", 80)
+			font-weight: 700
+			letter-spacing: 0.05em
+			text-transform: uppercase
+			@include fluid("margin-bottom", 8)
+		.questprise-description
+			width: 100%
+			font-weight: 400
+			@include fluid("font-size", 20)
+			@include fluid("line-height", 24)
+			letter-spacing: 0.15em
+			text-align: center
+			opacity: 0.5
+			@include fluid("margin-bottom", 70)
+
+		.questprise-prise
+			@include fluid("width", 1000)
+			@include fluid("height", 160)
+			position: relative
+			display: flex
+			justify-content: space-between
+			margin-bottom: auto
+			@include fluid("margin-bottom", 200)
+
+			.questprise-center-maintext
+				font-weight: 400
+				letter-spacing: 0.05em
+				@include fluid("font-size", 24)
+				@include fluid("line-height", 28)
+				@include fluid("margin-bottom", 24)
+			.box-money
+				color: #E3FF39
+				@include fluid("margin-bottom", 14)
+				font-weight: 600
+				letter-spacing: 0.145em
+				@include fluid("font-size", 20)
+				@include fluid("line-height", 24)
+				display: flex
+				align-items: center
+			.box-exp
+				display: flex
+				align-items: center
+				color: #FFB74A
+				font-weight: 600
+				letter-spacing: 0.145em
+				@include fluid("font-size", 20)
+				@include fluid("line-height", 24)
+				.questprise-prise-exp
+					@include fluid("width", 18)
+					@include fluid("height", 18)
+					background-image: url('../images/star.png')
+					background-size: contain
+					background-position: center
+					background-repeat: no-repeat
+					@include fluid("margin-left", 6)
+
+			.questprise-smalltext
+				@include fluid("margin-top", 26)
+				@include fluid("margin-bottom", 26)
+				font-weight: 500
+			.questprise-grid
+				display: grid
+				grid-template-columns: repeat(4, 1fr)
+				grid-template-columns: repeat(4, 1fr)
+				@include fluid("gap", 16)
+				.questprise-grid__item
+					background: radial-gradient(50% 50% at 50% 50%, rgba(97, 97, 97, 0.12) 0%, rgba(97, 97, 97, 0.284) 100%)
+					@include fluid("border", 1, "solid rgba(213, 213, 213, 0.67)")
+					@include fluid("border-radius", 6)
+					@include fluid("width", 90)
+					@include fluid("height", 90)
+					display: flex
+					align-items: center
+					justify-content: center
+
+					.questprise-grid__item_icon
+						color: #0d6480
+						opacity: 0.75
+						@include fluid("font-size", 32)
+		.questprise_button
+			z-index: 1
+			display: flex
+			justify-content: center
+			align-items: center
+			@include fluid("width", 330)
+			@include fluid("height", 75)
+			background: linear-gradient(270deg, #0d6480 0%, #1098c4 50%, #0d6480 100%)
+			box-shadow: 0px 0px 73px rgba(192, 7, 41, 0.1)
+			@include fluid("border-radius", 5)
+			background-size: 200% 200%
+			background-position: 0% 0%
+			cursor: pointer
+			transition: background-position 0.5s ease
+
+			&:hover
+				background-position: 100% 100%
+				transition: background-position 0.5s ease

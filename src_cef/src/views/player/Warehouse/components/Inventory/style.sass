@@ -1,0 +1,143 @@
+@use "sass:math"
+
+$base: 1080
+
+@function pxToVh($px)
+  @return math.div($px, $base) * 100vh
+
+.Inventory
+  width: 100%
+  height: 100%
+  display: flex
+  align-items: center
+  justify-content: flex-start
+  user-select: none
+  flex-direction: column
+  justify-content: space-between
+
+  > .title
+    display: flex
+    flex-direction: column
+    gap: pxToVh(8)
+    align-self: flex-start
+
+    > .name
+      color: rgb(255, 255, 255)
+      font-family: "ProximaNova"
+      font-size: pxToVh(14)
+      font-weight: 700
+
+    > .description
+      color: rgba(255, 255, 255, 0.38)
+      font-family: "ProximaNova"
+      font-size: pxToVh(10)
+      font-weight: 400
+
+  > .list
+    width: 100%
+    height: pxToVh(400)
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    grid-auto-rows: pxToVh(82)
+    gap: pxToVh(13)
+    overflow-y: auto
+
+    &::-webkit-scrollbar
+      width: pxToVh(0) 
+
+    > .item
+      width: pxToVh(95)
+      height: pxToVh(82)
+      box-sizing: border-box
+      border: pxToVh(0.64) solid rgb(45, 45, 45)
+      border-radius: pxToVh(7.21)
+      background: rgb(36, 36, 36)
+      position: relative
+      transition: all 0.2s ease
+      cursor: pointer
+      display: flex
+      flex-direction: column
+      gap: pxToVh(5)
+      padding: pxToVh(7)
+
+      &:not(.disabled):hover
+        border: pxToVh(0.64) solid rgb(60, 60, 60)
+        background: rgb(48, 48, 48)
+
+        > .image
+          scale: 1.05
+
+      &.active
+        border: pxToVh(0.64) solid rgb(60, 60, 60)
+        background: rgb(48, 48, 48)
+
+        > .topRect
+          opacity: 1
+
+        > .bottomRect
+          opacity: 1
+    
+      &.disabled
+        opacity: 0.5
+
+      > .topRect
+        width: pxToVh(58)
+        height: pxToVh(3)
+        border-radius: 0 0 pxToVh(5) pxToVh(5)
+        background: rgb(72, 86, 249)
+        position: absolute
+        top: pxToVh(0)
+        left: 50%
+        transform: translateX(-50%)
+        opacity: 0
+        transition: opacity 0.5s ease
+
+      > .bottomRect
+        width: pxToVh(58)
+        height: pxToVh(3)
+        border-radius: pxToVh(5) pxToVh(5) 0 0 
+        background: rgb(72, 86, 249)
+        position: absolute
+        bottom: pxToVh(0)
+        left: 50%
+        transform: translateX(-50%)
+        opacity: 0
+        transition: opacity 0.5s ease
+
+      > .image
+        width: pxToVh(60)
+        height: auto
+        transition: scale 0.2s ease
+        align-self: center
+
+      > .name
+        color: rgb(255, 255, 255)
+        font-family: "ProximaNova"
+        font-size: pxToVh(9)
+        font-weight: 600
+        width: 100%
+        text-wrap: nowrap
+        overflow: hidden
+        text-overflow: ellipsis
+
+  > .button
+    width: 100%
+    height: pxToVh(45)
+    border-radius: pxToVh(6)
+    background: rgb(72, 86, 249)
+    display: flex
+    align-items: center
+    justify-content: center
+    cursor: pointer
+
+    &:hover
+      background: rgb(60, 72, 212)
+
+    &:active
+      background: rgb(48, 60, 185)
+
+    > span
+      color: rgb(255, 255, 255)
+      font-family: "ProximaNova"
+      font-size: pxToVh(12)
+      font-weight: 600

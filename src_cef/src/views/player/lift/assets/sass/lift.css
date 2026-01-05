@@ -1,0 +1,2180 @@
+#lift {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	font-family: 'UniNeue';
+	font-style: normal;
+	font-weight: bold;
+}
+@media (max-width: 799px) {
+	#lift {
+		padding-top: 20.25px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift {
+		padding-top: 22.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift {
+		padding-top: 29.025px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift {
+		padding-top: 30.825px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift {
+		padding-top: 33.75px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift {
+		padding-top: 31.5px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift {
+		padding-top: 38.25px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift {
+		padding-top: 36px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift {
+		padding-top: 42.75px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift {
+		padding-top: 45px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift {
+		padding-top: 45px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift {
+		padding-top: 56.25px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift {
+		padding-top: 60.75px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift {
+		padding-top: 58.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift {
+		padding-top: 56.25px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift {
+		padding-top: 74.25px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift {
+		padding-top: 90px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift {
+		padding-top: 74.25px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift {
+		padding-top: 101.25px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift {
+		padding-top: 141.75px;
+	}
+}
+@media (max-width: 799px) {
+	#lift {
+		padding-bottom: 20.25px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift {
+		padding-bottom: 22.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift {
+		padding-bottom: 29.025px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift {
+		padding-bottom: 30.825px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift {
+		padding-bottom: 33.75px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift {
+		padding-bottom: 31.5px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift {
+		padding-bottom: 38.25px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift {
+		padding-bottom: 36px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift {
+		padding-bottom: 42.75px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift {
+		padding-bottom: 45px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift {
+		padding-bottom: 45px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift {
+		padding-bottom: 56.25px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift {
+		padding-bottom: 60.75px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift {
+		padding-bottom: 58.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift {
+		padding-bottom: 56.25px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift {
+		padding-bottom: 74.25px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift {
+		padding-bottom: 90px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift {
+		padding-bottom: 74.25px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift {
+		padding-bottom: 101.25px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift {
+		padding-bottom: 141.75px;
+	}
+}
+@media (max-width: 799px) {
+	#lift {
+		padding-left: 64.8px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift {
+		padding-left: 72px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift {
+		padding-left: 92.88px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift {
+		padding-left: 98.64px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift {
+		padding-left: 108px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift {
+		padding-left: 100.8px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift {
+		padding-left: 122.4px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift {
+		padding-left: 115.2px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift {
+		padding-left: 136.8px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift {
+		padding-left: 144px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift {
+		padding-left: 144px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift {
+		padding-left: 180px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift {
+		padding-left: 194.4px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift {
+		padding-left: 187.2px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift {
+		padding-left: 180px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift {
+		padding-left: 237.6px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift {
+		padding-left: 288px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift {
+		padding-left: 237.6px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift {
+		padding-left: 324px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift {
+		padding-left: 453.6px;
+	}
+}
+@media (max-width: 799px) {
+	#lift {
+		padding-right: 64.8px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift {
+		padding-right: 72px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift {
+		padding-right: 92.88px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift {
+		padding-right: 98.64px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift {
+		padding-right: 108px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift {
+		padding-right: 100.8px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift {
+		padding-right: 122.4px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift {
+		padding-right: 115.2px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift {
+		padding-right: 136.8px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift {
+		padding-right: 144px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift {
+		padding-right: 144px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift {
+		padding-right: 180px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift {
+		padding-right: 194.4px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift {
+		padding-right: 187.2px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift {
+		padding-right: 180px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift {
+		padding-right: 237.6px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift {
+		padding-right: 288px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift {
+		padding-right: 237.6px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift {
+		padding-right: 324px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift {
+		padding-right: 453.6px;
+	}
+}
+#lift .module_lift {
+	background: rgba(27, 30, 40, 0.9);
+	overflow: hidden;
+}
+@media (max-width: 799px) {
+	#lift .module_lift {
+		border-radius: 2.7px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift {
+		border-radius: 3px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift {
+		border-radius: 3.87px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift {
+		border-radius: 4.11px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift {
+		border-radius: 4.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift {
+		border-radius: 4.2px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift {
+		border-radius: 5.1px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift {
+		border-radius: 4.8px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift {
+		border-radius: 5.7px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift {
+		border-radius: 6px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift {
+		border-radius: 6px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift {
+		border-radius: 7.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift {
+		border-radius: 8.1px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift {
+		border-radius: 7.8px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift {
+		border-radius: 7.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift {
+		border-radius: 9.9px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift {
+		border-radius: 12px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift {
+		border-radius: 9.9px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift {
+		border-radius: 13.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift {
+		border-radius: 18.9px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift {
+		width: 155.7px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift {
+		width: 173px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift {
+		width: 223.17px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift {
+		width: 237.01px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift {
+		width: 259.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift {
+		width: 242.2px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift {
+		width: 294.1px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift {
+		width: 276.8px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift {
+		width: 328.7px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift {
+		width: 346px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift {
+		width: 346px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift {
+		width: 432.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift {
+		width: 467.1px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift {
+		width: 449.8px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift {
+		width: 432.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift {
+		width: 570.9px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift {
+		width: 692px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift {
+		width: 570.9px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift {
+		width: 778.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift {
+		width: 1089.9px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift {
+		height: 94.5px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift {
+		height: 105px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift {
+		height: 135.45px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift {
+		height: 143.85px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift {
+		height: 157.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift {
+		height: 147px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift {
+		height: 178.5px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift {
+		height: 168px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift {
+		height: 199.5px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift {
+		height: 210px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift {
+		height: 210px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift {
+		height: 262.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift {
+		height: 283.5px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift {
+		height: 273px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift {
+		height: 262.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift {
+		height: 346.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift {
+		height: 420px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift {
+		height: 346.5px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift {
+		height: 472.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift {
+		height: 661.5px;
+	}
+}
+#lift .module_lift h1 {
+	width: 100%;
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba(23, 25, 33, 0.9);
+}
+@media (max-width: 799px) {
+	#lift .module_lift h1 {
+		height: 25.65px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift h1 {
+		height: 28.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift h1 {
+		height: 36.765px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift h1 {
+		height: 39.045px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift h1 {
+		height: 42.75px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift h1 {
+		height: 39.9px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift h1 {
+		height: 48.45px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift h1 {
+		height: 45.6px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift h1 {
+		height: 54.15px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift h1 {
+		height: 57px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift h1 {
+		height: 57px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift h1 {
+		height: 71.25px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift h1 {
+		height: 76.95px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift h1 {
+		height: 74.1px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift h1 {
+		height: 71.25px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift h1 {
+		height: 94.05px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift h1 {
+		height: 114px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift h1 {
+		height: 94.05px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift h1 {
+		height: 128.25px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift h1 {
+		height: 179.55px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift h1 {
+		font-size: 10.8px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift h1 {
+		font-size: 12px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift h1 {
+		font-size: 15.48px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift h1 {
+		font-size: 16.44px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift h1 {
+		font-size: 18px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift h1 {
+		font-size: 16.8px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift h1 {
+		font-size: 20.4px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift h1 {
+		font-size: 19.2px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift h1 {
+		font-size: 22.8px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift h1 {
+		font-size: 24px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift h1 {
+		font-size: 24px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift h1 {
+		font-size: 30px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift h1 {
+		font-size: 32.4px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift h1 {
+		font-size: 31.2px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift h1 {
+		font-size: 30px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift h1 {
+		font-size: 39.6px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift h1 {
+		font-size: 48px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift h1 {
+		font-size: 39.6px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift h1 {
+		font-size: 54px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift h1 {
+		font-size: 75.6px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift h1 {
+		margin-bottom: 9.9px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift h1 {
+		margin-bottom: 11px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift h1 {
+		margin-bottom: 14.19px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift h1 {
+		margin-bottom: 15.07px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift h1 {
+		margin-bottom: 16.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift h1 {
+		margin-bottom: 15.4px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift h1 {
+		margin-bottom: 18.7px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift h1 {
+		margin-bottom: 17.6px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift h1 {
+		margin-bottom: 20.9px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift h1 {
+		margin-bottom: 22px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift h1 {
+		margin-bottom: 22px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift h1 {
+		margin-bottom: 27.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift h1 {
+		margin-bottom: 29.7px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift h1 {
+		margin-bottom: 28.6px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift h1 {
+		margin-bottom: 27.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift h1 {
+		margin-bottom: 36.3px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift h1 {
+		margin-bottom: 44px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift h1 {
+		margin-bottom: 36.3px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift h1 {
+		margin-bottom: 49.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift h1 {
+		margin-bottom: 69.3px;
+	}
+}
+#lift .module_lift .flex {
+	display: flex;
+	justify-content: center;
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button.up {
+		margin-right: 9.9px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button.up {
+		margin-right: 11px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button.up {
+		margin-right: 14.19px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button.up {
+		margin-right: 15.07px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button.up {
+		margin-right: 16.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button.up {
+		margin-right: 15.4px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button.up {
+		margin-right: 18.7px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button.up {
+		margin-right: 17.6px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button.up {
+		margin-right: 20.9px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button.up {
+		margin-right: 22px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button.up {
+		margin-right: 22px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button.up {
+		margin-right: 27.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button.up {
+		margin-right: 29.7px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button.up {
+		margin-right: 28.6px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button.up {
+		margin-right: 27.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button.up {
+		margin-right: 36.3px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button.up {
+		margin-right: 44px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button.up {
+		margin-right: 36.3px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button.up {
+		margin-right: 49.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button.up {
+		margin-right: 69.3px;
+	}
+}
+#lift .module_lift .button {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-direction: column;
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button {
+		width: 63px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button {
+		width: 70px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button {
+		width: 90.3px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button {
+		width: 95.9px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button {
+		width: 105px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button {
+		width: 98px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button {
+		width: 119px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button {
+		width: 112px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button {
+		width: 133px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button {
+		width: 140px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button {
+		width: 140px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button {
+		width: 175px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button {
+		width: 189px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button {
+		width: 182px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button {
+		width: 175px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button {
+		width: 231px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button {
+		width: 280px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button {
+		width: 231px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button {
+		width: 315px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button {
+		width: 441px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button {
+		height: 49.05px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button {
+		height: 54.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button {
+		height: 70.305px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button {
+		height: 74.665px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button {
+		height: 81.75px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button {
+		height: 76.3px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button {
+		height: 92.65px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button {
+		height: 87.2px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button {
+		height: 103.55px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button {
+		height: 109px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button {
+		height: 109px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button {
+		height: 136.25px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button {
+		height: 147.15px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button {
+		height: 141.7px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button {
+		height: 136.25px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button {
+		height: 179.85px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button {
+		height: 218px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button {
+		height: 179.85px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button {
+		height: 245.25px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button {
+		height: 343.35px;
+	}
+}
+#lift .module_lift .button #btn-down:after {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='27' height='27' viewBox='0 0 27 27' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0)'%3e%3cpath d='M12.4512 26.5684L2.70034 16.8178C2.422 16.5394 2.26923 16.1685 2.26923 15.7729C2.26923 15.3769 2.42222 15.0062 2.70034 14.7278L3.58585 13.8425C3.86375 13.5644 4.23494 13.4112 4.63072 13.4112C5.02628 13.4112 5.40998 13.5644 5.68788 13.8425L11.3888 19.5309L11.3888 1.45865C11.3888 0.643824 12.0267 4.26512e-07 12.8417 4.62139e-07L14.0936 5.1686e-07C14.9086 5.52486e-07 15.6108 0.643824 15.6108 1.45865L15.6108 19.5955L21.3436 13.8428C21.6219 13.5646 21.983 13.4114 22.3788 13.4114C22.7741 13.4114 23.1405 13.5646 23.4186 13.8428L24.3013 14.728C24.5796 15.0064 24.7313 15.3771 24.7313 15.7731C24.7313 16.1687 24.5776 16.5397 24.2993 16.818L14.5486 26.5686C14.2694 26.8476 13.8967 27.0011 13.5005 27C13.1029 27.0008 12.73 26.8476 12.4512 26.5684Z' fill='white'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0'%3e%3crect width='27' height='27' transform='matrix(-4.37114e-08 1 1 4.37114e-08 0 0)' fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e ");
+}
+#lift .module_lift .button #btn-up:after {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='27' height='27' viewBox='0 0 27 27' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0)'%3e%3cpath d='M14.5488 0.431585L24.2997 10.1822C24.578 10.4606 24.7308 10.8315 24.7308 11.2271C24.7308 11.6231 24.5778 11.9938 24.2997 12.2722L23.4142 13.1575C23.1363 13.4356 22.7651 13.5888 22.3693 13.5888C21.9737 13.5888 21.59 13.4356 21.3121 13.1575L15.6112 7.46908L15.6112 25.5414C15.6112 26.3562 14.9733 27 14.1583 27L12.9064 27C12.0914 27 11.3892 26.3562 11.3892 25.5414L11.3892 7.40455L5.65642 13.1572C5.37808 13.4354 5.01698 13.5886 4.6212 13.5886C4.22587 13.5886 3.8595 13.4354 3.58138 13.1572L2.69873 12.272C2.4204 11.9936 2.26871 11.6229 2.26871 11.2269C2.26871 10.8313 2.42237 10.4603 2.70071 10.182L12.4514 0.431366C12.7306 0.152368 13.1033 -0.00106825 13.4995 3.03836e-05C13.8971 -0.000848899 14.27 0.152368 14.5488 0.431585Z' fill='white'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0'%3e%3crect width='27' height='27' transform='matrix(1.19249e-08 -1 -1 -1.19249e-08 27 27)' fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e ");
+}
+#lift .module_lift .button #btn-stop {
+	background: #d33437;
+}
+#lift .module_lift .button #btn-stop:hover {
+	background: #cc1e21;
+}
+#lift .module_lift .button #btn-start {
+	background: #27ae60;
+}
+#lift .module_lift .button #btn-start:hover {
+	background: #01a948;
+}
+#lift .module_lift .button .btn.arrow:after {
+	content: '';
+	background-size: 100%;
+	position: absolute;
+	background-repeat: no-repeat;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	margin: auto;
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 12.15px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 13.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 17.415px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 18.495px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 20.25px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 18.9px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 22.95px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 21.6px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 25.65px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 27px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 27px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 33.75px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 36.45px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 35.1px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 33.75px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 44.55px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 54px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 44.55px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 60.75px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.arrow:after {
+		width: 85.05px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 12.15px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 13.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 17.415px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 18.495px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 20.25px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 18.9px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 22.95px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 21.6px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 25.65px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 27px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 27px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 33.75px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 36.45px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 35.1px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 33.75px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 44.55px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 54px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 44.55px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 60.75px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.arrow:after {
+		height: 85.05px;
+	}
+}
+#lift .module_lift .button .btn.arrow:hover {
+	background: #4b5573;
+}
+#lift .module_lift .button .btn.arrow {
+	position: relative;
+	background: #303648;
+	transition: background ease 0.1s;
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 22.5px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 25px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 32.25px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 34.25px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 37.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 35px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 42.5px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 40px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 47.5px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 50px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 50px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 62.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 67.5px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 65px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 62.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 82.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 100px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 82.5px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 112.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.arrow {
+		border-radius: 157.5px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 21.6px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 24px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 30.96px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 32.88px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 36px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 33.6px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 40.8px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 38.4px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 45.6px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 48px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 48px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 60px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 64.8px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 62.4px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 60px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 79.2px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 96px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 79.2px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 108px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.arrow {
+		width: 151.2px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 21.6px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 24px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 30.96px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 32.88px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 36px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 33.6px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 40.8px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 38.4px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 45.6px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 48px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 48px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 60px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 64.8px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 62.4px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 60px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 79.2px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 96px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 79.2px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 108px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.arrow {
+		height: 151.2px;
+	}
+}
+#lift .module_lift .button .btn.set {
+	width: 100%;
+	font-weight: bold;
+	transition: background ease 0.1s;
+	align-items: center;
+	justify-content: center;
+	display: flex;
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 8.1px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 9px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 11.61px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 12.33px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 13.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 12.6px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 15.3px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 14.4px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 17.1px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 18px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 18px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 22.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 24.3px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 23.4px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 22.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 29.7px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 36px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 29.7px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 40.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.set {
+		font-size: 56.7px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 0.9px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.29px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.37px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.5px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.4px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.7px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.6px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 1.9px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 2px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 2px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 2.5px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 2.7px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 2.6px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 2.5px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 3.3px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 4px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 3.3px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 4.5px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.set {
+		border-radius: 6.3px;
+	}
+}
+@media (max-width: 799px) {
+	#lift .module_lift .button .btn.set {
+		height: 17.55px;
+	}
+}
+@media (min-width: 800px) and (max-width: 999px) {
+	#lift .module_lift .button .btn.set {
+		height: 19.5px;
+	}
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+	#lift .module_lift .button .btn.set {
+		height: 25.155px;
+	}
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+	#lift .module_lift .button .btn.set {
+		height: 26.715px;
+	}
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+	#lift .module_lift .button .btn.set {
+		height: 29.25px;
+	}
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+	#lift .module_lift .button .btn.set {
+		height: 27.3px;
+	}
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+	#lift .module_lift .button .btn.set {
+		height: 33.15px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+	#lift .module_lift .button .btn.set {
+		height: 31.2px;
+	}
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+	#lift .module_lift .button .btn.set {
+		height: 37.05px;
+	}
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+	#lift .module_lift .button .btn.set {
+		height: 39px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+	#lift .module_lift .button .btn.set {
+		height: 39px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+	#lift .module_lift .button .btn.set {
+		height: 48.75px;
+	}
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+	#lift .module_lift .button .btn.set {
+		height: 52.65px;
+	}
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+	#lift .module_lift .button .btn.set {
+		height: 50.7px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+	#lift .module_lift .button .btn.set {
+		height: 48.75px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.set {
+		height: 64.35px;
+	}
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.set {
+		height: 78px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+	#lift .module_lift .button .btn.set {
+		height: 64.35px;
+	}
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+	#lift .module_lift .button .btn.set {
+		height: 87.75px;
+	}
+}
+@media (min-width: 6000px) {
+	#lift .module_lift .button .btn.set {
+		height: 122.85px;
+	}
+} /*# sourceMappingURL=lift.css.map */

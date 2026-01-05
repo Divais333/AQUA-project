@@ -1,0 +1,56 @@
+{
+  "max_boosters_per_time": 2,
+  "items": {
+    "Spank": {
+      "type": 2,
+      "is_drug_addiction": true,
+      "cooldown_after_hit": 5,
+      "resist": 10,
+      "duration": 60,
+      "instant_heal": 0,
+      "scenario": {
+        "prop": 0,
+        "animation_dictionary": "amb@code_human_wander_smoking@male@idle_a",
+        "animation_name": "idle_a",
+        "animation_flag": 49,
+        "duration": 3,
+        "sound": null
+      }
+    },
+    "Medovuha": {
+      "type": 1,
+      "is_drug_addiction": false,
+      "cooldown_after_hit": 0,
+      "resist": 40,
+      "duration": 120,
+      "instant_heal": 15,
+      "scenario": {
+        "prop": 0,
+        "animation_dictionary": "amb@code_human_wander_smoking@male@idle_a",
+        "animation_name": "idle_a",
+        "animation_flag": 49,
+        "duration": 3,
+        "sound": null
+      }
+    },
+    "Analgetic": {
+      "type": 0,
+      "is_drug_addiction": false,
+      "cooldown_after_hit": 0,
+      "resist": 25,
+      "duration": 120,
+      "instant_heal": 25,
+      "scenario": {
+        "prop": 0,
+        "animation_dictionary": "amb@code_human_wander_smoking@male@idle_a",
+        "animation_name": "idle_a",
+        "animation_flag": 49,
+        "duration": 3,
+        "sound": {
+          "url": "",
+          "delay": 0
+        }
+      }
+    }
+  }
+}

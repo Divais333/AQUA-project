@@ -1,0 +1,260 @@
+.inputmenu,
+.dialog_block {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 35vw;
+	z-index: 10;
+	zoom: 80%;
+	height: auto;
+	color: #fff;
+	letter-spacing: 0;
+	font-size: 0.8vw;
+	padding-bottom: 1vw;
+    user-select: none;
+	border-radius: 0.75vw;
+	font-family: Montserrat;
+	background: rgba(22,22,22);
+}
+.inputmenu,
+.dialog_block,
+.deathh {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 35vw;
+	z-index: 10;
+	zoom: 80%;
+	height: auto;
+	color: #fff;
+	letter-spacing: 0;
+	font-size: 0.8vw;
+	padding-bottom: 1vw;
+    user-select: none;
+	border-radius: 0.75vw;
+	font-family: Montserrat;
+	background: rgba(22,22,22);
+}
+.dialog__header {
+	position: relative;
+	padding-top: 1.9vw;
+	font-size: 1.2vw;
+	margin-left: 2.5vw;
+	font-weight: 600;
+	letter-spacing: 0;
+	padding-right: 2.5vw;
+}
+.dialog__description {
+	position: relative;
+	padding-top: 1.75vw;
+	font-size: 0.9vw;
+	margin-left: 2.5vw;
+	padding-right: 2.5vw;
+	font-weight: 600;
+	letter-spacing: 0;
+	color: #999999;
+}
+.exit_btn {
+	position: absolute;
+	right: 2.25vw;
+	top: 1.75vw;
+	width: 2.25vw;
+	height: 2.25vw;
+	background: none;
+	border-radius: 0.4vw;
+	text-align: center;
+	line-height: 2.4vw;
+	font-size: 0.8vw;
+	border: 0.175vh solid #2c2c2c;
+}
+.dialog__btns {
+	position: relative;
+	margin-left: 2.5vw;
+	width: 35vw;
+	display: flex;
+	height: 3vw;
+	margin-top: 3vw;
+	margin-bottom: 1.5vw
+}
+.dialog__btns__btn:hover {
+	background: #00c0ff;
+	color: white;
+	transition: all .33s;
+}
+.inputmenu input {
+	position: relative;
+	margin-left: 2.5vw;
+	width: 29vw;
+	border: none;
+	margin-top: 1.75vw;
+	outline: none;
+	border-radius: 0.3vw;
+	padding-left: 1vw;
+	height: 3vw;
+	background: rgb(255,255,255,.05);
+	color: #fff;
+	font-family: Montserrat;
+	font-size: 0.8vw;
+	font-weight: 500;
+}
+.dialog__btns__btn {
+	position: relative;
+	width: 14.5vw;
+	transition: box-shadow .2s;
+	margin-left: 1vw;
+	left: -1vw;
+	text-align: center;
+	transition: all .33s;
+	line-height: 3.6vw;
+	font-size: 0.9vw;
+	color: #999999;
+	font-family: Montserrat;
+	font-weight: 600;
+	height: 3.5vw;
+	border-radius: 0.5vw;
+	background: #2c2c2c;
+}
+
+
+.UpDownSlide-enter-active {
+    animation: UpDownSlide-enter .2s;
+}
+
+.UpDownSlide-leave-active {
+    animation: UpDownSlide-leave .2s;
+}
+
+@keyframes UpDownSlide-enter {
+    from {
+        transform: translate(-50%,100%);
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%,-50%);
+    }
+}
+
+@keyframes UpDownSlide-leave {
+    from {
+        transform: translate(-50%,-50%);
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+        transform: translate(-50%,-100%);
+    }
+}
+
+
+.deathmenu_block  {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 40vw;
+	height: 10.5vw;
+	border-radius: 0.5vw;
+	background: rgb(0,0,0,.9);
+}
+.deathmenu_block img {
+	position: relative;
+	width: 5vw;
+	left: 50%;
+	transform: translate(-50%,0);
+}
+.deathmenu_block header {
+	position: relative;
+	width: 100%;
+	margin-left: 1vw;
+	font-size: 1.4vw;
+	font-weight: 500;
+	margin-top: 1vw;
+	text-shadow: 0 0 .2vw #00000070;
+}
+.deathmenu_description {
+	position: relative;
+	width: auto;
+	padding-left: 1.2vw;
+	padding-top: .5vw;
+	padding-bottom: .5vw;
+	background: rgba(25,25,25);
+	border-radius: .25vw;
+	font-size: .75vw;
+	margin-top: .5vw;
+}
+.deathmenu_btn1.two {
+	text-align: center;
+	line-height: 2.5vw;
+	right: 1vw;
+	position: absolute;
+	font-size: .7vw;
+	margin-top: .5vw;
+	width: 47%;
+	bottom: 1vw;
+	height: 2.5vw;
+	border-radius: .25vw;
+	background: #252525;
+	transition: background .33s;
+}
+.deathmenu_btn:hover,
+.deathmenu_btn1:hover {
+	background: #353535;
+	transition: background .33s;
+}
+.deathmenu_btn {
+	position: absolute;
+	left: 1vw;
+	font-size: .7vw;
+	margin-top: .5vw;
+	width: 47%;
+	text-align: center;
+	line-height: 2.5vw;
+	bottom: 1vw;
+	height: 2.5vw;
+	border-radius: .25vw;
+	transition: background .33s;
+	background: #252525;
+}
+.deathmenu_btn a {
+	position: absolute;
+	width: 100%;
+	top: .4vw;
+	text-align: center;
+}
+.deathmenu_btn p {
+	position: absolute;
+	width: 100%;
+	opacity: .7;
+	top: 1.2vw;
+	text-align: center;
+}
+.deathmenu_youdeath {
+	position: absolute;
+	top: 1.5vw;
+}
+.deathmenu_youdeath img {
+	width: 1vw;
+	position: absolute;
+	left: .5vw;
+	top: 1vw;
+}
+.deathmenu_youdeath a {
+	font-size: .6vw;
+	left: 1.5vw;
+	top: 1.1vw;
+	position: relative;
+}
+.deathmenu_background {
+	position: absolute;
+	width: 150%;
+	height: 150%;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	z-index: -1;
+	border-radius: 100vw;
+	background: rgba(22,21,35,.20);
+}

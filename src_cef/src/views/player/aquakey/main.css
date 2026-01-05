@@ -1,0 +1,272 @@
+.aquakey {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 105.5556vh;
+    width: 105.5556vh;
+    height: 77.963vh;
+    border-radius: 0.9259vh;
+    background: rgb(239, 239, 239);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.aquakey .keycategory {
+    gap: 1.0185vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 3.7037vh;
+    width: 96.0185vh;
+    margin-left: 4.6296vh;
+    margin-right: 4.9074vh;
+}
+
+.aquakey .keylist {
+    width: 96.2963vh;
+    margin-top: 5.2778vh;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 0.9259vh;
+    max-height: 62.5926vh;
+    overflow: auto;
+}
+
+.aquakey .keylist::-webkit-scrollbar {
+  width: 0vh;
+}
+.aquakey .keylist::-webkit-scrollbar-track {
+  background: orange;
+}
+.aquakey .keylist::-webkit-scrollbar-thumb {
+  background-color: blue;
+  border-radius: 1.8519vh; 
+  border: 0.2778vh solid orange;
+}
+
+.aquakey .keylist .klblock {
+    width: 31.4815vh;
+    height: 25.9259vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(46, 46, 46, 0.1);
+    border-radius: 0.5556vh;
+    background: rgb(252, 252, 252);
+}
+
+.aquakey .keylist .klblock h1 {
+    color: rgb(33, 33, 33);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 700;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 1.8519vh;
+    margin-left: 2.037vh;
+}
+
+.aquakey .keylist .klblock .blockrent {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 1.8519vh;
+    margin-top: 0.7407vh;
+    height: 1.5741vh;
+}
+
+.aquakey .keylist .klblock img {
+    width: 25vh;
+    height: 14.1028vh;
+    position: relative;
+    margin-left: 1.7593vh;
+    margin-top: -1.0185vh;
+}
+
+.aquakey .keylist .klblock .infocar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 1.2676vh;
+}
+
+.aquakey .keylist .klblock .infocar .icleft {
+    margin-left: 1.9444vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.aquakey .keylist .klblock .infocar .icright {
+    margin-right: 1.9444vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.aquakey .keylist .klblock .infocar p {
+    color: rgba(33, 33, 33, 0.5);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.aquakey .keylist .klblock .infocar span {
+    color: rgb(33, 33, 33);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 0.7407vh;
+}
+
+.aquakey .keylist .klblock .blockrent svg {
+    width: 1.4815vh;
+    height: 1.4815vh;
+    margin-right: 0.5556vh;
+}
+
+.aquakey .keylist .klblock .blockrent p {
+    color: rgba(33, 33, 33, 0.8);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0vh;
+    text-align: left;
+}
+
+.aquakey .keycategory .kcat {
+    height: 3.8889vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(46, 46, 46, 0.1);
+    border-radius: 1.9444vh;
+    background: rgb(250, 250, 250);
+    padding-left: 1.3889vh;
+    padding-right: 1.8519vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.aquakey .keycategory .exitblock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.aquakey .keycategory .exitblock p {
+    color: #212121;
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-right: 1.0185vh;
+}
+
+.aquakey .keycategory .exitblock span {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.1111vh;
+    font-weight: 600;
+    line-height: 1.3889vh;
+    letter-spacing: 0%;
+    text-align: right;
+    border-radius: 0.1852vh;
+    background: rgb(33, 33, 33);
+    padding: 0.463vh 0.8333vh;
+}
+
+.aquakey .keycategory .kcat svg {
+    width: 1.4815vh;
+    height: 1.4815vh;
+    fill: #8C8C8C;
+    margin-right: 0.7407vh;
+}
+
+.aquakey .keycategory .kcat p {
+    color: rgb(16, 16, 16);
+    font-family: Proxima Nova;
+    font-size: 1.3889vh;
+    font-weight: 400;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.aquakey .keycategory .kcat.active {
+    border-radius: 1.9444vh;
+    background: rgb(46, 46, 46);
+}
+
+.aquakey .keycategory .kcat.active svg {
+    fill: #fff;
+}
+
+.aquakey .keycategory .kcat.active p {
+    color: #fff;
+}
+
+.aquakey .keycategory .kcat:hover {
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(46, 46, 46, 0.1);
+    border-radius: 1.9444vh;
+    background: rgb(219, 219, 219);
+}
+
+.aquakey .keycategory .kcat:hover svg {
+    fill: rgb(16, 16, 16);
+}
+
+.aquakey p, .aquakey h1 {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.aquakey .keylist .klblock:hover {
+    box-sizing: border-box;
+    border: 0.0926vh solid rgba(46, 46, 46, 0.1);
+    border-radius: 0.5556vh;
+    background: rgb(46, 46, 46);
+}
+
+.aquakey .keylist .klblock:hover h1 {
+    color: #fff;
+}
+
+.aquakey .keylist .klblock:hover .blockrent p {
+    color: #fff;
+}
+
+.aquakey .keylist .klblock:hover .infocar p {
+    color: rgba(255,255,255, 0.5);
+}
+
+.aquakey .keylist .klblock:hover .infocar span {
+    color: #fff;
+}

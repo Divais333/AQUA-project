@@ -1,0 +1,35 @@
+#intro * {
+    font-family: 'ProximaNova', sans-serif;
+}
+
+.intro_container {
+    position: absolute;
+    left: 0; top: 0;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(var(--main-auth-bgColor), .45), transparent);
+}
+
+.intro_container_logo {
+    position: absolute;
+    left: 40%; 
+    top: 10vh;
+    transform: translateX(-50%);
+    width: 50vh;
+    display: flex;
+    flex-direction: column;
+    gap: 4vh;
+}
+
+.intro_container_logo_text {
+    text-align: center;
+    font-size: 2.5vh;
+    font-weight: 500;
+
+    color: rgba(255, 255, 255);
+}
+
+.intro_container_logo_text a {
+    color: rgba(var(--main-auth-color));
+    font-weight: 600;
+}

@@ -1,0 +1,290 @@
+@import @styles/mixins.sass
+
+#jobselector
+	position: relative
+	width: 100%
+	height: 100%
+
+	font-weight: 600
+	color: #fff
+	background: radial-gradient(50% 50% at 50% 50%, rgba(21, 21, 21, 0.92) 0%, rgba(3, 3, 3, 0.92) 100%)
+	z-index: 0
+
+	.jobselector__select
+	height: 100vh // Высота равна 100% высоты вьюпорта
+	overflow-y: auto // Добавляет вертикальную прокрутку
+
+	@media (max-width: 600px) // Адаптивность для экранов шириной до 600px
+		height: auto
+		max-height: 100vh
+
+
+
+	.jobselector
+		position: absolute
+		width: 100%
+		height: 100%
+		z-index: 1
+		@include fluid("padding", 50)
+		background: linear-gradient(180deg, rgba(2, 206, 255, 0.2944) -75%, rgba(2, 206, 255, 0.396024) 45%, rgba(7, 7, 7, 0.4692) 100%)
+
+		&__title
+			font-weight: 500
+			@include fluid("font-size", 60)
+			@include fluid("line-height", 74)
+			letter-spacing: 0.05em
+			text-transform: uppercase
+			@include fluid("margin-bottom", 15)
+
+			&__subtext
+				font-weight: 700
+
+		&__subtitle
+			font-weight: 500
+			@include fluid("font-size", 26)
+			@include fluid("line-height", 30)
+			letter-spacing: 0.05em
+			opacity: 0.5
+			@include fluid("margin-bottom", 54)
+
+		&__select
+			@include fluid("width", 1440)
+			display: grid
+			grid-template-columns: repeat(4, 1fr)
+			grid-template-rows: repeat(2, 1fr)
+			@include fluid("grid-column-gap", 80)
+			@include fluid("grid-row-gap", 45)
+
+			&_button
+				display: flex
+				justify-content: center
+				align-items: center
+				background: rgba(197, 197, 197, 0.15)
+				color: #fff
+				@include fluid("width", 300)
+				@include fluid("height", 65)
+				@include fluid("border-bottom-left-radius", 15)
+				@include fluid("border-bottom-right-radius", 15)
+				@include fluid("font-size", 20)
+				@include fluid("line-height", 24)
+				transition: background 0.5s ease, color 0.5s ease
+
+				&:hover
+					background: #fff
+					color: #000
+					transition: background 0.5s ease, color 0.5s ease
+
+			.disable
+				background: rgba(197, 197, 197, 0.10) !important
+				color: #fff !important
+
+			&_items
+				display: flex
+				flex-direction: column
+				@include fluid("width", 300)
+
+			&_item
+				@include fluid("width", 300)
+				@include fluid("height", 240)
+				@include fluid("border-top-left-radius", 15)
+				@include fluid("border-top-right-radius", 15)
+				@include fluid("padding", 16)
+				@include fluid("margin-bottom", 8)
+				display: flex
+				flex-direction: column
+				justify-content: space-between
+
+				&_image
+					position: absolute
+					@include fluid("width", 300)
+					@include fluid("height", 240)
+					background-size: contain
+					background-position: center
+					background-repeat: no-repeat
+
+				&_title
+					@include fluid("font-size", 20)
+					@include fluid("line-height", 24)
+
+				&_available
+					@include fluid("width", 120)
+					@include fluid("height", 30)
+					@include fluid("border-radius", 5)
+					display: flex
+					justify-content: center
+					align-items: center
+					@include fluid("font-size", 16)
+					@include fluid("line-height", 18)
+
+				.electrician_image
+					background-image: url('../images/electrician.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.lawnmower_image
+					background-image: url('../images/lawnmower.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.deliveryman_image
+					background-image: url('../images/deliveryman.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.taxi_image
+					background-image: url('../images/taxi.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.bus_image
+					background-image: url('../images/bus.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.automechanic_image
+					background-image: url('../images/automechanic.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.trucker_image
+					background-image: url('../images/trucker.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.collector_image
+					background-image: url('../images/collector.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)
+				.truckertrailer_image
+					background-image: url('../images/truckertrailer.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)	
+				.driver_image
+					background-image: url('../images/driver.png')
+					@include fluid("background-position-x", -19)
+					@include fluid("background-position-y", -16)	
+
+				.electrician_title_available
+					background: #0066FF
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.lawnmower_title_available
+					background: #39BB24
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.deliveryman_title_available
+					background: #807052
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.taxi_title_available
+					background: #C1891F
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.bus_title_available
+					background: #6453aa
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.automechanic_title_available
+					background: #D95E1A
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.trucker_title_available
+					background: #B71633
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.truckertrailer_title_available
+					background: #B71633
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+				.driver_title_available
+					background: #000000
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')	
+				.collector_title_available
+					background: #8DB716
+					@include fluid("border", 2, 'solid rbga(0, 0, 0, 0)')
+
+				.electrician_title_unavailable
+					background: rgba(46, 71, 134, 0.22)
+					@include fluid("border", 2, 'solid #00A3FF')
+				.lawnmower_title_unavailable
+					background: rgba(39, 89, 31, 0.22)
+					@include fluid("border", 2, 'solid #39BB24')
+				.deliveryman_title_unavailable
+					background: rgba(96, 82, 55, 0.22)
+					@include fluid("border", 2, 'solid #807052')
+				.taxi_title_unavailable
+					background: rgba(180, 127, 24, 0.22)
+					@include fluid("border", 2, 'solid #C1891F')
+				.bus_title_unavailable
+					background: rgba(81, 54, 117, 0.22)
+					@include fluid("border", 2, 'solid #6453AA')
+				.automechanic_title_unavailable
+					background: rgba(117, 76, 54, 0.22)
+					@include fluid("border", 2, 'solid #D95E1A')
+				.trucker_title_unavailable
+					background: rgba(122, 16, 35, 0.22)
+					@include fluid("border", 2, 'solid #B71633')
+				.truckertrailer_title_unavailable
+					background: rgba(122, 16, 35, 0.22)
+					@include fluid("border", 2, 'solid #B71633')	
+				.driver_title_unavailable
+					background: rgba(0, 109, 117, 0.22)
+					@include fluid("border", 2, 'solid #000000')			
+				.collector_title_unavailable
+					background: rgba(86, 104, 47, 0.22)
+					@include fluid("border", 2, 'solid #8DB716')
+
+			.electrician
+				grid-area: 1 / 1 / 2 / 2
+				background: rgba(46, 71, 134, 0.22)
+				@include fluid("border", 2, 'solid #00A3FF')
+			.lawnmower
+				grid-area: 1 / 2 / 2 / 3
+				background: rgba(39, 89, 31, 0.22)
+				@include fluid("border", 2, 'solid #24FF00')
+			.deliveryman
+				grid-area: 1 / 3 / 2 / 4
+				background: rgba(96, 82, 55, 0.22)
+				@include fluid("border", 2, 'solid #807052')
+			.taxi
+				grid-area: 1 / 4 / 2 / 5
+				background: rgba(180, 127, 24, 0.22)
+				@include fluid("border", 2, 'solid #FFAB07')
+			.bus
+				grid-area: 2 / 1 / 3 / 2
+				background: rgba(81, 54, 117, 0.22)
+				@include fluid("border", 2, 'solid #6453AA')
+			.automechanic
+				grid-area: 2 / 2 / 3 / 3
+				background: rgba(117, 76, 54, 0.22)
+				@include fluid("border", 2, 'solid #984F27')
+			.trucker
+				grid-area: 2 / 3 / 3 / 4
+				background: rgba(122, 16, 35, 0.22)
+				@include fluid("border", 2, 'solid #EE1139')
+			.truckertrailer
+				grid-area: 2 / 3 / 3 / 4
+				background: rgba(122, 16, 35, 0.22)
+				@include fluid("border", 2, 'solid #EE1139')	
+			.driver
+				grid-area: 2 / 3 / 3 / 4
+				background: rgba(0, 109, 117, 0.22)
+				@include fluid("border", 2, 'solid #000000')		
+			.collector
+				grid-area: 2 / 4 / 3 / 5
+				background: rgba(86, 104, 47, 0.22)
+				@include fluid("border", 2, 'solid #90B529')
+
+		&__exit
+			position: fixed
+			@include fluid("bottom", 20)
+			@include fluid("right", 35)
+
+			display: flex
+			align-items: center
+			@include fluid("height", 48)
+			width: auto
+			background: rgba(121, 121, 121, 0.14)
+			@include fluid("border-radius", 12)
+			@include fluid("font-size", 16)
+			@include fluid("line-height", 20)
+
+			&_button
+				@include fluid("margin-left", 16)
+				@include fluid("margin-right", 16)
+
+			&_text
+				@include fluid("height", 48)
+				color: white
+				background: rgba(147, 147, 147, 0.14)
+				@include fluid("border-radius", 12)
+
+				@include fluid("padding-left", 16)
+				@include fluid("padding-right", 16)
+				@include fluid("padding-top", 14)
+				@include fluid("padding-bottom", 14)

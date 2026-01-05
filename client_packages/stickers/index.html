@@ -1,0 +1,264 @@
+<html>
+    <title>Aqua Cef | @merumond</title>
+    <head>
+        <script src="./axios.js"></script>
+    </head>
+    <body>
+       <div class="edit" id="editor" style="overflow: hidden;"></div>
+    </body>
+    
+    <style>
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0; 
+            opacity: 1; 
+            overflow: hidden;
+        }
+
+        .edit {
+            position: absolute;
+            overflow: hidden;
+            opacity: 1;
+            transform: scale(-1, 1)
+        }
+    </style>
+</html>
+
+
+
+<script>
+    let globalCanvas;
+
+    async function uploadImage()
+    {
+        const canvas = globalCanvas;
+
+        let image64 = canvas.toDataURL('image/png');
+        image64 = image64.replace(/^data:image\/[a-z]+;base64,/, "");
+
+        const response = await axios.post(
+            "https://pub-4501d4b958964ff2986cc4c5bb1dc73d.r2.dev/www/test.php",
+            {
+                image: image64,
+            },
+            {
+                headers: {
+                    'Content-Type': 'multipart/form-data'
+                }
+            }
+            
+        );
+      
+        mp.trigger('client:sticker:set_vehicle_texture', response.data);
+       
+    }
+
+    window.save = () => {
+        uploadImage();
+    }
+
+    let images = [];
+    let activeImage = 0;
+
+    window.addImage = async (url, name) => {
+        const img = new Image();
+        img.src = url;
+        img.crossOrigin = 'anonymous' 
+
+        await loadImage(url);
+
+        const canvas = globalCanvas;
+
+        const ctx = canvas.getContext('2d');
+
+        let data = {
+            image: img,
+            scaleX: 1.0,
+            scaleY: 1.0,
+            x: (canvas.width / 2) - (img.width / 2),
+            y: (canvas.height / 2) - (img.height / 2),
+            rotate: 0,
+            flipH: false,
+            flipV: false,
+        }
+
+        images.push(data);
+
+        activeImage = images.length - 1;
+
+        rewrite();
+    }
+    
+    window.removeImage = (index) => {
+        images.splice(index, 1);
+
+        rewrite();
+    }
+
+    window.moveImages = (ids) => {
+
+        let indexes = JSON.parse(ids);
+
+        let newImages = [];
+
+        for(let i = 0; i < indexes.length; i++){
+            var image = images.find((t) => t.id == indexes[i])
+            newImages.push(image);
+        }
+
+        images = newImages;
+
+        rewrite();
+    }
+
+    function rewrite()
+    {
+        const canvas = globalCanvas;
+
+        const ctx = canvas.getContext('2d');
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for(let i = 0; i < images.length; i++)
+        {
+            draw(images[i]);
+        }
+
+        //const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    }
+
+    window.moveImage = (dx, dy) => {
+        images[activeImage].x += dx;
+        images[activeImage].y += dy;
+
+        rewrite();
+    }
+
+    window.setCurrent = (index) => {
+        activeImage = index;  
+    }
+
+    window.flipImageH = () => {
+        images[activeImage].flipH = !images[activeImage].flipH;
+
+        rewrite();
+    }
+
+    window.flipImageV = () => {
+        images[activeImage].flipV = !images[activeImage].flipV;
+
+        rewrite();
+    }
+
+    function draw (image)
+    {
+        let canvass = document.getElementsByTagName('canvas');
+
+        const canvas = canvass[0];
+
+        const ctx = canvas.getContext('2d');
+
+        ctx.save();
+
+        ctx.translate(image.x + image.image.width * 0.5 * image.scaleX , image.y + image.image.height * 0.5 * image.scaleY);  
+
+        ctx.rotate(DegToRad(image.rotate)); 
+
+        ctx.translate(-image.x - image.image.width * 0.5 * image.scaleX, -image.y -image.image.height * 0.5 * image.scaleY)
+
+        let posX = image.x;
+        let posY = image.y;
+
+        if(image.flipH || image.flipV)
+        {
+            var scaleH = image.flipH ? -1 : 1; // Set horizontal scale to -1 if flip horizontal
+            var scaleV = image.flipV ? -1 : 1; // Set verical scale to -1 if flip vertical
+
+            ctx.scale(scaleH, scaleV);
+
+            if(image.flipH){
+                posX = ( image.x + (image.image.width * image.scaleX)) * -1;
+            }
+
+            if(image.flipV){
+                posY = ( image.y + (image.image.height * image.scaleY)) * -1;
+            }
+        }
+
+        ctx.drawImage(image.image, posX, posY, image.image.width * image.scaleX, image.image.height * image.scaleY);
+
+        ctx.restore();
+    }
+
+    window.rotate = (x) => {
+        images[activeImage].rotate += x;
+
+        rewrite();
+    }
+
+    window.scaleX = (x) => {
+        let before = images[activeImage].image.width * images[activeImage].scaleX;
+        let after = images[activeImage].image.width * (images[activeImage].scaleX + x);
+
+        let raz = (after - before) / 2;
+
+        images[activeImage].scaleX += x;
+        images[activeImage].x -= raz;
+
+        rewrite();
+    }
+
+    window.scaleY = (x) => {
+
+        let before = images[activeImage].image.height * images[activeImage].scaleY;
+        let after = images[activeImage].image.height * (images[activeImage].scaleY + x);
+
+        let raz = (after - before) / 2;
+
+        images[activeImage].scaleY += x;
+        images[activeImage].y -= raz;
+
+        rewrite();
+    }
+
+    function DegToRad (d){ return d * 0.01745};  
+
+    const loadImage = path => {
+        return new Promise((resolve, reject) => {
+            const img = new Image()
+            img.crossOrigin = 'anonymous' // to avoid CORS if used with Canvas
+            img.src = path
+            img.onload = () => {
+            resolve(img)
+            }
+            img.onerror = e => {
+            reject(e)
+            }
+        })
+    }
+
+    document.body.onload = test();
+
+    function test() {
+      //if(mp != undefined) mp.trigger('client:loaded', 'start');
+      const width = 1024;
+      const height = 1024;
+    
+      let canvas = document.createElement('canvas');
+
+      globalCanvas = canvas;
+
+      canvas.width = width;
+      canvas.height = height;
+
+      const ctx = canvas.getContext('2d');
+     
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      const currentDiv = document.getElementById("editor");
+
+      currentDiv.appendChild(canvas)
+    }
+
+</script>

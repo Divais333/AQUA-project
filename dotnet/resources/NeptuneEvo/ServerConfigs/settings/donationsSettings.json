@@ -1,0 +1,12 @@
+﻿{
+  "IsCheck": false,
+  "IsSaleEnable": false,
+  "Convert": 2,
+  "Multiplier": 200,
+  "HappyHoursRB": 50,
+  "Name": "MainDB",
+  "Server": "127.0.0.1",
+  "DataBase": "ap_main",
+  "User": "root",
+  "Password": "root"
+}

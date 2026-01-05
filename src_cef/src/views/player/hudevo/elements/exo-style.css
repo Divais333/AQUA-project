@@ -1,0 +1,328 @@
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	user-select: none;
+}
+
+.hud-logo-exo {
+	width: 100vw;
+	height: 100vh;
+	/* background-color: red; */
+	display: flex;
+	justify-content: flex-end;
+}
+
+.container-exo {
+	width: 40%;
+	height: 5%;
+	/* background-color: green; */
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 0.8vw;
+}
+.container-exo > img {
+	width: 17%;
+}
+
+.exo-2x {
+	background-color: rgba(241, 197, 41, 1);
+	width: 24px;
+	height: 24px;
+	border-radius: 0.2vw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #242424;
+	font-weight: 800;
+	box-shadow: 0 5px 25px rgba(241, 198, 41, 0.459);
+}
+
+.exo-player-online {
+	height: 100%;
+	/* background-color: gray; */
+	display: flex;
+	align-items: center;
+}
+.exo-player-id {
+	height: 100%;
+	width: auto;
+	display: flex;
+	align-items: center;
+	/* background-color: red; */
+}
+
+.exo-quick-btn {
+	width: 100vw;
+	height: 100vh;
+	/* background-color: red; */
+	/* z-index: 9999; */
+	position: absolute;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	/* justify-content: flex-end; */
+	right: 0;
+	padding-top: 10vh;
+	gap: 0.5vw;
+}
+
+.exo-weapon {
+	width: 20%;
+	height: 5%;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	padding-right: 2vw;
+	gap: 0.5vw;
+	/* background-color: rgb(0, 255, 76); */
+}
+
+.exo-weapon > img {
+	width: 8%;
+}
+
+.exo-weapon > h6 {
+	color: white;
+	font-size: 0.7vw;
+	font-family: 'Gilroy-Bold', sans-serif;
+}
+
+.exo-weapon > h6 > span {
+	color: rgba(17, 233, 255, 1);
+	font-size: 1vw;
+	font-family: 'Gilroy-Bold', sans-serif;
+	text-shadow: 0 0 15px rgba(17, 233, 255, 1);
+}
+
+.exo-rb {
+	width: 20%;
+	height: 10%;
+	position: relative;
+	background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.432));
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	/* background-color: red; */
+}
+
+.gift-exo {
+	position: absolute;
+	right: -15%;
+	top: -20%;
+}
+
+.shadow-exo {
+	top: 0%;
+	position: absolute;
+	right: -3%;
+}
+
+.exo-rb > h1 {
+	color: white;
+	font-size: 1vw;
+	text-align: right;
+	width: 50%;
+}
+
+.exo-rb > h1 > span {
+	color: rgb(233, 47, 47);
+	font-size: 1.3vw;
+	text-shadow: 0 0 15px rgb(233, 47, 47);
+}
+
+.exo-coin {
+	width: 20%;
+	height: 10%;
+	/* background-color: rgba(0, 183, 255, 0.158); */
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	justify-content: center;
+	padding-right: 1vw;
+}
+
+.exo-coin > img {
+	width: 8%;
+}
+
+.exo-coin > h6 {
+	color: white;
+	font-size: 0.8vw;
+}
+.exo-coin > h6 > span {
+	color: rgba(17, 233, 255, 1);
+	font-size: 0.8vw;
+}
+
+.exo-coin > h3 {
+	color: white;
+	font-size: 0.8vw;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.exo-btn-set {
+	width: 10%;
+	height: 40%;
+	/* background-color: rgba(255, 0, 0, 0.253); */
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+	justify-content: center;
+	gap: 1vw;
+}
+
+.exo-btn-1 {
+	width: 100%;
+	display: flex;
+	/* align-items: flex-end; */
+	justify-content: flex-end;
+	gap: 0.3vw;
+}
+
+.exo-btn-1 > h6 {
+	background-color: #dddddd;
+	border: 0.1vw solid #f0f0f0;
+	padding: 0.2vw 0.3vw;
+	color: #131313;
+	border-radius: 0.1vw;
+}
+
+.exo-btn-1 > img {
+	width: 10%;
+	height: 80%;
+}
+
+.exo__placetime {
+	width: 100vw;
+	height: 100vh;
+	/* background-color: grey; */
+	position: fixed;
+	left: 15%;
+	top: 0;
+	display: flex;
+	align-items: flex-end;
+	padding-bottom: 0.5vw;
+	gap: 2vw;
+}
+
+.exo-lef-sec {
+	/* width: 25%; */
+	width: auto;
+	height: 20%;
+	/* background-color: grey; */
+	display: flex;
+	flex-direction: column;
+	gap: 1vw;
+	align-items: flex-end;
+	justify-content: flex-end;
+}
+
+.exo-place-money {
+	width: 50%;
+	height: 30%;
+	/* background-color: red; */
+	display: flex;
+	align-items: flex-end;
+	/* justify-content: flex-end; */
+	gap: 1vw;
+}
+
+.exo-icon-money {
+	width: 10%;
+	height: 100%;
+	/* background-color: #131313; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.exo-text-money {
+	display: flex;
+	flex-direction: column;
+	/* width: 40%; */
+	height: 100%;
+	justify-content: center;
+	padding-right: 1vw;
+}
+
+.exo-text-money > h4 {
+	color: rgba(17, 233, 255, 1);
+	font-size: 1vw;
+	font-weight: 600;
+	text-shadow: 0 0 15px rgba(17, 231, 255, 0.473);
+}
+.exo-text-money > h6 {
+	color: rgb(119, 119, 119);
+	font-size: 1vw;
+	font-weight: 600;
+}
+
+.exo-mic-sec {
+	width: 5%;
+	height: 20%;
+	/* background-color: rgb(0, 255, 200); */
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	padding-bottom: 0.6vw;
+}
+
+.containerano {
+	width: 100vw;
+	height: 100vh;
+	/* background-color: red; */
+	display: flex;
+	/* align-items: center; */
+	justify-content: center;
+	position: relative;
+}
+
+.contentareaano {
+	width: 20%;
+	height: 20%;
+	background-image: url(https://i.ibb.co/LMgtzz6/Vector.png);
+	background-position: top;
+	background-size: contain;
+	background-repeat: no-repeat;
+	position: absolute;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 1vw;
+	margin-top: 1vw;
+	left: 10%;
+}
+
+.contentareaano > h6 {
+	font-size: 1vw;
+	text-transform: uppercase;
+	text-shadow: 0px 0px 20px white;
+}
+
+.contentareaano > h3 {
+	font-size: 1vw;
+	text-transform: uppercase;
+	color: #5fd8df;
+	/* text-shadow: 0px 0px 20px #5FD8DF; */
+	font-family: 'Gilroy-Bold', sans-serif;
+	text-align: center;
+}
+
+.contentareaano > h1 {
+	font-size: 0.8vw;
+	/* text-shadow: 0px 0px 40px rgba(255, 255, 255, 0.815); */
+	/* text-transform: uppercase; */
+	color: white;
+	text-align: center;
+	/* line-height: 0.8vw; */
+}

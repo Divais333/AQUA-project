@@ -1,0 +1,88 @@
+@import @styles/mixins.sass
+
+#documents
+	.goverment
+		background-image: url('../images/badge.png')
+		background-repeat: no-repeat
+		background-size: contain
+		background-position: center
+
+		@include fluid("width", 444)
+		@include fluid("height", 600)
+		@include fluid("padding-right", 24)
+		@include fluid("padding-left", 24)
+		@include fluid("padding-top", 33)
+		@include fluid("padding-bottom", 33)
+
+		display: flex
+		flex-direction: column
+		justify-content: flex-start
+		align-items: flex-start
+
+		&-header
+			font-weight: 500
+			@include fluid("font-size", 24)
+			@include fluid("line-height", 30)
+			letter-spacing: 0.085em
+			text-transform: uppercase
+			color: #FFF
+
+		&-subheader
+			font-weight: 700
+			@include fluid("font-size", 24)
+			@include fluid("line-height", 30)
+			letter-spacing: 0.085em
+			text-transform: uppercase
+			color: #FFF
+			@include fluid("margin-bottom", 25)
+
+		&-photocard
+			@include fluid("max-width", 386)
+
+			display: flex
+			flex-direction: row
+			justify-content: flex-start
+			align-items: flex-start
+
+			&-image
+				background-repeat: no-repeat
+				background-size: contain
+				background-position: center
+
+				@include fluid("width", 166)
+				@include fluid("height", 199)
+				@include fluid("border-radius", 6)
+			&-name
+				@include fluid("margin-top", 65)
+				@include fluid("margin-left", 26)
+
+				.goverment-text
+					@include fluid("width", 193)
+					@include fluid("inline-size", 193)
+					@include fluid("margin-bottom", 10)
+					overflow: hidden
+
+		&-text
+			&-title
+				font-weight: 500
+				@include fluid("font-size", 16)
+				@include fluid("line-height", 18)
+				letter-spacing: 0.15em
+				color: rgba(43, 43, 43, 0.5)
+
+			&-subtitle
+				font-weight: 600
+				@include fluid("font-size", 24)
+				@include fluid("line-height", 29)
+				letter-spacing: 0.105em
+				color: #343434
+		&-photocard-stats
+			.goverment-text
+				display: flex
+				flex-direction: column
+				justify-content: center
+				align-items: flex-start
+				@include fluid("margin-top", 24)
+				@include fluid("width", 386)
+				@include fluid("inline-size", 386)
+				overflow: hidden

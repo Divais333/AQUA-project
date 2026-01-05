@@ -1,0 +1,569 @@
+.gta5devrielt {
+    position: absolute;
+    left: 0vh;
+    top: 0vh;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gta5devrielt .shopmenu {
+    display: flex;
+    width: 140.7407vh;
+    height: 81.8519vh;
+    border-radius: 1.2963vh;
+    background: #1B1B1B;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.gta5devrielt .shopmenu .smenuhead {
+    display: flex;
+    width: 100%;
+    height: 9.3519vh;
+    border-bottom: 0.0926vh solid rgba(255, 255, 255, 0.05);
+    background: rgba(255, 255, 255, 0.02);
+    align-items: center;
+    flex-direction: row;
+}
+
+.gta5devrielt .shopmenu .smitemlist {
+    width: 136.7407vh;
+    margin-top: 1.0185vh;
+    margin-left: 3.7963vh;
+    max-height: 71.0185vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: flex-start;
+    overflow: auto;
+}
+
+.gta5devrielt .shopmenu .smenuhead img.logorielt {
+    width: 7.3736vh;
+    height: 3.7963vh;
+    margin-left: 4.7222vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .nameshop {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 0.8333vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .closed {
+    margin-left: auto;
+    margin-right: 4.6296vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.gta5devrielt .shopmenu .smenuhead .nameshop h1 {
+    color: #FFF;
+    text-shadow: 0vh 0vh 0.6481vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.8519vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.1296vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .nameshop p {
+    color: rgba(255, 255, 255, 0.50);
+    text-shadow: 0vh 0vh 0.6481vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.0148vh;
+    width: 30.6481vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .closed p {
+    color: #FFF;
+    text-align: right;
+    font-family: "SF Pro Display";
+    font-size: 1.3889vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0833vh;
+    margin-right: 0.8333vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .closed b {
+    color: #000;
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.2037vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.0722vh;
+    background: #fff;
+    border-radius: 0.1852vh;
+    padding: 0.463vh 0.7407vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock {
+    width: 31.4815vh;
+    height: 33.4259vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-content: flex-start;
+    border-radius: 0.5556vh;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.05);
+    background: rgba(255, 255, 255, 0.02);
+    margin-right: 1.8519vh;
+    margin-bottom: 1.7593vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .headblock {
+    width: 100%;
+    height: 18.5185vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom: 0.0926vh solid rgba(255, 255, 255, 0.05);
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 0.9907vh;
+    margin-left: 1.6667vh;
+    margin-right: 1.6667vh;
+    height: 12.5926vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock p {
+    color: rgba(255, 255, 255, 0.80);
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 0, 0, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.3889vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0833vh;
+    margin-bottom: 0.6481vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock span {
+    color: rgba(255, 255, 255, 0.30);
+    font-family: "SF Pro Display";
+    font-size: 1.2963vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0778vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock b {
+    color: #009EFF;
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 158, 255, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.6667vh;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.1vh;
+    margin-top: auto;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .headblock img.item {
+    width: 100%;
+    height: 18.5185vh;
+    position: relative;
+    margin-top: -3vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .headblock .smbtnbuy {
+    display: none;
+}
+
+.gta5devrielt p,h1 {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock:hover .headblock {
+    background: rgba(217, 217, 217, 0.01);
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock:hover .headblock .smbtnbuy {
+    display: block;
+    position: relative;
+    min-width: 13.7037vh;
+    min-height: 4.3519vh;
+    max-width: 13.7037vh;
+    max-height: 4.3519vh;
+    border-radius: 0.463vh;
+    background: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(0, 0, 0, 0.50);
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+    margin-top: -5.2222vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock:hover .headblock .smbtnbuy:hover {
+    background: #009EFF;
+    color: #FFF;
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+}
+
+.smitemlist::-webkit-scrollbar {
+    border-radius: 2.1296vh;
+    width: 0.9259vh; /* в основном для вертикальных полос прокрутки */
+    height: 0.9259vh; /* в основном для горизонтальных полос прокрутки */
+}
+.smitemlist::-webkit-scrollbar-thumb { /* плашка-бегунок */
+  background: #7c7c7c;
+  border-radius: 2.1296vh;
+}
+.smitemlist::-webkit-scrollbar-track { /* фон */
+  background: #ffffff10;
+  border-radius: 2.1296vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate {
+    margin-left: 6.0185vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate .category {
+    border-radius: 3.3333vh;
+    background: rgb(41, 41, 41);
+    height: 3.8889vh;
+    padding-left: 1.3889vh;
+    padding-right: 1.3889vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.9259vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate .category p {
+    color: rgb(131, 131, 131);
+    font-family: SF Pro Display;
+    font-size: 1.2037vh;
+    font-weight: 500;
+    line-height: 1.4815vh;
+    letter-spacing: 0.0278vh;
+    text-align: left;
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate .category:hover {
+    background: rgb(0, 158, 255);
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate .category:hover p {
+    color: #fff;
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate .category.active {
+    background: rgb(0, 158, 255);
+}
+
+.gta5devrielt .shopmenu .smenuhead .cate .category.active p {
+    color: #fff;
+}
+
+.smitemlist::-webkit-scrollbar {
+    border-radius: 2.1296vh;
+    width: 0.9259vh; /* в основном для вертикальных полос прокрутки */
+    height: 0.9259vh; /* в основном для горизонтальных полос прокрутки */
+}
+.smitemlist::-webkit-scrollbar-thumb { /* плашка-бегунок */
+  background: #009EFF;
+  border-radius: 2.1296vh;
+}
+.smitemlist::-webkit-scrollbar-track { /* фон */
+  background: #ffffff10;
+  border-radius: 2.1296vh;
+}
+
+
+.gta5devrielt .shopmenu .smenuhead .money {
+    margin-left: auto;
+    margin-right: 2.8704vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+
+.gta5devrielt .shopmenu .smenuhead .money .nal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.gta5devrielt .shopmenu .smenuhead .money .bank {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 0.463vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .money .bank svg {
+    margin-left: 0.7407vh;
+    width: 1.2963vh;
+    height: 1.2963vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .money .nal svg {
+    margin-left: 0.7407vh;
+    width: 1.2963vh;
+    height: 1.2963vh;
+}
+
+.gta5devrielt .shopmenu .smenuhead .money .nal p {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: SF Pro Display;
+    font-size: 1.2037vh;
+    font-weight: 500;
+    line-height: 1.4815vh;
+    letter-spacing: 6%;
+    text-align: right;
+}
+
+.gta5devrielt .shopmenu .smenuhead .money .bank p {
+    color: rgba(255, 255, 255, 0.3);
+    font-family: SF Pro Display;
+    font-size: 1.2037vh;
+    font-weight: 500;
+    line-height: 1.4815vh;
+    letter-spacing: 6%;
+    text-align: right;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .headblock h1 {
+    z-index: 1;
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 2vh;
+    font-weight: 600;
+    line-height: 3vh;
+    letter-spacing: 5%;
+    text-align: left;
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 0, 0, 0.25);
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock .dop {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.5vh;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock .dop p {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: SF Pro Display;
+    font-size: 1.3889vh;
+    font-weight: 500;
+    line-height: 1.5741vh;
+    letter-spacing: 6%;
+    text-align: left;
+    margin: 0;
+}
+
+.gta5devrielt .shopmenu .smitemlist .itemblock .infoblock .dop b {
+    color: rgba(255, 255, 255, 0.3);
+    font-family: SF Pro Display;
+    font-size: 1.3889vh;
+    font-weight: 500;
+    line-height: 1.5741vh;
+    letter-spacing: 6%;
+    text-align: left;
+    text-shadow: none;
+    margin: 0;
+}
+
+.houseinfo {
+    position: absolute;
+    z-index: 2;
+    width: 31.4815vh;
+    background: #1B1B1B;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-radius: 0.5556vh;
+    border: 0.0926vh solid rgba(255, 255, 255, 0.05);
+    align-items: center;
+}
+
+.houseinfo .headblock {
+    width: 31.4815vh;
+    height: 18.5185vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom: 0.0926vh solid rgba(255, 255, 255, 0.05);
+}
+
+.houseinfo .headblock img.item {
+    width: 100%;
+    height: 18.5185vh;
+    position: relative;
+    margin-top: -3vh;
+}
+
+.houseinfo .headblock h1 {
+    z-index: 1;
+    color: rgb(255, 255, 255);
+    font-family: SF Pro Display;
+    font-size: 2vh;
+    font-weight: 600;
+    line-height: 3vh;
+    letter-spacing: 5%;
+    text-align: left;
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 0, 0, 0.25);
+}
+
+.houseinfo .headblock .smbtnbuy {
+    position: relative;
+    min-width: 13.7037vh;
+    min-height: 4.3519vh;
+    max-width: 13.7037vh;
+    max-height: 4.3519vh;
+    border-radius: 0.463vh;
+    background: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(0, 0, 0, 0.50);
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+    margin-top: -5.2222vh;
+}
+
+.houseinfo .infoblock {
+    width: 27.4815vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 0.9907vh;
+    margin-left: 1.6667vh;
+    margin-right: 1.6667vh;
+}
+
+.houseinfo .infoblock .dop {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.5vh;
+}
+
+.houseinfo .infoblock b {
+    color: #009EFF;
+    text-shadow: 0vh 0vh 0.3704vh rgba(0, 158, 255, 0.25);
+    font-family: "SF Pro Display";
+    font-size: 1.6667vh;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.1vh;
+    margin-top: auto;
+    margin-bottom: 2vh;
+    margin-right: auto;
+}
+
+.houseinfo .infoblock .dop p {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: SF Pro Display;
+    font-size: 1.3889vh;
+    font-weight: 500;
+    line-height: 1.5741vh;
+    letter-spacing: 6%;
+    text-align: left;
+    margin: 0;
+}
+
+.houseinfo .infoblock .dop b {
+    color: rgba(255, 255, 255, 0.3);
+    font-family: SF Pro Display;
+    font-size: 1.3889vh;
+    font-weight: 500;
+    line-height: 1.5741vh;
+    letter-spacing: 6%;
+    text-align: left;
+    text-shadow: none;
+    margin: 0;
+}
+
+.houseinfo .headblock .smbtnbuy:hover {
+    background: #009EFF;
+    color: #fff;
+}
+
+.houseinfo.smbtnbuy {
+    position: absolute;
+    min-width: 13.7037vh;
+    min-height: 4.3519vh;
+    max-width: 13.7037vh;
+    max-height: 4.3519vh;
+    border-radius: 0.463vh;
+    background: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(0, 0, 0, 0.50);
+    text-align: center;
+    font-family: "SF Pro Display";
+    font-size: 1.4815vh;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.0889vh;
+    margin-top: 12.7778vh;
+}
+
+.houseinfo.smbtnbuy:hover {
+    color: #fff;
+    background: #009EFF;
+}

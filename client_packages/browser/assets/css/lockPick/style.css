@@ -1,0 +1,91 @@
+.lock * {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+#lockPickMinigame {
+  display: none;
+}
+.lock {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100vh;
+  background-image: url("../../pictures/lockPick/lock.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.keyhole_main {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#lockpick_img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: bottom right;
+  transform: translate(-100%, -100%) rotateZ(0deg)
+}
+
+.help_about_control {
+  position: absolute;
+  left: 50%;
+  bottom: 5vh;
+  transform: translate(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.help_element {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 1vh 3.5vh;
+  border-radius: 5vh;
+  font-weight: 600;
+  margin-right: 3vh;
+}
+
+.help_element:last-child {
+  margin-right: 0; 
+}
+
+.help_element span {
+  background-color: black;
+  border-radius: 1.2vh;
+  padding: 0.8vh 1.5vh;
+  color: white;
+  margin-right: 1vh;
+  font-weight: 700;
+}
+
+@keyframes spin-and-shrink {
+  0% {
+    transform: translate(-100%, -100%) scale(1) rotate(0deg);
+  }
+  100% {
+    transform: translate(-30%, -30%) scale(0) rotate(360deg);
+  }
+}
+
+.animated {
+  animation-name: spin-and-shrink;
+  animation-duration: 2s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  overflow: visible;
+}

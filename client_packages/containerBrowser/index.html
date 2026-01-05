@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser | @merumond</title>
+
+    <link href="https://fonts.cdnfonts.com/css/bebas-neue" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./src/containers/style.css">
+</head>
+<body>
+    <div v-cloak id="containers">
+        <transition name="fade">
+            <div v-if="opened" class="containers">
+                <div class="containers_content">
+                    <transition name="fade">
+                        <div v-if="winPrize != null" class="containers_modal">
+                            <div class="containers_modal-container">
+                                <div class="containers_modal-container__header">
+                                    Вы выиграли!
+                                </div>
+
+                                <div class="containers_modal-container__name">
+                                    {{ winPrize.Name }}
+                                </div>
+
+                                <div class="containers_modal-container__buttons">
+                                    <button @click="onClick_prizeAction('sell')">Продать за {{ winPrize.Price | formatThousands }}$</button>
+                                    <button @click="onClick_prizeAction('take')">Забрать</button>
+                                </div>
+                            </div>
+                        </div>
+                    </transition>
+
+                    <div class="containers_info">
+                        <div class="containers_info-header">
+                            <div class="containers_info-timer">
+                                <p>До конца:</p>
+                                <h1>{{ timer }}</h1>
+                            </div>
+                            <div @click="tryClose()" class="containers_info-close">
+                                <span v-html="svg.close"></span>
+                            </div>
+                        </div>
+                        <div class="containers_info-picture">
+                            <img :src="'./src/containers/pictures/' + type + '.png'" alt="">
+                        </div>
+                        <div class="containers_info-block">
+                            Информация
+                        </div>
+                    </div>
+
+                    <div class="containers_blocks">
+                        <div class="containers_blocks-block">
+                            <div class="containers_blocks-block__header">Ставки</div>
+                            <div class="containers_blocks-block_list">
+                                <div v-for="(item, index) in bets" class="containers_blocks-block_list-item">
+                                    <p><span v-html="svg.person"></span>{{ item.Name.replace('_', ' ') }}</p>
+                                    <a>{{ item.Price | formatThousands }}$</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="containers_blocks-block">
+                            <div class="containers_blocks-block__header">Возможный выигрыш</div>
+                            <div class="containers_blocks-block_list">
+                                <div v-for="(item, index) in prizes" class="containers_blocks-block_list-item">
+                                    <p><span v-html="svg.vehicle"></span>{{ item.Name }}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="containers_buttons">
+                        <div class="containers_buttons-input">
+                            <input type="number" v-model="input" placeholder="Введите свою ставку">
+                            <div @click="onClick_placeMin()" class="containers_buttons-input__min">MIN</div>
+                        </div>
+                        <div @click="onClick_placeBet()" class="containers_buttons-button">ПОСТАВИТЬ</div>
+                    </div>
+                </div>
+            </div>
+        </transition>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+    <script src="./src/app.js"></script>
+
+    <script src="./src/containers/index.js"></script>
+</body>
+</html>

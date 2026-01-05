@@ -1,0 +1,106 @@
+@import @styles/mixins.sass
+
+#documents
+	.army
+		background-image: url('../images/badge.png')
+		background-repeat: no-repeat
+		background-size: contain
+		background-position: center
+
+		@include fluid("width", 747)
+		@include fluid("height", 423)
+		@include fluid("padding-right", 45)
+		@include fluid("padding-left", 45)
+		@include fluid("padding-top", 36)
+		@include fluid("padding-bottom", 36)
+
+		display: flex
+		flex-direction: column
+		justify-content: flex-start
+		align-items: flex-start
+
+		&-header
+			@include fluid("width", 687)
+			font-weight: 500
+			@include fluid("font-size", 20)
+			@include fluid("line-height", 24)
+			letter-spacing: 0.155em
+			text-transform: uppercase
+			color: #FFF
+			@include fluid("margin-bottom", 2)
+
+		&-subheader
+			@include fluid("width", 687)
+			font-weight: 700
+			@include fluid("font-size", 40)
+			@include fluid("line-height", 50)
+			letter-spacing: 0.155em
+			text-transform: uppercase
+			color: #FFF
+			@include fluid("margin-bottom", 38)
+
+		&-photocard
+			@include fluid("max-width", 687)
+
+			display: flex
+			flex-direction: row
+			justify-content: flex-start
+			align-items: center
+
+			&-image
+				background-repeat: no-repeat
+				background-size: contain
+				background-position: center
+
+				@include fluid("width", 163)
+				@include fluid("height", 186)
+				@include fluid("border-radius", 6)
+			&-name
+				@include fluid("margin-left", 40)
+
+				.army-text-title
+					@include fluid("width", 243)
+					@include fluid("inline-size", 243)
+					overflow: hidden
+
+				.army-text-subtitle
+					@include fluid("width", 243)
+					@include fluid("inline-size", 243)
+					overflow: hidden
+
+			&-jobtitle
+				@include fluid("margin-left", 20)
+
+				.ems-text-title
+					@include fluid("width", 191)
+					@include fluid("inline-size", 191)
+					overflow: hidden
+
+				.ems-text-subtitle
+					@include fluid("width", 191)
+					@include fluid("inline-size", 191)
+					overflow: hidden
+
+		&-text
+			display: flex
+			flex-direction: column
+			justify-content: center
+			align-items: flex-start
+			@include fluid("margin-top", 16)
+
+			&-title
+				font-weight: 500
+				@include fluid("font-size", 16)
+				@include fluid("line-height", 18)
+				letter-spacing: 0.15em
+				color: rgba(43, 43, 43, 0.5)
+
+			&-subtitle
+				font-weight: 600
+				@include fluid("font-size", 24)
+				@include fluid("line-height", 29)
+				letter-spacing: 0.105em
+				color: #343434
+
+		&-text:first-of-type
+			margin-top: 0

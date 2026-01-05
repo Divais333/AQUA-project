@@ -1,0 +1,49 @@
+@import @styles/mixins.sass
+
+#dropinfo
+	background: linear-gradient(0deg, #151515 -10%, rgba(21, 21, 21, 0) 50%)
+
+	font-weight: 500
+	@include fluid("font-size", 16)
+	@include fluid("line-height", 20)
+
+	.dropinfo
+		position: absolute
+		display: flex
+		user-select: none
+		overflow: hidden
+		width: 100%
+		height: 100%
+		box-sizing: border-box
+		display: flex
+		align-items: flex-end
+		justify-content: flex-end
+		@include fluid("padding", 50)
+
+		&__exit
+			position: relative
+			@include fluid("margin-left", 40)
+			display: flex
+			align-items: center
+			@include fluid("height", 48)
+			width: auto
+			background: rgba(121, 121, 121, 0.24)
+			@include fluid("border-radius", 12)
+			@include fluid("font-size", 16)
+			@include fluid("line-height", 20)
+
+			&_button
+				color: white
+				@include fluid("margin-left", 16)
+				@include fluid("margin-right", 16)
+
+			&_text
+				@include fluid("height", 48)
+				color: white
+				background: rgba(147, 147, 147, 0.24)
+				@include fluid("border-radius", 12)
+
+				@include fluid("padding-left", 16)
+				@include fluid("padding-right", 16)
+				@include fluid("padding-top", 14)
+				@include fluid("padding-bottom", 14)

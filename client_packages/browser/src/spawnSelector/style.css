@@ -1,0 +1,54 @@
+#spawnSelector * {
+    font-family: 'ProximaNova', sans-serif;
+}
+
+.spawnSelector {
+    position: absolute;
+    bottom: 3vh;
+
+    display: flex;
+    gap: 4vh;
+}
+
+.spawnSelector_block {
+    position: relative;
+    width: 6vh;
+    height: 6vh;
+
+    border-radius: 10vh;
+}
+
+.spawnSelector_block p {
+    position: absolute;
+    text-align: center;
+
+    top: -3vh;
+    font-size: 1.5vh;
+    white-space: nowrap;
+
+    color: rgba(255, 255, 255);
+}
+
+.spawnSelector_block img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.spawnSelector_block .spawnSelector_hovered {
+    z-index: 2;
+}
+
+.centrized-horizontal {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+.fade-enter-active, .fade-leave-active {
+    transition: opacity .3s;
+}
+
+.fade-enter, .fade-leave-to  {
+    opacity: 0;
+}

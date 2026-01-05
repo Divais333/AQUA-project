@@ -1,0 +1,329 @@
+@use "sass:math"
+
+$base: 1080
+
+@function pxToVh($px)
+  @return math.div($px, $base) * 100vh
+
+.ItemHanding
+  width: 100vw
+  height: 100vh
+  display: flex
+  align-items: center
+  justify-content: center
+  user-select: none
+
+  > .container
+    width: pxToVh(556.31)
+    padding: pxToVh(25) pxToVh(15) pxToVh(25) pxToVh(25)
+    border-radius: pxToVh(9)
+    background: rgb(26, 26, 26)
+    display: flex
+    flex-direction: column
+    gap: pxToVh(23)
+
+    > .header
+      width: pxToVh(506)
+      height: pxToVh(40)
+      box-sizing: border-box
+      display: flex
+      align-items: flex-start
+      justify-content: space-between
+
+      > .title
+        display: flex
+        flex-direction: column
+        justify-content: space-between
+
+        > #title
+          color: rgb(255, 255, 255)
+          font-family: "ProximaNova"
+          font-size: pxToVh(20)
+          font-weight: 700
+          margin-bottom: pxToVh(5)
+
+        > #description
+          color: rgba(255, 255, 255, 0.38)
+          font-family: "ProximaNova"
+          font-size: pxToVh(14)
+          font-weight: 400
+
+      > .actions
+        display: flex
+        align-items: center
+        justify-content: flex-end
+
+        > .closeButton
+          display: flex
+          align-items: center
+          justify-content: center
+          width: pxToVh(17)
+          height: pxToVh(17)
+          cursor: pointer
+
+          > img
+            width: pxToVh(24)
+            height: pxToVh(24)
+
+    > .search
+      width: pxToVh(506)
+      height: pxToVh(40)
+      display: flex
+      align-items: center
+      gap: pxToVh(15)
+      padding: 0 pxToVh(15)
+      box-sizing: border-box
+      border: pxToVh(1) solid rgb(36, 36, 36)
+      border-radius: pxToVh(6)
+      background: rgb(18, 18, 18)
+
+      > img
+        width: pxToVh(13)
+        height: pxToVh(13)
+
+      > input
+        all: unset
+        width: 100%
+        height: 100%
+        color: rgba(255, 255, 255, 0.38)
+        font-family: "ProximaNova"
+        font-size: pxToVh(14)
+        font-weight: 400
+
+    > .roster
+      width: 100%
+      height: pxToVh(561)
+      display: grid
+      grid-template-columns: repeat(3, pxToVh(158.77))
+      grid-auto-rows: pxToVh(129)
+      grid-auto-columns: pxToVh(158.77)
+      gap: pxToVh(14)
+      overflow-y: auto
+
+      &::-webkit-scrollbar
+        width: pxToVh(2) 
+
+      &::-webkit-scrollbar-track
+        border-radius: pxToVh(3) 
+        background: rgb(255, 255, 255, 0.1)
+
+      &::-webkit-scrollbar-thumb
+        border-radius: pxToVh(3) 
+        background: rgb(255, 255, 255, 0.44)
+
+      > .item
+        width: pxToVh(158.77)
+        height: pxToVh(129)
+        box-sizing: border-box
+        border: pxToVh(1) solid rgb(45, 45, 45)
+        border-radius: pxToVh(11.34)
+        background: rgb(36, 36, 36)
+        cursor: pointer
+        padding: pxToVh(10)
+        display: flex
+        flex-direction: column
+        justify-content: space-between
+        position: relative
+        transition: all 0.2s ease
+
+        &:hover
+          border: pxToVh(1) solid rgb(60, 60, 60)
+          background: rgb(48, 48, 48)
+
+          > .image
+            scale: 1.05
+
+          > .plus
+            scale: 1.05
+
+        &.active
+          border: pxToVh(1) solid rgb(60, 60, 60)
+          background: rgb(48, 48, 48)
+
+          > .topRect
+            opacity: 1
+
+          > .bottomRect
+            opacity: 1
+        
+        &.disabled
+          opacity: 0.5
+
+        > .topRect
+          width: pxToVh(58)
+          height: pxToVh(3)
+          border-radius: 0 0 pxToVh(5) pxToVh(5)
+          background: rgb(72, 86, 249)
+          position: absolute
+          top: pxToVh(0)
+          left: 50%
+          transform: translateX(-50%)
+          opacity: 0
+          transition: opacity 0.5s ease
+
+        > .bottomRect
+          width: pxToVh(58)
+          height: pxToVh(3)
+          border-radius: pxToVh(5) pxToVh(5) 0 0 
+          background: rgb(72, 86, 249)
+          position: absolute
+          bottom: pxToVh(0)
+          left: 50%
+          transform: translateX(-50%)
+          opacity: 0
+          transition: opacity 0.5s ease
+
+
+        > .image
+          height: pxToVh(60)
+          width: 100%
+          max-width: 100%
+          position: absolute
+          top: 50%
+          left: 50%
+          transform: translate(-50%, -50%) scale(0.9)  // Уменьшаем изображение до 80%
+          transition: scale 0.2s ease
+          object-fit: contain
+
+
+
+        > .plus
+          width: pxToVh(40)
+          height: pxToVh(40)
+          position: absolute
+          top: 50%
+          left: 50%
+          transform: translate(-50%, -50%)
+          transition: scale 0.2s ease
+
+
+        > .topItem
+          width: 100%
+          height: pxToVh(15)
+          display: flex
+          align-items: center
+          justify-content: space-between
+
+          > .name
+            color: rgb(255, 255, 255)
+            font-family: "ProximaNova"
+            font-size: pxToVh(11)
+            font-weight: 600
+            width: pxToVh(100)
+            text-overflow: ellipsis
+            overflow: hidden
+            white-space: nowrap
+
+          > .materialsBlock
+            display: flex
+            align-items: center
+            justify-content: center
+            gap: pxToVh(5)
+
+            > .material
+              color: rgb(255, 255, 255)
+              font-family: "ProximaNova"
+              font-size: pxToVh(11)
+              font-weight: 600
+
+            > .materialIcon
+              width: pxToVh(12)
+              aspect-ratio: 1/1
+
+        > .bottomItem
+          width: 100%
+          height: pxToVh(15)
+          display: flex
+          align-items: center
+          justify-content: space-between
+
+          > .quantity
+            color: rgb(255, 255, 255)
+            font-family: "ProximaNova"
+            font-size: pxToVh(11)
+            font-weight: 600
+
+          > .weightBlock
+            display: flex
+            align-items: center
+            justify-content: center
+            gap: pxToVh(5)
+
+            > .weight
+              color: rgb(255, 255, 255)
+              font-family: "ProximaNova"
+              font-size: pxToVh(11)
+              font-weight: 600
+
+            > .weightIcon
+              width: pxToVh(12)
+              aspect-ratio: 1/1
+
+    > .sums
+      width: pxToVh(506)
+      height: pxToVh(72)
+      display: flex
+      align-items: center
+      justify-content: center
+      flex-direction: column
+      gap: pxToVh(10)
+      box-sizing: border-box
+      padding: 0 pxToVh(15)
+      border-radius: pxToVh(8)
+      background: rgb(36, 36, 36)
+
+      > .title
+        color: rgba(255, 255, 255, 0.38)
+        font-family: "ProximaNova"
+        font-size: pxToVh(14)
+        font-weight: 400
+        align-self: flex-start
+
+      > .sumsBlock
+        height: pxToVh(19)
+        width: 100%
+        display: flex
+        align-items: center
+        justify-content: flex-start
+        gap: pxToVh(23)
+
+        > .sumsStroke
+          display: flex
+          align-items: center
+          justify-content: center
+          gap: pxToVh(10)
+
+          > img
+            height: pxToVh(19)
+            aspect-ratio: 1/1
+
+          > .sum
+            color: rgb(255, 255, 255)
+            font-family: "ProximaNova"
+            font-size: pxToVh(16)
+            font-weight: 600
+          
+    > .button
+      width: pxToVh(506)
+      height: pxToVh(53)
+      display: flex
+      align-items: center
+      justify-content: center
+      border: pxToVh(1) solid rgba(255, 255, 255, 0.1)
+      border-radius: pxToVh(6)
+      background: rgb(72, 86, 249)
+      cursor: pointer
+      transition: all 0.2s ease
+
+      &:hover
+        background: rgb(60, 72, 207)
+
+      &:active
+        background: rgb(48, 60, 189)
+
+      > span
+        color: rgb(255, 255, 255)
+        font-family: "ProximaNova"
+        font-size: pxToVh(12)
+        font-weight: 600
+

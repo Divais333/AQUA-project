@@ -1,0 +1,119 @@
+.droppedItem {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) skewY(0deg);
+
+    background: rgba(0, 0, 0, .8);
+
+    display: flex;
+    align-items: center;
+
+    padding: 15px 20px;
+    border-radius: 10px;
+    gap: 20px;
+
+    zoom: 1.5;
+}
+
+.droppedItem * {
+    font-family: Gilroy, sans-serif;
+}
+
+
+.droppedItem .item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.droppedItem .item-info .item-name {
+    font-weight: 600;
+    font-size: 18px;
+    color: #fff;
+}
+
+.droppedItem .item-info .item-stats {
+    display: flex;
+    gap: 6px;
+}
+
+.droppedItem .item-info .item-stats .item-stats__block {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    background: radial-gradient(111% 111% at 50% 50%, rgb(255, 255, 255, .06) 0%, rgb(102, 102, 102, .06) 100%);
+}
+
+.droppedItem .item-info .item-stats .item-stats__block .icon {
+    height: 10px;
+    display: grid;
+}
+
+.droppedItem .item-info .item-stats .item-stats__block .icon svg {
+    height: 100%;
+}
+
+.droppedItem .item-info .item-stats .item-stats__block .item-stats__block-value {
+    font-weight: 400;
+    font-size: 12px;
+    color: #fff;
+}
+
+.droppedItem .item-info .key-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.droppedItem .item-info .key-info .key {
+    position: relative;
+
+    box-shadow: 0 0 24px 0 rgba(70, 144, 255, 0.25),  0 0 24px 0 rgba(70, 144, 255, 0.15) inset;
+    border: 0.50px solid rgba(70, 144, 255, 0.5);
+
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 400;
+    font-size: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+.droppedItem .item-info .key-info .key:after {
+    content: '';
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    border-radius: 50px;
+    width: 21px;
+    height: 21px;
+
+    background: rgba(70, 144, 255, 0.3);
+}
+
+.droppedItem .item-info .key-info .key-text {
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+
+    opacity: .3;
+}
+
+.droppedItem .item-image {
+    height: 89px;
+
+    display: flex;
+}

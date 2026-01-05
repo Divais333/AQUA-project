@@ -1,0 +1,1685 @@
+.animate {
+    animation: fade-in 0.5s;
+}
+
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+}
+
+.menupad .bgapp1.market {
+    background: #fff;
+}
+
+.gta5devpad .menupad .bgapp1.market .headbar .leftbar p {
+    color: #292929;
+}
+
+.gta5devpad .menupad .bgapp1.market .headbar .rightbar p {
+    color: #292929;
+}
+
+.menupad .bgapp1.market .marketmenu {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 112.963vh;
+    height: 80vh;
+    margin-top: -2.4vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu {
+    width: 18.111vh;
+    height: 100%;
+    background: #FCFCFC;
+    border-right: solid 0.1vh #2929291c;
+    border-radius: 1.8519vh 0vh 0vh 1.8519vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu {
+    width: 94.9vh;
+    height: 100%;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu img {
+    height: 2.315vh;
+    margin-top: 3.944vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 12.593vh;
+    margin-top: 2.500vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop {
+    width: 12.593vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: auto;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .exit {
+    width: 12.593vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0.9vh 0vh;
+    border-radius: 0.556vh;
+    margin-bottom: 2vh;
+    margin-top: 5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .exit svg {
+    width: 1.2vh;
+    height: 1.2vh;
+    fill: #1772D9;
+    margin-left: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .exit p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 500;
+    line-height: 1.296vh;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat {
+    width: 12.593vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 0.556vh;
+    padding: 0.9vh 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat svg {
+    width: 1.2vh;
+    height: 1.2vh;
+    fill: #1772D9;
+    margin-left: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 500;
+    line-height: 1.296vh;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop {
+    width: 12.593vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 0.556vh;
+    padding: 0.9vh 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop svg {
+    width: 1.2vh;
+    height: 1.2vh;
+    fill: #1772D9;
+    margin-left: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 500;
+    line-height: 1.296vh;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop.active {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop.active svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop.active p {
+    color: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu {
+    width: 94.9vh;
+    height: 8.185vh;
+    border-bottom: solid 0.1vh #2929291c;
+    background: #fff;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 0vh 1.8519vh 0vh 0vh;
+    padding-top: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks {
+    width: 94.9vh;
+    height: 71.42vh;
+    background: #F1F1F1;
+    border-radius: 0vh 0vh 1.8519vh 0vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.9259vh;
+    padding: 1.85vh;
+    align-content: flex-start;
+    overflow: auto;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: 3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .createbtn {
+    height: 2.407vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1772D9;
+    border-radius: 0.370vh;
+    flex-direction: row;
+    padding: 0vh 1vh;
+    margin-right: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .avatarka {
+    margin-right: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money .nal {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money .nal p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 500;
+    line-height: 1.296vh;
+    letter-spacing: 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money .nal svg {
+    fill: #1772D9;
+    width: 1.296vh;
+    height: 1.296vh;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money .bank {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 0.5vh;
+    opacity: 0.5;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money .bank p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 500;
+    line-height: 1.296vh;
+    letter-spacing: 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .money .bank svg {
+    fill: #292929;
+    width: 1.296vh;
+    height: 1.296vh;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .createbtn svg {
+    width: 1vh;
+    height: 1vh;
+    fill: #fff;
+    margin-right: 0.4vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .createbtn p {
+    color: #fff;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    letter-spacing: 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .avatarka img {
+    width: 2.406vh;
+    height: 2.406vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads {
+    width: 17.500vh;
+    height: 17.111vh;
+    outline: 0.1vh solid rgba(0, 0, 0, 0.08);
+    border-radius: 0.556vh;
+    background: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock {
+    width: 17.5vh;
+    height: 10.463vh;
+    background-size: 50% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border-radius: 0.556vh 0.556vh 0vh 0vh;
+    padding: 0.556vh;
+    background: #E7E7E7;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock {
+    width: 17.500vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 0.926vh;
+    padding-right: 0.926vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock h2 {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 1.2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin-top: 0.648vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock p {
+    color: rgb(41, 41, 41, 0.5);
+    font-family: Proxima Nova;
+    font-size: 1vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin-top: 0.370vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .infoh {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 1.667vh;
+    border-radius: 0.278vh;
+    background: rgb(252, 252, 252);
+    padding: 0vh 0.463vh;
+    margin-right: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .infoh svg {
+    width: 1vh;
+    height: 1vh;
+    fill: rgb(23, 114, 217);
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .infoh p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    margin-left: 0.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat:hover {
+    background: #29292906;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listdop .blockdop:hover {
+    background: #29292906;
+}
+
+
+.menupad .bgapp1.market .marketmenu .leftmenu .exit:hover {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .exit:hover svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .exit:hover p {
+    color: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .createbtn:hover {
+    background: #2178db;
+}
+
+.menupad .bgapp1.market .headbar {
+    z-index: 1;
+}
+
+.bgblocks::-webkit-scrollbar {
+  width: 0vh;               /* ширина scrollbar */
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border: solid 0.1vh #29292914;
+    border-radius: 0.370vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks {
+    width: 47.407vh;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background: #FFFFFF;
+    border-radius: 0.370vh 0vh 0vh 0.370vh;
+    border-right: solid 0.1vh #29292914;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks {
+    height: 100%;
+    width: 47.5vh;
+    background: #FCFCFC;
+    border-radius: 0vh 0.370vh 0.370vh 0vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks {
+    width: 47.407vh;
+    height: 19vh;
+    background-size: 40% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border-radius: 0.37vh 0vh 0vh 0vh;
+    padding: 1vh;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    background: #E7E7E7;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks {
+    width: 47.407vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .infoh {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 1.667vh;
+    border-radius: 0.278vh;
+    background: rgb(252, 252, 252);
+    padding: 0vh 0.463vh;
+    margin-right: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .infoh svg {
+    width: 1vh;
+    height: 1vh;
+    fill: rgb(23, 114, 217);
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .infoh p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    margin-left: 0.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .nameprice {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselectblock {
+    margin-top: 0.5vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselectblock .isblock {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselectblock .isblock p {color: rgb(49, 49, 49, 0.5);font-family: SF Pro Display;font-size: 1vh;font-weight: 500;margin-right: 0.3vh;}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselectblock .isblock span {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+    margin-right: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock .infoh {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 1.667vh;
+    border-radius: 0.278vh;
+    background: rgb(49, 49, 49,0.1);
+    padding: 0vh 0.463vh;
+    margin-right: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock .isblock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock .isblock p {
+    color: rgb(49,49,49,0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    margin-right: 0.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock .isblock span {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock .infoh svg {
+    width: 1vh;
+    height: 1vh;
+    fill: rgb(49, 49, 49,0.5);
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .infoselblock .infoh p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    margin-left: 0.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .dopblocks .nameprice h1 {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .headblocks {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1vh;
+    border-bottom: solid 0.1vh #29292914;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg {
+    width: 47.5vh;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    height: 58vh;
+    padding: 1vh 1.5vh;
+    gap: 1vh;
+    overflow-y: auto !important;
+    flex-grow: 1;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka {
+    width: 45.5vh;
+    max-width: 45.5vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 1vh 0vh;
+    border-top: solid 0.1vh #29292914;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .headblocks h1 {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 1.6vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    border: solid 0.1vh #29292914;
+    border-radius: 0.370vh;
+    padding: 0.5vh 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .nameuser {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .message {}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .message p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .message p span {
+    color: #1772D9;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .message p b {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 700;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .nameuser p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .listtorg .blocktorg .nameuser span {
+    color: #2929294f;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka .blockstavka {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1vh;
+    border-radius: 0.370vh;
+    border: solid 0.1vh #29292914;
+    margin: 0vh 0.2vh;
+    width: 14vh;
+    height: 4.6vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka .blockstavka svg {
+    width: 1vh;
+    height: 1vh;
+    fill: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka .blockstavka p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 600;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka .blockstavka:hover {
+    border: solid 0.1vh #29292900;
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka .blockstavka:hover svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .stavka .blockstavka:hover p {
+    color: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat.active {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat.active svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .leftmenu .listcat .blockcat.active p {
+    color: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads {
+    width: 50vh;
+    background: #FCFCFC;
+    border-radius: 0.370vh;
+    border: solid 0.1vh #2929291c;
+    padding: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads h1 {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 700;
+    letter-spacing: 0vh;
+    text-align: left;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .blockinfoadads {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads textarea.comment {
+    width: 100% !important;
+    border: solid 0.1vh #2929291c;
+    border-radius: 0.370vh;
+    height: 6vh !important;
+    margin: 1vh 0vh;
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    line-height: 1.2vh;
+    font-weight: 500;
+    letter-spacing: 0vh;
+    text-align: left;
+    vertical-align: top;
+    padding: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads input.price {
+    width: 100% !important;
+    border: solid 0.1vh #2929291c;
+    border-radius: 0.370vh;
+    height: 3vh;
+    margin: 1vh 0vh;
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    line-height: 1.2vh;
+    font-weight: 500;
+    letter-spacing: 0vh;
+    text-align: left;
+    vertical-align: top;
+    padding: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .btncreate {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1772D9;
+    border-radius: 0.370vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .btncreate p {
+    color: #fff;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 700;
+    letter-spacing: 0vh;
+    padding: 1vh;
+    width: 100%;
+    text-align: center;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .blockinfoadads p {
+    color: #29292954;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 700;
+    letter-spacing: 0vh;
+    text-align: left;
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .blockinfoadads .obloads {
+    border: solid 0.1vh #2929291c;
+    width: 23vh;
+    height: 10vh;
+    border-radius: 0.370vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-text {
+  margin: 0;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .blockinfoadads .obloads svg {
+  width: 5vh;
+  height: 5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks.car {
+    background-size: 40% !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #E7E7E7;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock.car {
+    background-size: 70% !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #E7E7E7;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .headselect {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo {
+    padding: 0.5vh 1vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    align-content: flex-start;
+    width: 100%;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    align-content: center;
+    margin-left: 1vh;
+    margin-top: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnbuytovar {
+    height: 2.407vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1772D9;
+    border-radius: 0.37vh;
+    flex-direction: row;
+    padding: 0vh 1vh;
+    margin-right: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btncall {
+    border: solid 0.1vh #2929291c;
+    border-radius: 0.4vh;
+    width: 2.407vh;
+    height: 2.407vh;
+    margin-right: 1vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnsms {
+    border: solid 0.1vh #2929291c;
+    border-radius: 0.4vh;
+    width: 2.407vh;
+    height: 2.407vh;
+    margin-right: 1vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .userinfodop {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-right: 3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .userinfodop p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .userinfodop span {
+    color: rgb(49, 49, 49, 0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnbuytovar svg {
+    width: 1vh;
+    height: 1vh;
+    fill: #fff;
+    margin-right: 0.4vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnbuytovar p {
+    color: #fff;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    letter-spacing: 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btncall svg {
+    width: 1.2vh;
+    height: 1.2vh;
+    fill: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnsms svg {
+    width: 1.2vh;
+    height: 1.2vh;
+    fill: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo p {
+    color: rgb(49,49,49,0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    margin-right: 2.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo p span {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .headselect h2 {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnbuytovar:hover {
+    background: #2178db;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btncall:hover {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btncall:hover svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnsms:hover {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .contactinfo .btnsms:hover svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .blockcomment {
+    width: 100%;
+    padding: 1vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .blockcomment h1 {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .blockcomment p {
+    color: rgba(49, 49, 49, 0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay {
+    position: absolute;
+    z-index: 1;
+    width: 112.963vh;
+    height: 80vh;
+    background: #0000001a;
+    border-radius: 1.65vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 43.407vh;
+    background: #FFFFFF;
+    border: solid 0.1vh rgba(41, 41, 41, 0.0784313725);
+    border-radius: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .headpay {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0vh 3vh;
+    margin-top: 3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .blockpayinfo {
+    width: 100%;
+    padding: 0vh 3vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .infopay {
+    width: 100%;
+    padding: 2vh 3vh 3vh 3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .infopay h1 {
+    color: #1772D9;
+    font-family: Proxima Nova;
+    font-size: 2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .infopay p {
+    color: rgba(49, 49, 49, 0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paynal {
+    width: 18.5vh;
+    height: 4vh;
+    border: solid 0.1vh rgba(41, 41, 41, 0.1098039216);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    border-radius: 0.4vh 0vh 0vh 0.4vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paycard {
+    width: 18.5vh;
+    height: 4vh;
+    border: solid 0.1vh rgba(41, 41, 41, 0.1098039216);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    border-radius: 0vh 0.4vh 0.4vh 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paycard p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.3vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paynal p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.3vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .blockpayinfo p {
+    color: rgba(49, 49, 49, 0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .blockpayinfo b {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    margin-top: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .blockpayinfo span {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+    margin-top: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .blockpayinfo span b {
+    color: rgba(49, 49, 49, 0.5);
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .headpay h2 {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .headpay .closedpay {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .headpay .closedpay p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .headpay .closedpay span {
+    color: #ffffff;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+    background: #1772D9;
+    padding: 0.3vh 0.7vh;
+    border-radius: 0.3vh;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paynal svg {
+    width: 1.8vh;
+    height: 1.8vh;
+    fill: #1772D9;
+    margin-right: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paycard svg {
+    width: 1.8vh;
+    height: 1.8vh;
+    fill: #1772D9;
+    margin-right: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paynal:hover {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paynal:hover svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paynal:hover p {
+    color: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paycard:hover {
+    background: #1772D9;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paycard:hover svg {
+    fill: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .btnspay .paycard:hover p {
+    color: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .likebtn.true {
+    display: flex;
+    background: #1772d91a;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .likebtn {
+    width: 3vh;
+    height: 3vh;
+    display: none;
+    margin-left: auto;
+    margin-top: 0.2vh;
+    margin-right: 0.2vh;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    background: #EBEBEB;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads:hover .headblock {
+    background: #d2d2d2;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .likebtn svg {
+    width: 1.111vh;
+    height: 1.111vh;
+    fill: #292929;
+    fill-opacity: 0.4;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads:hover .headblock .likebtn {
+    display: flex;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .headblock .likebtn.true svg {
+    fill: #1772D9;
+    fill-opacity: 1;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock h2 .dopi {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock h2 .dopi span {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock h2 .dopi span svg {
+    fill: rgba(41, 41, 41, 0.2);
+    width: 1.111vh;
+    height: 1.111vh;
+    margin-right: 0.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockads .bottomblock h2 .dopi span p {
+    text-align: right;
+    color: rgba(41, 41, 41, 0.5);
+    font-family: Proxima Nova;
+    font-size: 1vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    margin: 0;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .likebtn.true {
+    background: rgba(23, 114, 217, 0.1019607843);
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .likebtn {
+    width: 3vh;
+    height: 3vh;
+    display: flex;
+    margin-left: auto;
+    margin-top: 0.2vh;
+    margin-right: 0.2vh;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    background: #d9d9d9;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .likebtn svg {
+    width: 1.111vh;
+    height: 1.111vh;
+    fill: #292929;
+    fill-opacity: 0.4;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .headblocks .likebtn.true svg {
+    fill: #1772D9;
+    fill-opacity: 1;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo .dopi {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo .dopi span {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: 0.5vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo .dopi svg {
+    fill: rgba(41, 41, 41, 0.2);
+    width: 1.111vh;
+    height: 1.111vh;
+    margin-right: 0.3vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .doprightinfo .dopi p {
+    text-align: right;
+    color: rgba(41, 41, 41, 0.5);
+    font-family: Proxima Nova;
+    font-size: 1vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    margin: 0;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .blockinfoadads .obloads img.house {
+    width: 23vh;
+    height: 10vh;
+    background-size: cover !important;
+    background-position: center !important;
+    border-radius: 0.37vh;
+}
+
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .bginput {
+    width: 37vh;
+    height: 4.4444vh;
+    box-sizing: border-box;
+    border: 0.0926vh solid rgb(215, 212, 214);
+    border-radius: 0.5556vh;
+    background: rgb(26 26 26 / 3%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0vh auto;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .bginput input {
+    color: rgb(8, 14, 24);
+    font-family: Proxima Nova;
+    font-size: 1.4815vh;
+    font-weight: 600;
+    line-height: 1.7593vh;
+    letter-spacing: 0%;
+    text-align: left;
+    background: none;
+    border: none;
+    outline: none;
+    margin-left: 1.5741vh;
+    margin-right: auto;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .bginput p {
+    margin-right: 1.5741vh;
+    margin-left: 1.5741vh;
+    color: rgba(8, 14, 24, 1);
+    font-family: Proxima Nova;
+    font-size: 1.2963vh;
+    font-weight: 600;
+    line-height: 1.5741vh;
+    text-align: right;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .bginput input.rangee[type="range"] {
+    -webkit-appearance: none;
+}
+  
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .bginput input.range {
+    position: absolute;
+    margin-top: 4.537vh;
+    width: 37vh;
+    margin-left: 0;
+    -webkit-appearance: none;
+}
+
+.menupad .bgapp1.market .marketmenu .bgpay .payblock .bginput input.range[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 1.6667vh;
+    width: 1.6667vh;
+    border-radius: 50%;
+    border: 0.0926vh solid #1772D9;
+    background: #fff;
+    box-shadow: 0 0 0.1852vh 0 #555;
+    transition: background .3s ease-in-out;
+  }
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadads .blockinfoadads .obloads img {
+    height: 8vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 2vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype {
+    outline: 0.1vh solid rgba(0, 0, 0, 0.08);
+    border-radius: 0.556vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 18vh;
+    height: 3vh;
+    background: #2929290d;
+    z-index: 1;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype ul {
+    position: absolute;
+    margin-top: 3vh;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    outline: 0.1vh solid rgba(0, 0, 0, 0.08);
+    width: 18vh;
+    overflow: auto;
+    max-height: 21.1vh;
+    background: #fff;
+    border-radius: 0vh 0vh 0.556vh 0.556vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype.active svg:nth-child(3) {
+    transform: rotate(180deg);
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype ul li {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 1.2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 3vh;
+    min-height: 3vh;
+    padding: 0vh 1vh;
+    border-bottom: solid 0.1vh #00000010;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype ul.active::-webkit-scrollbar {
+    width: 0vh;
+  }
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype svg {
+    width: 1.6vh;
+    height: 1.2vh;
+    fill: #292929;
+    margin-left: 0.8vh;
+    opacity: 0.4;
+    margin-right: 0.8vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype p {
+    color: rgb(41, 41, 41);
+    font-family: Proxima Nova;
+    font-size: 1.2vh;
+    font-weight: 600;
+    letter-spacing: 0vh;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    opacity: 0.4;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype ul.active {
+    display: flex;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype.active {
+    border-radius: 0.556vh 0.556vh 0vh 0vh;
+    background: #fff;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype ul li:hover {
+    background: #2929290d;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype.active svg {
+    opacity: 1;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .headermenu .cataloglisttype .blocktype.active p {
+    opacity: 1;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .testdrive {
+    height: 2.407vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #43ad78;
+    border-radius: 0.37vh;
+    flex-direction: row;
+    padding: 0vh 1vh;
+    margin-right: auto;
+    margin-left: 1vh;
+    margin-top: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .testdrive p {
+    color: #fff;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    letter-spacing: 0vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .testdrive svg {
+    width: 1vh;
+    height: 1vh;
+    fill: #fff;
+    margin-right: 0.4vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .leftblocks .testdrive:hover {
+    background: #3dbd7d;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo {
+    margin-left: 1vh;
+    margin-top: 2vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo h1 {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1.2vh;
+    font-weight: 600;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo .vilist {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.7vh;
+    margin-top: 1vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo .vilist .blockha {
+    border: solid 0.1vh rgba(41, 41, 41, 0.1098039216);
+    border-radius: 0.4vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 7.8vh;
+    height: 6vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo .vilist .blockha h1 {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 500;
+    margin-left: 0.7vh;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo .vilist .blockha p {
+    color: #292929;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-weight: 600;
+    margin-left: 0.7vh;
+    margin-top: 0.7vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.menupad .bgapp1.market .marketmenu .rightmenu .bgblocks .blockadsselect .rightblocks .vehinfo .vilist .blockha p svg {
+    width: 1.2vh;
+    height: 1.2vh;
+    fill: #1772D9;
+    margin-right: 0.5vh;
+}

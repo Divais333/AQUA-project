@@ -1,0 +1,226 @@
+.containermain {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+.main-container {
+  width: 82.037vh;
+  height: 55.2778vh;
+  border-radius: 0.6481vh;
+  /* position: absolute; */
+  background: rgb(26, 26, 26);
+  box-shadow: 0vh 0.3704vh 3.1481vh 0vh rgba(0, 0, 0, 0.25);
+  /* left: 65.87vh;
+  top: 22.3148vh; */
+}
+
+.main-container .header {
+  width: 79.3519vh;
+  height: 4.6296vh;
+  position: relative;
+  left: 1.1111vh;
+  top: 3.8889vh;
+}
+
+.main-container .header p {
+  width: 20.2843vh;
+  color: rgb(255, 255, 255);
+  font-size: 1.8519vh;
+  font-family: Inter;
+  letter-spacing: 0%;
+  line-height: 2.2222vh;
+  font-weight: 400;
+  text-align: left;
+  position: relative;
+  left: 0vh;
+  top: -2.3148vh;
+}
+
+.main-container .header .room {
+  width: 10.5176vh;
+  height: 2.037vh;
+  position: relative;
+  left: 0vh;
+  top: -3.6111vh;
+}
+
+.main-container .header .room p {
+  width: 4.6954vh;
+  color: rgb(255, 255, 255);
+  font-size: 1.4815vh;
+  font-family: Inter;
+  letter-spacing: 0%;
+  line-height: 2.2222vh;
+  font-weight: 400;
+  text-align: left;
+  position: relative;
+  top: 1.5vh;
+}
+
+.main-container .header .room .number {
+  width: 5.3528vh;
+  height: 2.037vh;
+  position: relative;
+  left: 5vh;
+  top: -0.6vh;
+  border-radius: 0.3704vh;
+  background: rgb(50, 64, 105);
+  display: flex;
+  align-items: center;
+  color: rgb(255, 255, 255);
+  font-family: Inter;
+  letter-spacing: 0%;
+  font-weight: 400;
+  text-align: left;
+  font-size: 1.4815vh;
+  line-height: 1.7593vh;
+  justify-content: center;
+}
+
+.main-container .header .close {
+  width: 2.7231vh;
+  height: 2.7778vh;
+  position: relative;
+  left: 76.6667vh;
+  top: -6.5556vh;
+  box-sizing: border-box;
+  border: 0.0463vh solid rgb(55, 55, 55);
+  border-radius: 0.6481vh;
+  align-items: center;
+  color: rgb(81, 81, 81);
+  font-family: Inter;
+  letter-spacing: 0%;
+  font-weight: 400;
+  text-align: left;
+  font-size: 1.3889vh;
+  line-height: 1.6667vh;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.main-container .header .close:hover {
+  opacity: 1;
+}
+
+.main-container .content {
+  width: 81.4815vh;
+  height: 46.2963vh;
+  left: 0vh;
+  position: relative;
+  top: 3.3333vh;
+  display: flex;
+  flex-wrap: wrap;
+  overflow-y: scroll;
+}
+
+.main-container .content::-webkit-scrollbar {
+  display: none;
+}
+
+.main-container .content .box {
+  width: 26.1111vh;
+  height: 22.6852vh;
+  border-radius: 0.8333vh;
+  margin-left: 0.7407vh;
+  margin-bottom: 0.7407vh;
+  background: rgb(21, 21, 21);
+}
+
+.main-container .content .box .text {
+  width: 10.463vh;
+  height: 2.963vh;
+  position: relative;
+  left: 1.2037vh;
+  top: 1.2963vh;
+  color: rgb(255, 255, 255);
+  font-family: Inter;
+  letter-spacing: 0%;
+  font-weight: 400;
+  text-align: left;
+  font-size: 1.2037vh;
+  line-height: 1.4815vh;
+}
+
+.main-container .content .box .number {
+  width: 4.6296vh;
+  height: 1.2037vh;
+  position: relative;
+  left: 21.0185vh;
+  top: -1.6667vh;
+  border-radius: 0.2778vh;
+  background: rgb(44, 44, 44);
+  color: rgb(224, 224, 224);
+  font-size: 0.7407vh;
+  font-family: Inter;
+  letter-spacing: 0%;
+  font-weight: 400;
+  text-align: left;
+  line-height: 0.9259vh;
+  text-align: center;
+}
+
+.main-container .content .box img {
+  width: 21.9444vh;
+  height: 11.1111vh;
+  position: relative;
+  left: 2.037vh;
+  top: 0.463vh;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-container .content .box .carnumber {
+  width: 4.6296vh;
+  height: 1.7593vh;
+  position: relative;
+  left: 20.2778vh;
+  border-radius: 0.2778vh;
+  background: rgb(44, 44, 44);
+  color: rgb(255, 255, 255);
+  font-size: 1.1111vh;
+  font-family: Inter;
+  letter-spacing: 0%;
+  font-weight: 400;
+  text-align: left;
+  line-height: 1.3889vh;
+  text-align: center;
+}
+
+.main-container .content .box button {
+  width: 23.7963vh;
+  height: 3.6111vh;
+  position: relative;
+  left: 1.1111vh;
+  top: 0.3704vh;
+  border-radius: 0.3704vh;
+  background: rgb(44, 44, 44);
+  color: rgb(255, 255, 255);
+  font-size: 1.1111vh;
+  font-family: Inter;
+  letter-spacing: 0%;
+  font-weight: 400;
+  text-align: left;
+  line-height: 1.3889vh;
+  text-align: center;
+  outline: none;
+  border: none;
+  stroke: none;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.main-container .content .box button:hover {
+  opacity: 1;
+}

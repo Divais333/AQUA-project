@@ -1,0 +1,147 @@
+@import @styles/mixins.sass
+    
+.stickers
+    position: absolute
+    width: 100%
+    height: 100%
+    margin: 0
+    overflow: hidden
+    font-family: 'Montserrat'
+    user-select: none
+    .edit 
+        position: absolute
+        overflow: hidden
+        opacity: 0
+        z-index: -1
+    .main
+        position: absolute
+        @include fluid("margin-left", 25)
+        @include fluid("margin-top", 25)
+        display: flex
+        flex-direction: row
+        overflow: hidden
+        .menu
+            @include fluid("width", 300)
+            @include fluid("height", 500)
+            background-color: rgba(30, 30, 30)
+            @include fluid("border-radius", 10)
+            display: flex
+            flex-direction: column
+            @include fluid("padding", 15)
+            .header
+                display: flex
+                flex-direction: row
+                align-items: center
+                justify-content: space-between
+                @include fluid("font-size", 20)
+                color: #fff
+                svg
+                    @include fluid("width", 20)
+                    @include fluid("height", 20)
+            .list
+                overflow: auto
+                @include fluid("height", 430)
+                @include fluid("margin-top", 10)
+                display: grid
+                grid-template-columns: repeat(1, 1fr)
+                grid-auto-rows: min-content
+                .li
+                    display: flex
+                    flex-direction: row
+                    justify-content: space-between
+                    align-items: center
+                    @include fluid("margin-top", 5)
+                    @include fluid("padding-left", 10)
+                    @include fluid("padding-right", 10)
+                    @include fluid("height", 30)
+                    background-color: #393939
+                    @include fluid("border-radius", 5)
+                    @include fluid("font-size", 16)
+                    color: #fff
+                    &.active
+                        background-color: #e1e1e1
+                        color: #000
+                    svg
+                        @include fluid("width", 12)
+                        @include fluid("height", 16)
+                    &:hover
+                        background-color: #525252
+                        transition: 0.1s
+            .button
+                @include fluid("height", 40)
+                display: flex
+                align-items: center
+                justify-content: center
+                color: #fff
+                background-color: #37be12cc
+                @include fluid("border-radius", 5)
+                @include fluid("font-size", 15)
+                &:hover
+                    background-color: #37be12
+        .content
+            @include fluid("margin-left", 10)
+            display: flex
+            flex-direction: column
+            .control
+                display: flex
+                flex-direction: row
+                @include fluid("width", 800)
+                color: #fff
+                @include fluid("margin-bottom", 15)
+                .key-line
+                    display: flex
+                    flex-direction: row
+                    align-items: center
+                    @include fluid("margin-right", 15)
+                    .key
+                        display: flex
+                        align-items: center
+                        justify-content: center
+                        @include fluid("height", 25)
+                        @include fluid("width", 25)
+                        @include fluid("border-radius", 5)
+                        background-color: #fff
+                        color: #000
+                        @include fluid("margin-right", 5)
+                        @include fluid("font-size", 14)
+                    .text
+                        color: #fff
+                        @include fluid("font-size", 14)
+
+            .container
+                @include fluid("width", 600)
+                @include fluid("height", 270)
+                background-color: rgba(30, 30, 30)
+                @include fluid("border-radius", 10)
+                @include fluid("padding", 15)
+                display: flex
+                flex-direction: column
+                .header
+                    display: flex
+                    flex-direction: row
+                    align-items: center
+                    .tip
+                        @include fluid("padding", 5)
+                        @include fluid("margin-right", 5)
+                        background-color: rgb(255, 255, 255, 0.15)
+                        @include fluid("border-radius", 8)
+                        color: #fff
+                        @include fluid("font-size", 12)
+                        &.active
+                            background-color: rgb(255, 255, 255, 0.4)
+                .cards
+                    @include fluid("margin-top", 10)
+                    display: grid
+                    grid-template-columns: repeat(5, 1fr)
+                    grid-auto-rows: min-content
+                    @include fluid("gap", 8)
+                    overflow-y: auto
+                    .card
+                        @include fluid("height", 100)
+                        background-color: rgba(45, 45, 45, 0.5)
+                        @include fluid("border-radius", 5)
+                        background-repeat: no-repeat
+                        background-size: 70%
+                        background-position: center center
+                        &:hover
+                            background-color: rgba(45, 45, 45, 0.9)  

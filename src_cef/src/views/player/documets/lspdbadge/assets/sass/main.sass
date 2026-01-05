@@ -1,0 +1,77 @@
+@import @styles/mixins.sass
+
+#documents
+	.lspd-badge
+		background-image: url('../images/badge.png')
+		background-repeat: no-repeat
+		background-size: contain
+		background-position: center
+
+		@include fluid("width", 281)
+		@include fluid("height", 715)
+		@include fluid("padding", 59)
+		@include fluid("padding-top", 45)
+
+		display: flex
+		flex-direction: column
+		justify-content: flex-start
+		align-items: flex-start
+
+		&-header
+			@include fluid("width", 162)
+			text-align: center
+
+			font-weight: 700
+			@include fluid("font-size", 20)
+			@include fluid("line-height", 24)
+			color: #2C3865
+			@include fluid("margin-bottom", 10)
+
+		&-photocard
+			@include fluid("max-width", 162)
+
+			display: flex
+			flex-direction: row
+			justify-content: flex-start
+			align-items: center
+
+			&-image
+				background-repeat: no-repeat
+				background-size: contain
+				background-position: center
+
+				@include fluid("width", 64)
+				@include fluid("height", 86)
+				@include fluid("border-radius", 6)
+			&-name
+				@include fluid("margin-left", 12)
+
+				.lspd-badge-text-title
+					@include fluid("inline-size", 102)
+					overflow: hidden
+
+				.lspd-badge-text-subtitle
+					@include fluid("inline-size", 102)
+					overflow: hidden
+
+		&-text
+			display: flex
+			flex-direction: column
+			justify-content: center
+			align-items: flex-start
+
+			@include fluid("margin-top", 8)
+			&-title
+				font-weight: 500
+				@include fluid("font-size", 10)
+				@include fluid("line-height", 12)
+				letter-spacing: 0.055em
+				color: rgba(22, 29, 52, 0.5)
+			&-subtitle
+				font-weight: 600
+				@include fluid("font-size", 12)
+				@include fluid("line-height", 16)
+				letter-spacing: 0.105em
+				color: #161D34
+		&-text:first-of-type
+			margin-top: 0

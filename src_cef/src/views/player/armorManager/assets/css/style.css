@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+.armors_conteiner * {
+    font-family: "Roboto", sans-serif;
+    font-style: italic;
+    color: #fff;
+}
+
+.armors_conteiner a, p, span {
+    margin: 0;
+}
+
+.armors_conteiner {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 107vh; 
+    height: 69vh;
+    
+    border-radius: .65vh;
+    background: #0d1015;
+    
+    padding: 2.45vh 2vh 0 2vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 3.65vh;
+}
+
+.armors_conteiner_head {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.armors_conteiner_head-pages {
+    display: flex;
+    gap: .85vh;
+}
+
+.armors_conteiner_head-pages_button {
+    border: .13vh solid rgba(255, 255, 255, 0.04);
+    border-radius: .66vh;
+    width: 26.6vh;
+    height: 4.55vh;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    font-size: 1.3vh;
+    outline: none;
+    padding: 0vh;
+    color: #fff;
+    font-style: italic;
+    margin: 0vh;
+    background: #12161c;
+    transition: background .33s;
+}
+
+.armors_conteiner_head-pages_button:hover {
+    background: #23bfe6;
+}
+
+.armors_conteiner_head-exit {
+    border: .13vh solid rgba(255, 255, 255, 0.04);
+    border-radius: .66vh;
+    width: 26.6vh;
+    height: 4.55vh;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    font-size: 1.3vh;
+    outline: none;
+    padding: 0vh;
+    color: #fff;
+    font-style: italic;
+    margin: 0vh;
+    background: linear-gradient(96deg, #ff3e3e 5.59%, #f44 100%);
+    transition: opacity .33s;
+}
+
+.armors_conteiner_head-exit:hover {
+    opacity: .75;
+}
+
+.armors_conteiner_content {
+    display: flex;
+    gap: 1.3vh;
+    flex-direction: column;
+}
+
+/* Armors Page */
+
+.armors_conteiner_content-list_conteiner {
+    display: flex;
+    flex-direction: column;
+    gap: 2.3vh;
+}
+
+.armors_conteiner_content-list_conteiner_block {
+    display: flex;
+    flex-direction: column;
+    gap: 1.45vh;
+}
+
+.armors_conteiner_content-list {
+    width: 100%;
+    max-height: 56.65vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    gap: 1vh;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.armors_conteiner_content-list::-webkit-scrollbar {
+    display: none;
+}
+
+.armors_conteiner_content_flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vh;
+}
+
+.armors_conteiner_content_typing {
+    display: flex;
+    gap: .65vh;
+}
+
+.armors_conteiner_content_typing-type {
+    padding-left: 1.6vh;
+    padding-right: 1.6vh;
+    gap: .45vh;
+    display: flex;
+    border-radius: .65vh;
+    align-items: center;
+    justify-content: center;
+    height: 4.3vh;
+    border: 0.0602vh solid #1a1e25;
+    background: #171b24;
+    color: white;
+    transition: background .33s, border .33s;
+}
+
+.armors_conteiner_content_typing-type.selected,
+.armors_conteiner_content_typing-type:hover {
+    border: 0.0602vh solid #2da3c0;
+    background: #1d444d;
+}
+
+.armors_conteiner_content_typing-type img {
+    width: 2.1vh;
+    height: 2.1vh;
+}
+
+.armors_conteiner_content_typing-type span {
+    font-weight: 600;
+    font-size: 1.45vh;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_content {
+    width: 100%;
+    height: 100%;
+    border-radius: .66vh;
+    gap: 1vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    justify-content: center;
+    background: url(../pictures/ellipse2.png);
+    background-size: cover;
+    align-items: center;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_content a {
+    font-size: 1.65vh;
+    margin-right: auto;
+    margin-left: 1vh;
+    font-weight: 700;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_content img {
+    width: 8.4vh;
+    height: 10.5vh;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_content p {
+    font-weight: 300;
+    font-size: 1.15vh;
+}
+
+.armors_conteiner_content-list_conteiner_block-box {
+    width: 19.8vh;
+    height: 28vh;
+    display: flex;
+    flex-direction: column;
+    gap: .45vh;
+    opacity: .7;
+    gap: .75vh;
+    transition: opacity .33s;
+    border-radius: .65vh;
+}
+
+.armors_conteiner_content-list_conteiner_block-box:hover {
+    opacity: 1;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_btns {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: .55vh;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_btns-btn {
+    border-radius: .66vh;
+    border: none;
+    width: 100%;
+    height: 3.9vh;
+    font-weight: 700;
+    font-size: 1.3vh;
+    outline: none;
+    padding: 0vh;
+    color: #fff;
+    font-style: italic;
+    margin: 0vh;
+    background: linear-gradient(96deg, #02ceff 5.59%, #1faacb 100%);
+    transition: transform .33s;
+}
+
+.armors_conteiner_content-list_conteiner_block-box_btns-btn:active {
+    transform: scale(.96);
+}
+
+/* Guns Page */
+.armors_conteiner_content_list {
+    width: 100%;
+    max-height: 52vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    gap: 1vh;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.armors_conteiner_content_list::-webkit-scrollbar {
+    display: none;
+}
+
+.armors_conteiner_content_text {
+    display: flex;
+    flex-direction: column;
+    gap: .45vh;
+}
+
+.armors_conteiner_content_text span {
+    font-weight: 800;
+    font-size: 1.75vh;
+    letter-spacing: 0.19em;
+}
+
+.armors_conteiner_content-line {
+    width: 6.4vh;
+    height: .23vh;
+    background: #23bfe6;
+}
+
+.armors_conteiner_content_list-block {
+    position: relative;
+    width: 19.8vh;
+    height: 28vh;
+    display: flex;
+    flex-direction: column;
+    gap: .45vh;
+
+    gap: .75vh;
+    border-radius: .65vh;
+
+    opacity: .5;
+    transition: opacity .2s;
+}
+
+.armors_conteiner_content_list-block_head {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: .66vh;
+    gap: .3vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    justify-content: center;
+    background: url(../pictures/ellipse.png);
+    background-size: cover;
+}
+
+.armors_conteiner_content_list-block:hover {
+    opacity: 1;
+}
+
+.armors_conteiner_content_list-block_head a {
+    position: absolute;
+
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.7vh;
+
+    left: 1.4vh;
+    top: 1.4vh;
+}
+
+.armors_conteiner_content_list-block_head img {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    
+    pointer-events: none;
+    width: 12.4vh;
+    height: 10vh;
+    zoom: 1.3;
+    object-fit: contain;
+}
+
+.armors_conteiner_content_list-block_head p {
+    position: absolute;
+
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.4vh;
+    left: 1.4vh;
+    bottom: 1.4vh;;
+    color: #fff;
+}
+
+.armors_conteiner_content_list-block_btns {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: .55vh;
+}
+
+.armors_conteiner_content_list-block_btns-btn {
+    border-radius: .66vh;
+    border: none;
+    width: 100%;
+    height: 3.9vh;
+    font-weight: 700;
+    font-size: 1.3vh;
+    outline: none;
+    padding: 0vh;
+    color: #fff;
+    font-style: italic;
+    margin: 0vh;
+    background: linear-gradient(96deg, #02ceff 5.59%, #1faacb 100%);
+    transition: transform .33s;
+}
+
+.armors_conteiner_content_list-block_btns-btn:active {
+    transform: scale(.96);
+}

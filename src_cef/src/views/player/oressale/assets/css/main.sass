@@ -1,0 +1,562 @@
+@import @styles/mixins.sass
+
+@function get-vh($object)
+	$vh: calc(1080 / 100) * 1px
+	@return calc($object / $vh) * 1vh
+
+#ores-sale
+	display: flex
+	width: 100%
+	height: 100%
+
+	background: linear-gradient(270.19deg, rgba(9, 9, 9, 0.5432) 0.17%, rgba(10, 10, 10, 0.9409) 90.41%)
+
+	&:before
+		content: ""
+		display: block
+		width: 100%
+		height: 100%
+
+		background: radial-gradient(56.1% 69.48% at 0.94% 16.34%, rgba(226, 36, 70, 0.1) 0%, rgba(7, 7, 7, 0) 100%)
+
+		position: absolute
+		z-index: 0
+
+	> .content
+		display: flex
+		flex-direction: column
+		align-items: flex-start
+
+		padding-top: get-vh(45px)
+		padding-left: get-vh(49px)
+
+		position: relative
+		z-index: 1
+
+		> .title
+			color: #FFFFFF
+
+			font-weight: 600
+			font-size: get-vh(25px)
+			line-height: get-vh(30px)
+			letter-spacing: 0.15em
+			font-variant: all-small-caps
+
+		> .elements
+			display: grid
+			height: get-vh(800px)
+
+			grid-template-columns: repeat(2, get-vh(346px))
+			grid-auto-rows: get-vh(282px)
+			grid-gap: get-vh(36px)
+
+			overflow: hidden
+			overflow-y: auto
+
+			margin-top: get-vh(46px)
+
+			&::-webkit-scrollbar
+				width: 0
+
+			> .element
+				display: flex
+				width: get-vh(346px)
+				height: get-vh(282px)
+
+				flex-direction: column
+				justify-content: space-between
+
+				> .el-content
+					display: flex
+					width: 100%
+					height: get-vh(188px)
+
+					flex-direction: column
+
+					background: rgba(57, 57, 57, 0.4)
+					border-radius: get-vh(8px)
+
+					padding: get-vh(78px) get-vh(17px)
+
+					position: relative
+
+					> .title
+						color: #FFFFFF
+
+						font-weight: 600
+						font-size: get-vh(20px)
+						line-height: get-vh(24px)
+						letter-spacing: 0.145em
+
+						position: absolute
+						top: get-vh(14px)
+						left: get-vh(17px)
+
+					> .icon
+						display: block
+						height: get-vh(142px)
+
+						position: absolute
+						top: 50%
+						right: get-vh(14px)
+						transform: translateY(-50%)
+
+					> .count,
+					> .price
+						display: flex
+						flex-direction: column
+						align-items: flex-start
+
+						> span:first-child
+							color: #FFFFFF
+
+							font-weight: 500
+							font-size: get-vh(12px)
+							line-height: get-vh(15px)
+							letter-spacing: 0.05em
+
+					> .count
+						> span:last-child
+							color: rgba(255, 255, 255, 0.5)
+
+							font-weight: 600
+							font-size: get-vh(17px)
+							line-height: get-vh(21px)
+							letter-spacing: 0.1em
+							text-transform: uppercase
+
+							margin-top: get-vh(2px)
+
+							> b
+								color: #FFFFFF
+
+					> .price
+						margin-top: get-vh(12px)
+
+						> span:last-child
+							color: #E3FF39
+
+							font-weight: 600
+							font-size: get-vh(16px)
+							line-height: get-vh(20px)
+							letter-spacing: 0.1em
+							text-transform: uppercase
+
+							margin-top: get-vh(4px)
+
+
+				> .button-sell
+					display: flex
+					width: 100%
+					height: get-vh(77px)
+
+					justify-content: center
+					align-items: center
+
+					background: linear-gradient(269.83deg, #CA0528 0.06%, #A00A25 99.78%)
+					color: #FFFFFF
+
+					font-weight: 600
+					font-size: get-vh(25px)
+					line-height: get-vh(30px)
+					letter-spacing: 0.145em
+
+					border-radius: get-vh(5px)
+					box-shadow: 0px 0px get-vh(73px) rgba(192, 7, 41, 0.1)
+
+					&:hover
+						filter: brightness(0.8)
+
+					&:active
+						filter: brightness(0.9)
+
+	.close
+		display: flex
+		width: get-vh(208px)
+		height: get-vh(62px)
+
+		align-items: center
+
+		background: rgba(121, 121, 121, 0.14)
+		border-radius: get-vh(12px)
+
+		position: absolute
+		bottom: get-vh(38px)
+		left: get-vh(49px)
+		z-index: 2
+
+		&.absolute
+			position: absolute
+			bottom: get-vh(52px)
+			left: get-vh(57px)
+
+		.square
+			display: flex
+			width: get-vh(62px)
+			height: get-vh(62px)
+
+			justify-content: center
+			align-items: center
+
+			background: rgba(147, 147, 147, 0.14)
+			border-radius: get-vh(12px)
+
+		&:hover .square
+			background: rgba(147, 147, 147, 0.24)
+		&:active .square
+			background: rgba(147, 147, 147, 0.14)
+
+		.square::after
+			content: ""
+			display: block
+			width: get-vh(20px)
+			height: get-vh(20px)
+
+			background-size: 100%
+			background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1.35407 1.35212C1.87304 0.833148 2.71446 0.833148 3.23343 1.35212L10.2672 8.38587L17.3009 1.35212C17.8199 0.833148 18.6613 0.833148 19.1803 1.35212C19.6993 1.87109 19.6993 2.7125 19.1803 3.23147L12.1465 10.2652L19.1803 17.299C19.6993 17.818 19.6993 18.6594 19.1803 19.1783C18.6613 19.6973 17.8199 19.6973 17.3009 19.1783L10.2672 12.1446L3.23343 19.1783C2.71446 19.6973 1.87304 19.6973 1.35407 19.1783C0.835101 18.6594 0.835101 17.818 1.35407 17.299L8.38783 10.2652L1.35407 3.23147C0.835101 2.7125 0.835101 1.87109 1.35407 1.35212Z' fill='white'/%3E%3C/svg%3E")
+
+
+		.text
+			display: flex
+			height: 100%
+
+			flex-grow: 1
+			align-items: center
+
+			color: #FFFFFF
+
+			font-weight: 500
+			font-size: get-vh(20px)
+
+			margin-left: get-vh(20px)
+
+.props-arenda
+	display: flex
+	width: 100%
+	height: 100%
+
+	align-items: center
+	justify-content: center
+
+	color: #FFFFFF
+
+	position: absolute
+	z-index: 3
+
+	.arenda-customize
+		position: relative
+		@include fluid("width", 400)
+		height: fit-content
+		background: #121317
+		@include fluid("border", 3, "solid #474A56")
+		box-sizing: border-box
+		@include fluid("border-radius", 6)
+		display: flex
+		flex-direction: column
+		align-items: center
+		@include fluid("padding-top", 27)
+		@include fluid("padding-right", 68)
+		@include fluid("padding-left", 68)
+		@include fluid("padding-bottom", 23)
+
+		.arenda-customize__title
+			@include fluid("font-size", 26)
+			@include fluid("line-height", 35)
+			@include fluid("margin-bottom", 6)
+
+		.arenda-customize__subtitle
+			@include fluid("font-size", 20)
+			@include fluid("line-height", 27)
+			@include fluid("margin-bottom", 13)
+			color: #02ceff
+
+		.arenda-customize__img
+			@include fluid("height", 223)
+			width: 100%
+			background-image: url('../images/ore_gold.png')
+			background-size: contain
+			background-position: center
+			background-repeat: no-repeat
+			border: 1px solid transparent
+			border-image: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 100%)
+			border-image-slice: 1
+			@include fluid("margin-bottom", 17)
+
+		.arenda-customize__paragraph
+			@include fluid("font-size", 18)
+			@include fluid("line-height", 24)
+			@include fluid("margin-bottom", 13)
+
+		.arenda-customize__rangeslider
+			width: 100%
+			@include fluid("margin-bottom", 8)
+
+			input
+				font-weight: bold
+				background-repeat: no-repeat
+				background-color: transparent
+				@include fluid("font-size", 24)
+				@include fluid("height", 40)
+				@include fluid("border", 1, "solid #3A3E4E")
+				box-sizing: border-box
+				@include fluid("border-radius", 3)
+
+				width: 100%
+				line-height: 32px
+				-webkit-transition: all ease .2s
+				-moz-transition: all ease .2s
+				-ms-transition: all ease .2s
+				-o-transition: all ease .2s
+				transition: all ease .2s
+				text-align: center
+
+				color: #C1C1C1
+				@include fluid("background-size", 24)
+
+		.arenda-customize__input-description
+			display: flex
+			justify-content: space-between
+			width: 100%
+			@include fluid("font-size", 18)
+			@include fluid("line-height", 24)
+			@include fluid("margin-bottom", 17)
+
+			.arenda-customize_gray
+				color: #3F424B
+		.adrenda-customize__radio-buttons
+			width: 100%
+			display: flex
+			justify-content: space-between
+			@include fluid("margin-bottom", 24)
+
+			.color
+				position: relative
+				@include fluid("width", 21)
+				@include fluid("height", 21)
+				border-radius: 50%
+				cursor: pointer
+				box-sizing: border-box
+				transition: opacity 0.4s ease
+				background: #02ceff
+				opacity: 0.8
+
+				&.active
+					transition: opacity 0.4s ease
+					opacity: 1
+
+		.arenda-customize__button
+			width: 100%
+			@include fluid("height", 40)
+			box-sizing: border-box
+			@include fluid("border-radius", 6)
+			display: flex
+			align-items: center
+			justify-content: center
+			@include fluid("font-size", 20)
+			@include fluid("line-height", 27)
+			cursor: pointer
+			transition: opacity 0.4s ease
+			background: #02ceff
+			opacity: 0.8
+			@include fluid("margin-bottom", 14)
+			&:hover
+				transition: opacity 0.4s ease
+				opacity: 1
+
+			.arenda-customize__money
+				color: #E3FF39
+				@include fluid("margin-left", 5)
+
+		.arenda-customize__exit
+			@include fluid("font-size", 14)
+			@include fluid("line-height", 19)
+			cursor: pointer
+
+//#ores-sale
+//	width: 100%
+//	height: 100%
+//	color: white
+//	@include fluid("font-size", 16)
+//	background: linear-gradient(269.79deg, rgba(9, 9, 9, 0.8526) 0.86%, rgba(10, 10, 10, 0.98) 99.14%)
+//	display: flex
+//	align-items: center
+//	justify-content: center
+//	font-style: normal
+//	font-weight: bold
+//	z-index: 1
+//
+//	.ores-sale
+//		width: 100%
+//		height: 100%
+//		position: absolute
+//		z-index: 2
+//		background: radial-gradient(85.76% 100% at 50% 0%, rgba(2, 206, 255, 0.32) 0%, rgba(7, 7, 7, 0) 100%)
+//
+//		&__exit
+//			position: fixed
+//			@include fluid("bottom", 20)
+//			@include fluid("right", 35)
+//
+//			display: flex
+//			align-items: center
+//			@include fluid("height", 48)
+//			width: auto
+//			background: rgba(121, 121, 121, 0.19)
+//			font-weight: 500
+//			@include fluid("border-radius", 12)
+//			@include fluid("font-size", 16)
+//			@include fluid("line-height", 20)
+//			transition: background 0.5s ease
+//
+//			&:hover
+//				background: rgba(121, 121, 121, 0.29)
+//				transition: background 0.5s ease
+//
+//			&_button
+//				@include fluid("margin-left", 16)
+//				@include fluid("margin-right", 16)
+//
+//			&_text
+//				@include fluid("height", 48)
+//				color: white
+//				background: rgba(147, 147, 147, 0.19)
+//				@include fluid("border-radius", 12)
+//
+//				@include fluid("padding-left", 16)
+//				@include fluid("padding-right", 16)
+//				@include fluid("padding-top", 14)
+//				@include fluid("padding-bottom", 14)
+//
+//	.arenda
+//		@include fluid("width", 1052)
+//		@include fluid("height", 856)
+//		@include fluid("border-radius", 6)
+//		background: rgba(87, 87, 87, 0.2)
+//		display: flex
+//		flex-direction: column
+//		@include fluid("padding-bottom", 45)
+//		z-index: 3
+//		&.nonactive
+//			user-select: none
+//			filter: blur(1px)
+//
+//		.arenda-header
+//			box-sizing: border-box
+//			@include fluid("padding-top", 27)
+//			@include fluid("padding-right", 56)
+//			@include fluid("padding-left", 56)
+//			@include fluid("padding-bottom", 46)
+//			width: 100%
+//			@include fluid("height", 120)
+//			background: rgba(87, 87, 87, 0.2)
+//			@include fluid("border-top-left-radius", 6)
+//			@include fluid("border-top-right-radius", 6)
+//			@include fluid("border-bottom-left-radius", 0)
+//			@include fluid("border-bottom-right-radius", 0)
+//			display: flex
+//			justify-content: space-between
+//			align-items: center
+//			@include fluid("margin-bottom", 10)
+//
+//			.arenda-header__text
+//				@include fluid("max-width", 637)
+//
+//				.arenda-header__title
+//					@include fluid("font-size", 24)
+//					@include fluid("line-height", 32)
+//					@include fluid("margin-bottom", 8)
+//
+//				.arenda-header__main-text
+//					@include fluid("line-height", 22)
+//					color: rgba(255, 255, 255, 0.5)
+//
+//			.arendaicon-off
+//				color: #595E6C
+//				@include fluid("font-size", 73)
+//
+//		.arenda-main
+//			width: 100%
+//			@include fluid("height", 620)
+//			box-sizing: border-box
+//			@include fluid("padding-right", 56)
+//			@include fluid("padding-left", 56)
+//			display: grid
+//			grid-template-columns: repeat(3, 1fr)
+//			grid-template-rows: repeat(2, 1fr)
+//			@include fluid("gap", 20)
+//			overflow: hidden
+//			overflow-y: auto
+//
+//			.arenda-main__element
+//				@include fluid("width", 300)
+//				@include fluid("height", 300)
+//				background: rgba(87, 87, 87, 0.2)
+//				@include fluid("border-radius", 6)
+//				display: flex
+//				flex-direction: column
+//				align-items: center
+//				@include fluid("padding-top", 11)
+//				@include fluid("padding-bottom", 9)
+//				@include fluid("padding-left", 22)
+//				@include fluid("padding-right", 22)
+//				box-sizing: border-box
+//
+//				.arenda-main__title
+//					@include fluid("font-size", 24)
+//					@include fluid("line-height", 32)
+//					@include fluid("margin-bottom", 8)
+//
+//				.arenda-main__price
+//					color: #E3FF39
+//					@include fluid("font-size", 14)
+//					@include fluid("line-height", 19)
+//					display: flex
+//					align-items: center
+//
+//					.arendaicon-money
+//						@include fluid("margin-right", 6)
+//						@include fluid("font-size", 20)
+//
+//				.arenda-main__img
+//					@include fluid("height", 170)
+//					width: 100%
+//					background-image: url('../images/ore_gold.png')
+//					background-size: contain
+//					background-position: center
+//					background-repeat: no-repeat
+//
+//				.arenda-main__amount_info
+//					@include fluid("font-size", 16)
+//					@include fluid("line-height", 18)
+//					@include fluid("margin-bottom", 8)
+//
+//				.arenda-main__button
+//					@include fluid("width", 250)
+//					@include fluid("height", 60)
+//					box-sizing: border-box
+//					@include fluid("border-radius", 6)
+//					display: flex
+//					align-items: center
+//					justify-content: center
+//					@include fluid("font-size", 20)
+//					@include fluid("line-height", 27)
+//					cursor: pointer
+//					transition: opacity 0.4s ease
+//					background: #02ceff
+//					opacity: 0.8
+//					@include fluid("margin-top", 6)
+//					&:hover
+//						transition: opacity 0.4s ease
+//						opacity: 1
+//
+//			&::-webkit-scrollbar
+//				@include fluid("width", 3)
+//			/* Track */
+//			&::-webkit-scrollbar-track
+//				background: #3a4a68
+//				@include fluid("border-radius", 10)
+//			/* Handle */
+//			&::-webkit-scrollbar-thumb
+//				background: #02ceff
+//				@include fluid("border-radius", 10)
+//
